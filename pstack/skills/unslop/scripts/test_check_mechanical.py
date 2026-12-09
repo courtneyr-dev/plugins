@@ -59,6 +59,58 @@ class CleanPasses(unittest.TestCase):
         self.assertNotIn("example_subpage", checks("Use example.com in docs."))
 
 
+class ReplaceInstructionAndMarkers(unittest.TestCase):
+    def test_replace_instruction_passes(self):
+        self.assertNotIn("placeholder_token", checks("Open config.php and replace [YOUR_API_KEY] with the key from your dashboard.", "markdown"))
+        self.assertNotIn("placeholder_token", checks("Set YOUR_SITE_URL to your domain; swap in your value.", "markdown"))
+
+    def test_unfilled_placeholder_still_fails(self):
+        self.assertIn("placeholder_token", checks("Dear [Your Name], thanks for writing.", "markdown"))
+        self.assertIn("placeholder_token", checks("Steps at INSERT_SOURCE_URL.", "markdown"))
+
+    def test_citation_markers_fail(self):
+        for s in ("Node 20 is supported.\u30103:1\u2020source\u3011 Ok.", "Study found a drop.\u301012\u2020L4-L9\u3011", "Spec. [oai_citation:0\u2021Docs](https://docs.example.org/spec)", "Launched 2018 (source: turn1view0) today."):
+            self.assertIn("citation_marker", checks(s, "markdown"), s)
+
+    def test_normal_brackets_and_parens_pass(self):
+        self.assertNotIn("citation_marker", checks("See the source: the 2018 report [1] and (source: our survey).", "markdown"))
+
+
+class SourceIdentifies(unittest.TestCase):
+    """Rule 45: the subject's own source only says what the thing is."""
+    BAD = [
+        "The vendor's pricing page lists Cloudflare Images as a managed storage and delivery service.",
+        "Their company registry entry identifies Northwind Labs as a limited liability company based in Austin.",
+        "The repository's GitHub profile describes Tidepool as an open source static site toolkit.",
+        "Her conference bio describes Dana Okafor as a database reliability engineer.",
+        "The event's listing on the community calendar identifies the October session as a hands-on workshop.",
+        "Their SEC filing records Brightline Systems as a publicly traded company with 900 employees.",
+    ]
+    GOOD = [
+        "The PyPI listing for acme-media 4.0.0 says the helper was removed on 2025-03-11.",
+        "She publishes slides and recordings of every talk on her own site, okafor.dev/talks.",
+        "The vendor's status page lists the incident as opened at 14:07 UTC and resolved at 16:42 UTC.",
+        "The usage dashboard shows October 2026 at 18,420 compute hours.",
+        "The docs page describes the helper in the setup guide.",
+    ]
+
+    def test_bad_sentences_fire(self):
+        for t in self.BAD:
+            self.assertIn("source_identifies", checks(t), t)
+
+    def test_fact_citations_pass(self):
+        for t in self.GOOD:
+            self.assertNotIn("source_identifies", checks(t), t)
+
+    def test_dev2_legit_negatives_and_controls_stay_clean(self):
+        dev2 = json.loads((EVALS / "dev2.json").read_text())
+        for n in dev2["negatives"]:
+            self.assertNotIn("source_identifies", checks(n["text"]), n["id"])
+        for p in dev2["positives"]:
+            if "primary or tertiary" in p["sign"] and p["id"] in ("E-01", "E-03", "E-04", "E-06", "E-07", "E-10"):
+                self.assertIn("source_identifies", checks(p["text"]), p["id"])
+
+
 class EvalSets(unittest.TestCase):
     def test_every_mechanical_seed_is_caught_and_no_control_flags(self):
         seeded = json.loads((EVALS / "seeded.json").read_text())

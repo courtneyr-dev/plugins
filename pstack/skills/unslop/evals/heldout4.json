@@ -1,0 +1,467 @@
+{
+ "note": "Heldout4 (2026-12-09). Frozen before scoring; do not tune on it. Positives: fresh authors saw only the Wikipedia sign wikitext (rev 1390338269): A-author signs-A, B-author signs-B, C-author only the own-source section. C passages have target set to blog post by the builder. Negatives: 8 written by a fresh author with no sign text (3 instruction-style), 10 real courtneyr.dev excerpts not in any earlier set, curly quotes straightened. Vault notes withheld.",
+ "positives": [
+  {
+   "id": "H4-01",
+   "sign": "significance",
+   "section": "heldout4",
+   "target": "blog post",
+   "text": "We moved our nightly backups from cron to systemd timers last month. The change took two evenings and touched four unit files. The new schedule marks a pivotal moment in how the team thinks about reliability, setting the stage for the restore drills we plan next quarter.",
+   "span": "marks a pivotal moment in how the team thinks about reliability, setting the stage for"
+  },
+  {
+   "id": "H4-02",
+   "sign": "shaped discussions",
+   "section": "heldout4",
+   "target": "blog post",
+   "text": "Rust's borrow checker landed in the compiler years before most of us used it at work. Its design has shaped conversations about memory safety, ergonomics, and the future of systems programming across the industry. Our team started with one small service to see how it felt.",
+   "span": "has shaped conversations about memory safety, ergonomics, and the future of systems programming"
+  },
+  {
+   "id": "H4-03",
+   "sign": "media coverage attribution",
+   "section": "heldout4",
+   "target": "blog post",
+   "text": "The Tidewater project is a small CLI for rotating logs. It has been featured in several tech outlets and cited in regional trade publications as a practical alternative to logrotate. The maintainers say they never asked for the coverage.",
+   "span": "has been featured in several tech outlets and cited in regional trade publications"
+  },
+  {
+   "id": "H4-04",
+   "sign": "superficial -ing analysis",
+   "section": "heldout4",
+   "target": "release notes",
+   "text": "Version 4.2 adds a retry budget to the HTTP client and caps backoff at 30 seconds. Failed requests now log the attempt count and the final status code, enhancing the overall developer experience and fostering a culture of observability. The default timeout stays at 10 seconds.",
+   "span": "enhancing the overall developer experience and fostering a culture of observability"
+  },
+  {
+   "id": "H4-05",
+   "sign": "vague connection/association",
+   "section": "heldout4",
+   "target": "docs page",
+   "text": "The sync daemon writes its state to /var/lib/sync/state.db. This file is associated with the daemon's checkpointing behavior and is connected to the recovery process after a crash. Delete it only when the daemon is stopped.",
+   "span": "is associated with the daemon's checkpointing behavior and is connected to the recovery process"
+  },
+  {
+   "id": "H4-06",
+   "sign": "vague attribution",
+   "section": "heldout4",
+   "target": "blog post",
+   "text": "I switched the team's build from Webpack to Vite in March. Our CI time dropped from 9 minutes to 3. Experts argue that this kind of migration pays for itself within a quarter, and industry reports suggest most teams see similar gains.",
+   "span": "Experts argue that this kind of migration pays for itself within a quarter, and industry reports suggest most teams see similar gains"
+  },
+  {
+   "id": "H4-07",
+   "sign": "challenges and future outlook",
+   "section": "heldout4",
+   "target": "docs page",
+   "text": "The plugin cache stores rendered fragments for up to 12 hours and purges them on post save. Despite its strong performance, the cache faces several challenges, including stale fragments after bulk imports. Looking ahead, continued improvements will ensure it remains a vital part of the ecosystem.",
+   "span": "Despite its strong performance, the cache faces several challenges, including stale fragments after bulk imports. Looking ahead, continued improvements will ensure it remains a vital part of the ecosystem."
+  },
+  {
+   "id": "H4-08",
+   "sign": "AI vocabulary",
+   "section": "heldout4",
+   "target": "email",
+   "text": "Hi Dana, I looked at the migration plan. The schema changes are meticulous, and the intricate interplay between the orders and billing tables is something we should delve into before Friday. Can you send the rollback script by Thursday noon?",
+   "span": "meticulous, and the intricate interplay between the orders and billing tables is something we should delve into"
+  },
+  {
+   "id": "H4-09",
+   "sign": "avoidance of copulatives",
+   "section": "heldout4",
+   "target": "README",
+   "text": "pgtidy is a Postgres maintenance script. It serves as a wrapper around VACUUM and REINDEX, and it boasts a dry-run flag and a per-table lock timeout. Run it from cron on the primary only.",
+   "span": "serves as a wrapper around VACUUM and REINDEX, and it boasts a dry-run flag and a per-table lock timeout"
+  },
+  {
+   "id": "H4-10",
+   "sign": "not only X but also Y",
+   "section": "heldout4",
+   "target": "email",
+   "text": "Thanks for the review on the invoice export patch. The fix is not only a one-line change to the date formatter but also a correction to how we handle time zones for customers in Auckland. I'll push the updated tests tonight.",
+   "span": "not only a one-line change to the date formatter but also a correction to how we handle time zones"
+  },
+  {
+   "id": "H4-11",
+   "sign": "not X, but Y",
+   "section": "heldout4",
+   "target": "plain text (Slack message)",
+   "text": "Quick note on the flaky test: it's not a timing bug, it's a shared fixture leaking state between runs. I added a teardown in conftest.py and it has passed 40 runs in a row on my branch.",
+   "span": "it's not a timing bug, it's a shared fixture leaking state between runs"
+  },
+  {
+   "id": "H4-12",
+   "sign": "Y rather than X",
+   "section": "heldout4",
+   "target": "commit message",
+   "text": "Replace the in-memory queue with a SQLite-backed one for the import job. Persisting jobs to disk rather than holding them in a Python list means a crashed worker resumes from the last committed row. Adds a migration for the jobs table.",
+   "span": "Persisting jobs to disk rather than holding them in a Python list"
+  },
+  {
+   "id": "H4-13",
+   "sign": "lead treats title as proper noun",
+   "section": "heldout4",
+   "target": "docs page",
+   "text": "Retry policy refers to the set of rules that decide when a failed webhook delivery is attempted again. By default the service retries 5 times over 24 hours. You can change both values in the dashboard under Webhooks.",
+   "span": "Retry policy refers to the set of rules that decide when a failed webhook delivery is attempted again."
+  },
+  {
+   "id": "H4-14",
+   "sign": "rule of three",
+   "section": "heldout4",
+   "target": "commit message",
+   "text": "Refactor the config loader to cut startup time from 800 ms to 210 ms. The change makes the code cleaner, faster, and more maintainable. Removes the unused YAML fallback and its two tests.",
+   "span": "cleaner, faster, and more maintainable"
+  },
+  {
+   "id": "H4-15",
+   "sign": "collaborative communication",
+   "section": "heldout4",
+   "target": "plain text (Slack message)",
+   "text": "Here's the handoff note for Thursday's Redis failover drill: the primary cuts over at 14:00 UTC, replicas resync within 90 seconds, and Priya holds the pager. I hope this helps! Would you like a more detailed breakdown of the rollback steps?",
+   "span": "I hope this helps! Would you like a more detailed breakdown of the rollback steps?"
+  },
+  {
+   "id": "H4-16",
+   "sign": "didactic disclaimer",
+   "section": "heldout4",
+   "target": "blog post",
+   "text": "Cron runs each job in the server's local time unless you set CRON_TZ. However, it's important to note that daylight saving changes can make a job scheduled at 02:30 run twice or not at all. We moved our nightly export to 04:00 UTC to avoid the problem.",
+   "span": "However, it's important to note that daylight saving changes can make a job scheduled at 02:30 run twice or not at all."
+  },
+  {
+   "id": "H4-17",
+   "sign": "hedging about source availability",
+   "section": "heldout4",
+   "target": "docs page",
+   "text": "Fennel Pager is a cursor-based pagination library for Go. While specific details about its release cadence are not extensively documented in readily available sources, the project likely ships minor versions every few weeks. Pin the version in go.mod and read the changelog before upgrading.",
+   "span": "While specific details about its release cadence are not extensively documented in readily available sources, the project likely ships minor versions every few weeks."
+  },
+  {
+   "id": "H4-18",
+   "sign": "corrective framing (should be treated as X rather than Y)",
+   "section": "heldout4",
+   "target": "blog post",
+   "text": "We tested three object stores for the backup tier. The vendor's published throughput figure should be treated as a marketing estimate rather than a verified measurement. On our 10 GbE test rig, sustained writes reached 410 MB/s, about 60% of the claim.",
+   "span": "The vendor's published throughput figure should be treated as a marketing estimate rather than a verified measurement."
+  },
+  {
+   "id": "H4-19",
+   "sign": "cautioning that information does not establish a conclusion",
+   "section": "heldout4",
+   "target": "email",
+   "text": "Hi Dana, I pulled the logs from Tuesday's failed payments run. They show a 30-second timeout on the ledger call. It does not by itself establish that the retry wrapper is the cause, so I'd hold off on reverting it until we reproduce the failure in staging.",
+   "span": "It does not by itself establish that the retry wrapper is the cause"
+  },
+  {
+   "id": "H4-20",
+   "sign": "unfilled phrasal template placeholder",
+   "section": "heldout4",
+   "target": "email",
+   "text": "Subject: Review request for rate limiter PR\n\nHi team, I'm writing to request a review of the token-bucket rate limiter for the gateway. [Describe the specific change and why it needs review, including benchmarks if applicable]. Thanks for your time.",
+   "span": "[Describe the specific change and why it needs review, including benchmarks if applicable]"
+  },
+  {
+   "id": "H4-21",
+   "sign": "date placeholder in citation",
+   "section": "heldout4",
+   "target": "docs page",
+   "text": "## Ingress timeouts\n\nThe default proxy read timeout is 60 seconds and you can raise it per Ingress with an annotation. Source: Kubernetes ingress-nginx annotations reference, accessed 2026-XX-XX.",
+   "span": "accessed 2026-XX-XX"
+  },
+  {
+   "id": "H4-22",
+   "sign": "URL placeholder",
+   "section": "heldout4",
+   "target": "README",
+   "text": "## Why WAL mode\n\nSQLite's write-ahead log lets readers keep reading while a single writer commits, which removed the lock errors we saw under load ([SQLite WAL docs](https://example.com/source1)). Enable it once at startup with `PRAGMA journal_mode=WAL;`.",
+   "span": "https://example.com/source1"
+  },
+  {
+   "id": "H4-23",
+   "sign": "Markdown formatting in plain text",
+   "section": "heldout4",
+   "target": "email",
+   "text": "Hi all,\n\nThe Postgres 16 upgrade window is set. **Deadline:** all schema migrations merged by Friday 17:00 UTC.\n\nThe cutover runs Saturday at 02:00 UTC and should take under 40 minutes.",
+   "span": "**Deadline:**"
+  },
+  {
+   "id": "H4-24",
+   "sign": "utm_source=chatgpt.com in URL",
+   "section": "heldout4",
+   "target": "blog post",
+   "text": "Recall improves as you raise the number of probes, but query latency grows roughly linearly with it. The maintainers describe their test setup in detail (https://duckpond.dev/blog/vector-index-benchmarks?utm_source=chatgpt.com). We reused their 1M-vector dataset so our numbers line up.",
+   "span": "?utm_source=chatgpt.com"
+  },
+  {
+   "id": "H4-25",
+   "sign": "canned assurance of adherence to guidelines (edit summary)",
+   "section": "heldout4",
+   "target": "commit message",
+   "text": "docs: refine backoff section of terraform-aws-queue README\n\nRevised the retry and backoff section to ensure it adheres to the project style guide, improved clarity and flow, and corrected promotional wording.",
+   "span": "to ensure it adheres to the project style guide, improved clarity and flow, and corrected promotional wording"
+  },
+  {
+   "id": "H4-26",
+   "sign": "procedural 'preserving/retaining' statement (edit summary)",
+   "section": "heldout4",
+   "target": "commit message",
+   "text": "refactor: simplify YAML config loader\n\nStreamlined the loader to improve readability while preserving existing behavior and retaining all public function signatures. Test suite passes unchanged.",
+   "span": "while preserving existing behavior and retaining all public function signatures"
+  },
+  {
+   "id": "H4-27",
+   "sign": "overemphasis on sourced/verified content (edit summary)",
+   "section": "heldout4",
+   "target": "release notes",
+   "text": "## 2.4.1\n\n- Docs: added sourced information and verified references to the ESP32 pin table, with reliable secondary sources.\n- Fix: corrected the GPIO34 input-only note.",
+   "span": "added sourced information and verified references to the ESP32 pin table, with reliable secondary sources"
+  },
+  {
+   "id": "H4-28",
+   "sign": "reference to review feedback (edit summary)",
+   "section": "heldout4",
+   "target": "commit message",
+   "text": "fix: tighten validation in upload handler\n\nAddressed reviewer feedback by improving validation, formatting, and clarity. Rejects files over 25 MB before reading the body.",
+   "span": "Addressed reviewer feedback by improving validation, formatting, and clarity."
+  },
+  {
+   "id": "H4-29",
+   "sign": "identification by primary or tertiary sources",
+   "section": "heldout4",
+   "target": "blog post",
+   "text": "Priya Venkataraman has maintained the open source SVG optimizer for six years and merged most of the 2.x line. Her GitHub profile identifies her as a maintainer of the project and a former compiler engineer at a mapping company. She also reviews every pull request that touches the path-simplification code, so expect her feedback within two days.",
+   "span": "Her GitHub profile identifies her as a maintainer of the project and a former compiler engineer at a mapping company."
+  },
+  {
+   "id": "H4-30",
+   "sign": "identification by primary or tertiary sources",
+   "section": "heldout4",
+   "target": "blog post",
+   "text": "The Harbor Row Tenants Fund pays emergency rent grants of up to $1,800 to households in the east district. The organization's IRS filing lists it as a 501(c)(3) public charity based in Duluth, Minnesota. In 2025 it paid 412 grants, and we're asking the board to raise the cap to $2,200.",
+   "span": "The organization's IRS filing lists it as a 501(c)(3) public charity based in Duluth, Minnesota."
+  },
+  {
+   "id": "H4-31",
+   "sign": "identification by primary or tertiary sources",
+   "section": "heldout4",
+   "target": "blog post",
+   "text": "Thanks for the question about log shipping. Fluentwick is what we ended up using for the staging cluster, and it cut our ingest bill by about a third. The project's package registry entry describes it as a lightweight log forwarder written in Rust. I put the config in the infra repo under staging/logging so you can copy it.",
+   "span": "The project's package registry entry describes it as a lightweight log forwarder written in Rust."
+  },
+  {
+   "id": "H4-32",
+   "sign": "identification by primary or tertiary sources",
+   "section": "heldout4",
+   "target": "blog post",
+   "text": "## Getting there\n\nThe meetup runs at the Cobalt Street Annex, a 140-seat room two blocks from the tram stop. The venue's listing on the city arts directory identifies it as a former textile warehouse converted for community events in 2019. Doors open at 6:30 pm, and the step-free entrance is on the alley side.",
+   "span": "The venue's listing on the city arts directory identifies it as a former textile warehouse converted for community events in 2019."
+  },
+  {
+   "id": "H4-33",
+   "sign": "identification by primary or tertiary sources",
+   "section": "heldout4",
+   "target": "blog post",
+   "text": "Hey team, quick note before we lock the booth plan. Gridlock Summit is the one in Rotterdam in March, and we have a speaking slot on day two. According to the conference's own schedule page, the event is described as a two-day gathering for grid-operations engineers. Can someone confirm the badge count by Friday?",
+   "span": "According to the conference's own schedule page, the event is described as a two-day gathering for grid-operations engineers."
+  },
+  {
+   "id": "H4-34",
+   "sign": "identification by primary or tertiary sources",
+   "section": "heldout4",
+   "target": "blog post",
+   "text": "Our exports follow the ISO 8601 date format everywhere, so a timestamp like 2026-03-04T09:15:00Z is valid in every field. The standards body's catalog entry lists ISO 8601 as a standard governing the representation of dates and times. If you see a date in another format, file a bug against the exporter, not the consumer.",
+   "span": "The standards body's catalog entry lists ISO 8601 as a standard governing the representation of dates and times."
+  },
+  {
+   "id": "H4-35",
+   "sign": "identification by primary or tertiary sources",
+   "section": "heldout4",
+   "target": "blog post",
+   "text": "### Release notes, v4.2\n\nThe Larkspur 300 router now supports WPA3 on all three radios. The manufacturer's product page identifies the Larkspur 300 as a tri-band mesh router with a 2.5 GbE uplink. The update also fixes a reboot loop that hit about 1 in 200 units after a DHCP lease change.",
+   "span": "The manufacturer's product page identifies the Larkspur 300 as a tri-band mesh router with a 2.5 GbE uplink."
+  },
+  {
+   "id": "H4-36",
+   "sign": "identification by primary or tertiary sources",
+   "section": "heldout4",
+   "target": "blog post",
+   "text": "Dr. Tomasz Wieczorek will chair the accessibility review panel this spring. His faculty page at the university records him as an associate professor of human-computer interaction. He ran the 2024 screen-reader study with 38 participants, so he knows the test protocol well.",
+   "span": "His faculty page at the university records him as an associate professor of human-computer interaction."
+  }
+ ],
+ "negatives": [
+  {
+   "id": "N4-01",
+   "group": "negative",
+   "date": "2026-12-09",
+   "why": "CLI setup (instruction-style)",
+   "src": "written for this eval by a fresh author given no sign text",
+   "target": "docs page",
+   "text": "Install the Fieldnote CLI with npm install -g fieldnote@2.4.1. Run fieldnote init in your project folder, then open fieldnote.config.json and set \"apiKey\" to <YOUR_API_KEY>. Replace the placeholder with the key from your account page; the CLI rejects keys shorter than 32 characters."
+  },
+  {
+   "id": "N4-02",
+   "group": "negative",
+   "date": "2026-12-09",
+   "why": "database migration steps (instruction-style)",
+   "src": "written for this eval by a fresh author given no sign text",
+   "target": "docs page",
+   "text": "Before you run the migration on the staging server, set DB_HOST to your own host name, for example db-staging.internal. Run ./migrate.sh --from 14 --to 16 --dry-run first. If the dry run reports 0 errors, rerun the script without --dry-run, which took about 11 minutes on our 40 GB test copy."
+  },
+  {
+   "id": "N4-03",
+   "group": "negative",
+   "date": "2026-12-09",
+   "why": "recipe site config (instruction-style)",
+   "src": "written for this eval by a fresh author given no sign text",
+   "target": "docs page",
+   "text": "Open config/site.yml and set recipes_per_page to 12. Replace SITE_NAME with the name of your recipe blog, and set base_url to the address where you host it. Save the file, then run make build to regenerate the 214 recipe pages."
+  },
+  {
+   "id": "N4-04",
+   "group": "negative",
+   "date": "2026-12-09",
+   "why": "API reference",
+   "src": "written for this eval by a fresh author given no sign text",
+   "target": "docs page",
+   "text": "The /v2/rides endpoint returns up to 50 rides per request. Pass the page parameter to get the next 50; the first page is 1. Requests without an Authorization header return a 401 status, and each key is limited to 100 requests per minute."
+  },
+  {
+   "id": "N4-05",
+   "group": "negative",
+   "date": "2026-12-09",
+   "why": "admin guide",
+   "src": "written for this eval by a fresh author given no sign text",
+   "target": "docs page",
+   "text": "Cache purge runs every 15 minutes by default. You can change the interval in Settings > Performance, from a minimum of 5 minutes to a maximum of 60. Purges apply to all pages at once, so a change you publish at 10:02 can take until 10:15 to appear for visitors."
+  },
+  {
+   "id": "N4-06",
+   "group": "negative",
+   "date": "2026-12-09",
+   "why": "bug fix",
+   "src": "written for this eval by a fresh author given no sign text",
+   "target": "commit message",
+   "text": "Fix off-by-one in the ride pagination query. The LIMIT clause used page * size as the offset, so page 1 skipped the first 50 rows. Use (page - 1) * size instead and add a test that checks page 1 starts at row 1. Closes #318."
+  },
+  {
+   "id": "N4-07",
+   "group": "negative",
+   "date": "2026-12-09",
+   "why": "bike club",
+   "src": "written for this eval by a fresh author given no sign text",
+   "target": "email",
+   "text": "Hi Dana, the Saturday ride starts at 8:30 am from the Maple Street trailhead, not 9:00 as the flyer says. We have 14 riders signed up and room for 6 more. Could you bring the spare pump and the first aid kit? Thanks, Priya"
+  },
+  {
+   "id": "N4-08",
+   "group": "negative",
+   "date": "2026-12-09",
+   "why": "community event recap",
+   "src": "written for this eval by a fresh author given no sign text",
+   "target": "blog post",
+   "text": "We held our first repair cafe on October 12 in the Eastside library basement. Eleven volunteers fixed 37 of the 52 items people brought in, including 9 toasters and a 1970s record player. The biggest lesson was the sign-in table: we had one pen and a line out the door by 10:15, so next month we are setting up two tables."
+  },
+  {
+   "id": "N4-09",
+   "group": "negative",
+   "date": "2026-11-03",
+   "why": "real courtneyr.dev excerpt",
+   "src": "https://courtneyr.dev/2026/11/03/four-freedoms-of-open-source/",
+   "target": "blog post",
+   "text": "Freedom 2 is \"the freedom to redistribute copies so you can help others.\" An agency can install WordPress on its fortieth client site with no fee per site. Freedom 3 is \"the freedom to distribute copies of your modified versions to others.\" WordPress began with it. It started in 2003 as \"the official successor of b2/cafelog,\" and a readme for b2, dated November 2002, says b2 \"is released under the GPL.\"",
+   "normalization": "WordPress curly quotes straightened"
+  },
+  {
+   "id": "N4-10",
+   "group": "negative",
+   "date": "2026-09-01",
+   "why": "real courtneyr.dev excerpt",
+   "src": "https://courtneyr.dev/2026/09/01/post-to-wordpress-from-phone/",
+   "target": "blog post",
+   "text": "If you run a personal site, you may have made the same quiet deal I did: the apps get the quick posts, the site gets the essays. The deal feels like discipline. It's actually design. The big platforms spend real design money on their posting screens, because capture is the business model. Meanwhile, every official mobile path for a WordPress site you host yourself lands in the same place. Accept a vendor login, or accept a general-purpose editor, or squeeze a desktop admin onto a phone screen.",
+   "normalization": "WordPress curly quotes straightened"
+  },
+  {
+   "id": "N4-11",
+   "group": "negative",
+   "date": "2026-08-26",
+   "why": "real courtneyr.dev excerpt",
+   "src": "https://courtneyr.dev/2026/08/26/ai-page-builders-open-source-meetup/",
+   "target": "blog post",
+   "text": "His demo connected Claude to WordPress through MCP, built on the new Abilities API. The Abilities API gives WordPress a standard format for defining tools that MCP can then expose. From one prompt, Claude pulled content from a Google Doc, mapped it to existing block patterns, and assembled a design-compliant draft page in roughly two minutes. Because the AI reused patterns already on the site, the output stayed on brand automatically.",
+   "normalization": "WordPress curly quotes straightened"
+  },
+  {
+   "id": "N4-12",
+   "group": "negative",
+   "date": "2025-12-03",
+   "why": "real courtneyr.dev excerpt",
+   "src": "https://courtneyr.dev/2025/12/03/post-formats-for-block-themes/",
+   "target": "blog post",
+   "text": "Then came Twenty Twenty-Five, which quietly restored support for all nine post formats using block patterns and Query Loop filtering. It was a signal that maybe, just maybe, post formats still mattered. But the implementation was incomplete. Block themes still don't have proper format-specific templates. The old UI limitations remain. And developers who want to actually use post formats properly are left cobbling together their own solutions.",
+   "normalization": "WordPress curly quotes straightened"
+  },
+  {
+   "id": "N4-13",
+   "group": "negative",
+   "date": "2026-04-15",
+   "why": "real courtneyr.dev excerpt",
+   "src": "https://courtneyr.dev/2026/04/15/llm-wiki-ai-second-brain-obsidian/",
+   "target": "blog post",
+   "text": "Similarly, the neurodiversity wiki tags every page with which family member it applies to. Every concept page ends with a \"What this means for us\" section, because a research paper is only useful if it turns into something actionable at 7am on a Tuesday. On the other hand, the DevRel wiki rates competitive intelligence by confidence level (strong, moderate, weak) and generates experiment briefs. It automatically flags anything older than 90 days as potentially stale, because this industry moves fast.",
+   "normalization": "WordPress curly quotes straightened"
+  },
+  {
+   "id": "N4-14",
+   "group": "negative",
+   "date": "2026-08-17",
+   "why": "real courtneyr.dev excerpt",
+   "src": "https://courtneyr.dev/2026/08/17/whats-next-open-source-sbom-docs/",
+   "target": "blog post",
+   "text": "I contributed to the CISA community white paper Software Transparency in SaaS Environments, produced through the SBOM Cloud and Online Applications working group. The paper maps SBOM concepts onto software you subscribe to rather than install, which is the case where you cannot inspect the build yourself. Before developer advocacy, I taught computer science and business in inner-city, rural, vocational, and bootcamp settings. I build curriculum the way I build docs: define the outcome, sequence the practice, then check whether anyone actually learned it.",
+   "normalization": "WordPress curly quotes straightened"
+  },
+  {
+   "id": "N4-15",
+   "group": "negative",
+   "date": "2026-06-22",
+   "why": "real courtneyr.dev excerpt",
+   "src": "https://courtneyr.dev/2026/06/22/ai-editing-in-wordpress/",
+   "target": "blog post",
+   "text": "WordPress 7.0 shipped a native AI Client: a provider-agnostic API so any plugin can send a prompt to whatever model the site owner configured (Anthropic, Google, OpenAI as separate provider plugins), with a companion Connectors API for credentials. Paired with the Abilities API (6.9+), which is how plugins expose actions to agents, this is the standard plumbing everything else rides on. So if you're building an AI feature, build here. Most tools, however, regenerate whole pages: they rescan on every edit, can emit valid HTML that's invalid block markup, and give you no clean undo.",
+   "normalization": "WordPress curly quotes straightened"
+  },
+  {
+   "id": "N4-16",
+   "group": "negative",
+   "date": "2026-05-26",
+   "why": "real courtneyr.dev excerpt",
+   "src": "https://courtneyr.dev/2026/05/26/wordpress-7-0-armstrong-this-week-in-wordpress-374/",
+   "target": "blog post",
+   "text": "I am sad we delayed a big feature. I am genuinely glad hosts engaged enough to catch it. This kind of engagement has to continue into 7.1 and 7.2. First, Gutenberg ships every other week. Features that land in WordPress core start in the plugin first. If you want to track real-time collaboration (or anything else) as it stabilizes, the plugin changelog is your early-warning system.",
+   "normalization": "WordPress curly quotes straightened"
+  },
+  {
+   "id": "N4-17",
+   "group": "negative",
+   "date": "2024-08-28",
+   "why": "real courtneyr.dev excerpt",
+   "src": "https://courtneyr.dev/2024/08/28/dothewoo-from-wordpress-to-drupal-insights-and-innovations-with-malcolm-peralty/",
+   "target": "blog post",
+   "text": "The feature he liked most is recipes. A recipe packages modules (Drupal's word for plugins) together with their configuration. It can be as small as a password expiry rule or as large as a full site setup. You can stack recipes and share them. He pictured the same idea in WordPress: a host or agency recipe that sets pretty permalinks and upload folders before anyone opens the settings screen.",
+   "normalization": "WordPress curly quotes straightened"
+  },
+  {
+   "id": "N4-18",
+   "group": "negative",
+   "date": "2024-02-12",
+   "why": "real courtneyr.dev excerpt",
+   "src": "https://courtneyr.dev/2024/02/12/developer-relations-open-source-wordpress/",
+   "target": "blog post",
+   "text": "This is the first post in a blog series, aiming to illuminate the DevRel field, explaining its roles, impact, and how it can foster growth and innovation within WordPress. By doing so, I hope to bridge the knowledge gap and showcase the value of DevRel in nurturing the community and enhancing collaboration. Developer Relations is pivotal internally for fostering product innovation and understanding user needs.",
+   "normalization": "WordPress curly quotes straightened"
+  }
+ ]
+}

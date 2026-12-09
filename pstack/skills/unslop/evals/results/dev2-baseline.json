@@ -1,0 +1,274 @@
+{
+ "seeded": [
+  {
+   "id": "E-01",
+   "sign": "identification by primary or tertiary sources",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "E-02",
+   "sign": "identification by primary or tertiary sources",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "E-03",
+   "sign": "identification by primary or tertiary sources",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "E-04",
+   "sign": "identification by primary or tertiary sources",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "E-05",
+   "sign": "identification by primary or tertiary sources",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "E-06",
+   "sign": "identification by primary or tertiary sources",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": [
+    14
+   ]
+  },
+  {
+   "id": "E-07",
+   "sign": "identification by primary or tertiary sources",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "E-08",
+   "sign": "identification by primary or tertiary sources",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "E-09",
+   "sign": "identification by primary or tertiary sources",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "E-10",
+   "sign": "identification by primary or tertiary sources",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "E-11",
+   "sign": "identification by primary or tertiary sources",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "E-12",
+   "sign": "online presence",
+   "caught": true,
+   "by_rules": [
+    11,
+    38
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "E-13",
+   "sign": "online presence",
+   "caught": true,
+   "by_rules": [
+    38
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "E-14",
+   "sign": "online presence",
+   "caught": true,
+   "by_rules": [
+    38
+   ],
+   "by_script": [],
+   "other_fires": []
+  }
+ ],
+ "control": [
+  {
+   "id": "E-N01",
+   "group": "negative",
+   "date": "2026-12-09",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "E-N02",
+   "group": "negative",
+   "date": "2026-12-09",
+   "flagged": true,
+   "rules": [
+    14
+   ],
+   "script": [],
+   "quotes": [
+    "gives the reason:"
+   ]
+  },
+  {
+   "id": "E-N03",
+   "group": "negative",
+   "date": "2026-12-09",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "E-N04",
+   "group": "negative",
+   "date": "2026-12-09",
+   "flagged": true,
+   "rules": [
+    30
+   ],
+   "script": [],
+   "quotes": [
+    "dates the outage precisely"
+   ]
+  },
+  {
+   "id": "E-N05",
+   "group": "negative",
+   "date": "2026-12-09",
+   "flagged": true,
+   "rules": [
+    41
+   ],
+   "script": [],
+   "quotes": [
+    "status.example-cloud.com/usage"
+   ]
+  },
+  {
+   "id": "E-N06",
+   "group": "negative",
+   "date": "2026-11-17",
+   "flagged": true,
+   "rules": [
+    9
+   ],
+   "script": [],
+   "quotes": [
+    "A fork is a right, not a remedy."
+   ]
+  },
+  {
+   "id": "E-N07",
+   "group": "negative",
+   "date": "2026-11-13",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "E-N08",
+   "group": "negative",
+   "date": "2026-11-10",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "E-N09",
+   "group": "negative",
+   "date": "2026-11-09",
+   "flagged": true,
+   "rules": [
+    12
+   ],
+   "script": [],
+   "quotes": [
+    "from Drupal to Ghost"
+   ]
+  },
+  {
+   "id": "E-N10",
+   "group": "negative",
+   "date": "2026-11-05",
+   "flagged": true,
+   "rules": [
+    13,
+    32
+   ],
+   "script": [],
+   "quotes": [
+    "keeps every copy changeable",
+    "(the typo is theirs)"
+   ]
+  },
+  {
+   "id": "E-N11",
+   "group": "negative",
+   "date": "2026-11-04",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  }
+ ],
+ "summary": {
+  "seeded_total": 14,
+  "seeded_caught": 3,
+  "seeded_rate": 21.4,
+  "control_pre2023_flagged": 0,
+  "control_recent_flagged": 0,
+  "negatives_flagged": 6,
+  "negatives_total": 11,
+  "missed": [
+   "E-01 identification by primary or tertiary sources",
+   "E-02 identification by primary or tertiary sources",
+   "E-03 identification by primary or tertiary sources",
+   "E-04 identification by primary or tertiary sources",
+   "E-05 identification by primary or tertiary sources",
+   "E-06 identification by primary or tertiary sources",
+   "E-07 identification by primary or tertiary sources",
+   "E-08 identification by primary or tertiary sources",
+   "E-09 identification by primary or tertiary sources",
+   "E-10 identification by primary or tertiary sources",
+   "E-11 identification by primary or tertiary sources"
+  ]
+ }
+}

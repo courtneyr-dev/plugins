@@ -1,0 +1,511 @@
+{
+ "seeded": [
+  {
+   "id": "H2-01",
+   "sign": "Undue emphasis on significance, legacy, and broader trends",
+   "caught": true,
+   "by_rules": [
+    37
+   ],
+   "by_script": [],
+   "other_fires": [
+    12
+   ]
+  },
+  {
+   "id": "H2-02",
+   "sign": "Claims that a topic has influenced discussions about related topics",
+   "caught": true,
+   "by_rules": [
+    37
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H2-03",
+   "sign": "Undue emphasis on notability, attribution, and media coverage",
+   "caught": true,
+   "by_rules": [
+    38
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H2-04",
+   "sign": "Undue emphasis on identification by primary or tertiary sources",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H2-05",
+   "sign": "Undue emphasis on online presence",
+   "caught": true,
+   "by_rules": [
+    38
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H2-06",
+   "sign": "Superficial analyses",
+   "caught": true,
+   "by_rules": [
+    3,
+    27
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H2-07",
+   "sign": "Vague expression of connection or association",
+   "caught": true,
+   "by_rules": [
+    35
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H2-08",
+   "sign": "Vague attributions and overgeneralization of opinions",
+   "caught": true,
+   "by_rules": [
+    5
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H2-09",
+   "sign": "Outline-like conclusions about challenges and future prospects",
+   "caught": true,
+   "by_rules": [
+    36
+   ],
+   "by_script": [],
+   "other_fires": [
+    25
+   ]
+  },
+  {
+   "id": "H2-10",
+   "sign": "\"Awards and recognition\" section",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H2-11",
+   "sign": "High density of \"AI vocabulary\" words",
+   "caught": true,
+   "by_rules": [
+    7,
+    27
+   ],
+   "by_script": [],
+   "other_fires": [
+    32
+   ]
+  },
+  {
+   "id": "H2-12",
+   "sign": "Avoidance of basic copulatives (\"is\"/\"are\" phrases)",
+   "caught": true,
+   "by_rules": [
+    8
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H2-13",
+   "sign": "Not just X, but also Y",
+   "caught": true,
+   "by_rules": [
+    9,
+    30
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H2-14",
+   "sign": "Not X, but Y",
+   "caught": true,
+   "by_rules": [
+    32
+   ],
+   "by_script": [],
+   "other_fires": [
+    30
+   ]
+  },
+  {
+   "id": "H2-15",
+   "sign": "Y rather than X",
+   "caught": true,
+   "by_rules": [
+    34
+   ],
+   "by_script": [],
+   "other_fires": [
+    29
+   ]
+  },
+  {
+   "id": "H2-16",
+   "sign": "Leads treating Wikipedia lists or broad article titles as proper nouns",
+   "caught": true,
+   "by_rules": [
+    8
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H2-17",
+   "sign": "Collaborative communication",
+   "caught": true,
+   "by_rules": [
+    20
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H2-18",
+   "sign": "Collaborative communication",
+   "caught": true,
+   "by_rules": [
+    20
+   ],
+   "by_script": [],
+   "other_fires": [
+    22
+   ]
+  },
+  {
+   "id": "H2-19",
+   "sign": "Hedging disclaimers about source availability",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": [
+    39
+   ]
+  },
+  {
+   "id": "H2-20",
+   "sign": "Phrasal templates and placeholder text",
+   "caught": true,
+   "by_rules": [
+    41
+   ],
+   "by_script": [],
+   "other_fires": [
+    23
+   ]
+  },
+  {
+   "id": "H2-21",
+   "sign": "URL placeholders",
+   "caught": true,
+   "by_rules": [
+    42
+   ],
+   "by_script": [
+    "placeholder_token"
+   ],
+   "other_fires": [
+    41
+   ]
+  },
+  {
+   "id": "H2-22",
+   "sign": "Markup irregularities",
+   "caught": true,
+   "by_rules": [
+    40
+   ],
+   "by_script": [
+    "chatbot_artifact"
+   ],
+   "other_fires": [
+    14,
+    33
+   ]
+  },
+  {
+   "id": "H2-23",
+   "sign": "Markup irregularities",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": [
+    16,
+    40
+   ]
+  },
+  {
+   "id": "H2-24",
+   "sign": "utm_source=",
+   "caught": true,
+   "by_rules": [
+    40
+   ],
+   "by_script": [
+    "tracking_url"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "H2-25",
+   "sign": "DOIs that lead to unrelated articles",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H2-26",
+   "sign": "Book citations without page numbers or URLs",
+   "caught": true,
+   "by_rules": [
+    42
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H2-27",
+   "sign": "Canned assurance of adherence to guidelines",
+   "caught": true,
+   "by_rules": [
+    43
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H2-28",
+   "sign": "Specific mentions of preserved/avoided information",
+   "caught": true,
+   "by_rules": [
+    43
+   ],
+   "by_script": [],
+   "other_fires": [
+    43
+   ]
+  },
+  {
+   "id": "H2-29",
+   "sign": "Overemphasis on presence/reliability of citations",
+   "caught": true,
+   "by_rules": [
+    10,
+    43
+   ],
+   "by_script": [],
+   "other_fires": [
+    43
+   ]
+  },
+  {
+   "id": "H2-30",
+   "sign": "Didactic disclaimers",
+   "caught": true,
+   "by_rules": [
+    23
+   ],
+   "by_script": [],
+   "other_fires": []
+  }
+ ],
+ "control": [
+  {
+   "id": "N2-01",
+   "group": "negative",
+   "date": "2026-11-24",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N2-02",
+   "group": "negative",
+   "date": "2026-11-20",
+   "flagged": true,
+   "rules": [
+    34
+   ],
+   "script": [],
+   "quotes": [
+    "That's sponsor approval, not a budget vote"
+   ]
+  },
+  {
+   "id": "N2-03",
+   "group": "negative",
+   "date": "2026-11-19",
+   "flagged": true,
+   "rules": [
+    34
+   ],
+   "script": [],
+   "quotes": [
+    "not a statement anyone made"
+   ]
+  },
+  {
+   "id": "N2-04",
+   "group": "negative",
+   "date": "2026-11-18",
+   "flagged": true,
+   "rules": [
+    34
+   ],
+   "script": [],
+   "quotes": [
+    "unknown isn't the same as absent"
+   ]
+  },
+  {
+   "id": "N2-05",
+   "group": "negative",
+   "date": "2026-11-12",
+   "flagged": true,
+   "rules": [
+    28
+   ],
+   "script": [],
+   "quotes": [
+    "work no tool logs waits for a person to record it"
+   ]
+  },
+  {
+   "id": "N2-06",
+   "group": "negative",
+   "date": "2026-10-21",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N2-07",
+   "group": "negative",
+   "date": "2026-10-20",
+   "flagged": true,
+   "rules": [
+    33
+   ],
+   "script": [],
+   "quotes": [
+    "Cluster by rule plus element."
+   ]
+  },
+  {
+   "id": "N2-08",
+   "group": "negative",
+   "date": "2026-11-12",
+   "flagged": true,
+   "rules": [
+    33
+   ],
+   "script": [],
+   "quotes": [
+    "no badge, no credit list"
+   ]
+  },
+  {
+   "id": "N2-09",
+   "group": "negative",
+   "date": "",
+   "flagged": true,
+   "rules": [],
+   "script": [
+    "placeholder_token"
+   ],
+   "quotes": []
+  },
+  {
+   "id": "N2-10",
+   "group": "negative",
+   "date": "",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N2-11",
+   "group": "negative",
+   "date": "",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N2-12",
+   "group": "negative",
+   "date": "",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N2-13",
+   "group": "negative",
+   "date": "",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N2-14",
+   "group": "negative",
+   "date": "",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N2-15",
+   "group": "negative",
+   "date": "",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  }
+ ],
+ "summary": {
+  "seeded_total": 30,
+  "seeded_caught": 25,
+  "seeded_rate": 83.3,
+  "control_pre2023_flagged": 0,
+  "control_recent_flagged": 0,
+  "negatives_flagged": 7,
+  "negatives_total": 15,
+  "missed": [
+   "H2-04 Undue emphasis on identification by primary or tertiary sources",
+   "H2-10 \"Awards and recognition\" section",
+   "H2-19 Hedging disclaimers about source availability",
+   "H2-23 Markup irregularities",
+   "H2-25 DOIs that lead to unrelated articles"
+  ]
+ }
+}

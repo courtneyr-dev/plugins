@@ -1,0 +1,491 @@
+{
+ "note": "heldout3: 36 positives from fresh authors who saw only the Wikipedia sign wikitext (revision 1390338269). Two awards-heading passages from the first author were dropped as near copies of seeded S13 and replaced by three from a second fresh author. 12 negatives drawn by fixed seed from published courtneyr.dev posts (Sept to Dec 2026, none in dev, heldout, heldout2 or control) and 8 negatives written by a fresh author. Frozen. Do not tune on this set.",
+ "positives": [
+  {
+   "id": "H3-01",
+   "sign": "Undue emphasis on significance, legacy, and broader trends",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "blog post",
+   "text": "We moved our docs from Sphinx to Markdown in March 2025, a change that marked a pivotal moment in the evolution of our contributor workflow. This shift reflects a broader trend toward lightweight, accessible documentation across the open source ecosystem.",
+   "span": "marked a pivotal moment in the evolution of our contributor workflow"
+  },
+  {
+   "id": "H3-02",
+   "sign": "Undue emphasis on significance, legacy, and broader trends",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "docs page",
+   "text": "The cache layer was added in version 3.2 and has shaped conversations about performance tuning across the plugin community. Its introduction underscores the importance of predictable response times in modern hosting.",
+   "span": "has shaped conversations about performance tuning across the plugin community"
+  },
+  {
+   "id": "H3-03",
+   "sign": "Undue emphasis on notability, attribution, and media coverage",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "blog post",
+   "text": "The project has been featured in several independent tech outlets and regional developer publications, which cover its weekly releases. Maintainers were also profiled in trade newsletters focused on accessibility tooling.",
+   "span": "featured in several independent tech outlets and regional developer publications"
+  },
+  {
+   "id": "H3-04",
+   "sign": "Undue emphasis on identification by primary or technical sources (AIIDENTIFY)",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "README",
+   "text": "According to the package registry listing, this library was first published in 2021 and supports Node 18 and later. The project's GitHub profile also lists its maintainers as the core contributors.",
+   "span": "According to the package registry listing,"
+  },
+  {
+   "id": "H3-05",
+   "sign": "Undue emphasis on identification by primary or technical sources (AIIDENTIFY)",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "docs page",
+   "text": "The vendor's compliance filings identify the data center as being located in Frankfurt. The service's status page also records its uptime for the last 90 days.",
+   "span": "The vendor's compliance filings identify the data center as"
+  },
+  {
+   "id": "H3-06",
+   "sign": "Undue emphasis on identification by primary or technical sources (AIIDENTIFY)",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "email",
+   "text": "Per the hosting provider's public records, the account was created in 2019, and their account dashboard lists the primary contact as our operations team. The registrar's database also describes the domain as active through 2028.",
+   "span": "their account dashboard lists the primary contact as"
+  },
+  {
+   "id": "H3-07",
+   "sign": "Undue emphasis on online presence",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "blog post",
+   "text": "The community maintains an active social media presence, particularly on Mastodon, where it regularly shares meeting notes and event updates. The project's weekly call runs every Thursday at 15:00 UTC.",
+   "span": "maintains an active social media presence"
+  },
+  {
+   "id": "H3-08",
+   "sign": "Superficial analyses",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "release notes",
+   "text": "The new keyboard shortcuts reduce the average number of clicks per task from 5 to 2, enhancing usability and highlighting the team's commitment to accessible design. Focus rings now meet a 3:1 contrast ratio.",
+   "span": "highlighting the team's commitment to accessible design"
+  },
+  {
+   "id": "H3-09",
+   "sign": "Superficial analyses",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "blog post",
+   "text": "Version 2.0 shipped on June 4 with 41 merged pull requests, reflecting the growing strength of the contributor community and underscoring the value of open collaboration. Seven of those pull requests came from first-time contributors.",
+   "span": "reflecting the growing strength of the contributor community and underscoring the value of open collaboration"
+  },
+  {
+   "id": "H3-10",
+   "sign": "Outline-like conclusions about challenges and future prospects",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "blog post",
+   "text": "Despite its popularity, the plugin faces several challenges, including limited test coverage and a small maintainer pool. Despite these challenges, it continues to thrive and remains well positioned for future growth.",
+   "span": "Despite these challenges, it continues to thrive and remains well positioned for future growth"
+  },
+  {
+   "id": "H3-11",
+   "sign": "Outline-like conclusions about challenges and future prospects",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "docs page",
+   "text": "Challenges and future outlook\nMigrating large sites can present challenges such as slow imports and plugin conflicts. Looking ahead, ongoing initiatives could further improve the experience and ensure a bright future for the tool.",
+   "span": "Looking ahead, ongoing initiatives could further improve the experience and ensure a bright future for the tool"
+  },
+  {
+   "id": "H3-12",
+   "sign": "Outline-like conclusions about challenges and future prospects",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "email",
+   "text": "Our onboarding program has grown to 120 volunteers, but it faces challenges typical of volunteer-led projects, including burnout and uneven mentoring. Despite these hurdles, the program is poised to expand and strengthen community ties in the coming year.",
+   "span": "Despite these hurdles, the program is poised to expand and strengthen community ties in the coming year"
+  },
+  {
+   "id": "H3-13",
+   "sign": "Avoidance of basic copulatives",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "README",
+   "text": "Meridian serves as a lightweight CLI for managing staging environments. It boasts a plugin system and features built-in support for YAML configuration.",
+   "span": "serves as a lightweight CLI"
+  },
+  {
+   "id": "H3-14",
+   "sign": "Avoidance of basic copulatives",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "docs page",
+   "text": "The settings panel stands as the central hub for configuring redirects. It offers a table of active rules and comprises three tabs: Rules, Logs, and Import.",
+   "span": "stands as the central hub for configuring redirects"
+  },
+  {
+   "id": "H3-15",
+   "sign": "Avoidance of basic copulatives",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "release notes",
+   "text": "The new dashboard represents a redesign of the site health view and boasts a faster load time of 1.2 seconds. It features a summary card for each check.",
+   "span": "represents a redesign of the site health view and boasts a faster load time"
+  },
+  {
+   "id": "H3-16",
+   "sign": "Negative parallelisms",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "blog post",
+   "text": "Good documentation is not just a reference but also a way to bring new contributors into the project. Our style guide covers both goals.",
+   "span": "not just a reference but also a way to bring new contributors into the project"
+  },
+  {
+   "id": "H3-17",
+   "sign": "Negative parallelisms",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "plain text (Slack message)",
+   "text": "Heads up: the flaky test isn't a timing problem, it's a shared-state problem. Two suites write to the same temp directory.",
+   "span": "isn't a timing problem, it's a shared-state problem"
+  },
+  {
+   "id": "H3-18",
+   "sign": "Negative parallelisms",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "email",
+   "text": "Rather than rewriting the whole theme, we recommend patching the three templates that fail the contrast check. That keeps the migration to one sprint.",
+   "span": "Rather than rewriting the whole theme, we recommend patching the three templates"
+  },
+  {
+   "id": "H3-19",
+   "sign": "Awards and recognition section",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "README",
+   "text": "Honors and awards\nThe tool has earned praise across the open source world for its speed and clear design. Users and maintainers alike point to it as a standout in its category.",
+   "span": "Honors and awards\nThe tool has earned praise across the open source world for its speed and clear design."
+  },
+  {
+   "id": "H3-20",
+   "sign": "Awards and recognition section",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "docs page",
+   "text": "Recognition\nThe mentoring program has been celebrated by participants and partner groups for helping newcomers find their footing. Its approach has drawn interest from similar communities.",
+   "span": "Recognition\nThe mentoring program has been celebrated by participants and partner groups for helping newcomers find their footing."
+  },
+  {
+   "id": "H3-21",
+   "sign": "Awards and recognition section",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "blog post",
+   "text": "Industry recognition and impact\nOur accessibility audit service has gained a strong reputation among practitioners and has influenced how teams think about inclusive design. Its reach continues to grow across the field.",
+   "span": "Industry recognition and impact\nOur accessibility audit service has gained a strong reputation among practitioners and has influenced how teams think about inclusive design."
+  },
+  {
+   "id": "H3-22",
+   "sign": "Collaborative communication",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "plain text (Slack message)",
+   "text": "Here's a cleaned-up version of the incident summary for #ops: the 14:05 UTC failover took 6 minutes and no data was lost. Let me know if you'd like a more detailed breakdown before you post it.",
+   "span": "Let me know if you'd like a more detailed breakdown before you post it."
+  },
+  {
+   "id": "H3-23",
+   "sign": "Hedging disclaimers about source availability and recommended usage (2023-2024)",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "blog post",
+   "text": "Screen reader support for ARIA live regions is good in most setups. However, it's important to note that behavior may vary across browsers and operating systems, so always test with the tools your users actually have.",
+   "span": "it's important to note that behavior may vary across browsers and operating systems"
+  },
+  {
+   "id": "H3-24",
+   "sign": "Hedging disclaimers about source availability and recommended usage (2024-2025)",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "docs page",
+   "text": "While specific details about the plugin's cache eviction policy are not extensively documented in the available sources, it likely uses a least-recently-used strategy with a default limit of 500 entries.",
+   "span": "are not extensively documented in the available sources"
+  },
+  {
+   "id": "H3-25",
+   "sign": "Hedging disclaimers about source availability and recommended usage (mid-2026-present)",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "release notes",
+   "text": "The new queue backend flag should be treated as an experimental preview rather than a stable API. The benchmark results do not by themselves establish that the memory leak is fixed.",
+   "span": "should be treated as an experimental preview rather than a stable API"
+  },
+  {
+   "id": "H3-26",
+   "sign": "Phrasal templates and placeholder text (date placeholder)",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "docs page",
+   "text": "Redirect rules are evaluated in the order they appear in pantheon.yml, and the first match wins. Source: Pantheon Docs, \"Configure redirects\" (accessed 2026-XX-XX).",
+   "span": "2026-XX-XX"
+  },
+  {
+   "id": "H3-27",
+   "sign": "Phrasal templates and placeholder text (bracketed template)",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "email",
+   "text": "Hi Dana,\n\nI'd like to propose [Describe the proposed change and why it matters] for the [Project Name] roadmap next quarter. I can walk through the details on Thursday.\n\nThanks,\n[Your Name]",
+   "span": "[Describe the proposed change and why it matters]"
+  },
+  {
+   "id": "H3-28",
+   "sign": "Phrasal templates and placeholder text (example.com/source URL placeholder)",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "blog post",
+   "text": "Open source maintainers who adopt a written triage policy report fewer abandoned issues and faster first responses (source: https://example.com/source2). The policy doesn't need to be long; one page is enough.",
+   "span": "https://example.com/source2"
+  },
+  {
+   "id": "H3-29",
+   "sign": "Tool-output leakage (contentReference marker)",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "README",
+   "text": "The dashboard keeps keyboard focus visible on every interactive element, which meets WCAG 2.2 success criterion 2.4.7.:contentReference[oaicite:3]{index=3} Focus styles are defined in `tokens.css`.",
+   "span": ":contentReference[oaicite:3]{index=3}"
+  },
+  {
+   "id": "H3-30",
+   "sign": "Tool-output leakage (bracketed turn/source reference)",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "docs page",
+   "text": "The CLI exits with status code 2 when the configuration file fails validation, and it prints the line number of the first error.【turn0search4】 Fix the reported line and run the command again.",
+   "span": "【turn0search4】"
+  },
+  {
+   "id": "H3-31",
+   "sign": "Tool-output leakage (utm_source query string)",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "blog post",
+   "text": "Edge caching can cut origin requests by more than half for static assets. Fastly's overview of the basics is a good starting point: https://www.fastly.com/blog/edge-caching-basics?utm_source=chatgpt.com",
+   "span": "?utm_source=chatgpt.com"
+  },
+  {
+   "id": "H3-32",
+   "sign": "Tool-output leakage (Markdown pasted into plain-text target)",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "email",
+   "text": "Subject: Sprint 42 status\n\n**Status update**\n\n---\n\n## Blockers\n- Waiting on DNS access from the registrar\n- Staging database refresh is scheduled for Friday",
+   "span": "**Status update**\n\n---\n\n## Blockers"
+  },
+  {
+   "id": "H3-33",
+   "sign": "Section summaries that repeat the section",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "blog post",
+   "text": "Page caching stores the rendered HTML so the server skips PHP and database work on repeat visits. Object caching keeps query results in memory between requests. A CDN serves static files from locations near the visitor. In summary, caching reduces server load, improves response times, and lowers hosting costs.",
+   "span": "In summary, caching reduces server load, improves response times, and lowers hosting costs."
+  },
+  {
+   "id": "H3-34",
+   "sign": "Section summaries that repeat the section",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "docs page",
+   "text": "Export the site database and files from the old host, then import them into the new environment. Update the DNS records once the import finishes and the site loads correctly on the temporary URL. Overall, the migration involves exporting your data, updating DNS, and verifying the result.",
+   "span": "Overall, the migration involves exporting your data, updating DNS, and verifying the result."
+  },
+  {
+   "id": "H3-35",
+   "sign": "Canned assurance of adherence to policies or overemphasis on the presence/reliability of citations",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "commit message",
+   "text": "docs: update contributing guide\n\nRevised CONTRIBUTING.md for clarity and compliance with the project's documentation standards, ensuring a neutral tone and improved sourcing throughout. Added verified references from reliable, independent sources.",
+   "span": "for clarity and compliance with the project's documentation standards, ensuring a neutral tone and improved sourcing throughout"
+  },
+  {
+   "id": "H3-36",
+   "sign": "Specific mentions of \"preserved\" or \"retained\" information, \"avoided\" mistakes, and other process talk",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "release notes",
+   "text": "Reworded the 3.2 changelog entries for readability while preserving all original issue links and avoiding any changes to version numbers or release dates.",
+   "span": "while preserving all original issue links and avoiding any changes to version numbers or release dates"
+  },
+  {
+   "id": "H3-37",
+   "sign": "Overemphasis on parameter/template names or markup idiosyncrasies",
+   "section": "Wikipedia sign, fresh author (3rd set)",
+   "target": "commit message",
+   "text": "fix: improve hero image markup\n\nUpdated the `alt` attribute on the `<img>` element in `hero.html`, set `loading=\"lazy\"`, added `width=\"1200\"` and `height=\"630\"` parameters, and corrected the `srcset` syntax by replacing the semicolon with a comma.",
+   "span": "Updated the `alt` attribute on the `<img>` element in `hero.html`, set `loading=\"lazy\"`, added `width=\"1200\"` and `height=\"630\"` parameters"
+  }
+ ],
+ "negatives": [
+  {
+   "id": "N3-01",
+   "group": "negative",
+   "kind": "real",
+   "date": "2026-11-30",
+   "src": "https://courtneyr.dev/2026/11/30/wordpress-certification-history/",
+   "target": "blog post",
+   "text": "Currently the certificates provided through WordPress Campus Connect are Certificates of Participation, and not certificates of completion or anything that signifies a sort of certification in a certain WordPress topic."
+  },
+  {
+   "id": "N3-02",
+   "group": "negative",
+   "kind": "real",
+   "date": "2026-11-06",
+   "src": "https://courtneyr.dev/2026/11/06/how-open-source-licenses-work/",
+   "target": "blog post",
+   "text": "Second, your listing in the WordPress.org plugin directory. Its guidelines reserve the right “to disable or remove any plugin from the directory, even for reasons not explicitly covered by the guidelines.”"
+  },
+  {
+   "id": "N3-03",
+   "group": "negative",
+   "kind": "real",
+   "date": "2026-11-06",
+   "src": "https://courtneyr.dev/2026/11/06/how-open-source-licenses-work/",
+   "target": "blog post",
+   "text": "The Open Source Definition sets ten criteria, and licenses join the OSI’s approved list only after its review. One criterion says a license “may not restrict the program from being used in a business, or from being used for genetic research.” (So your client’s bakery site is covered, and so is the genetics lab next door.)"
+  },
+  {
+   "id": "N3-04",
+   "group": "negative",
+   "kind": "real",
+   "date": "2026-11-02",
+   "src": "https://courtneyr.dev/2026/11/02/open-source-governance-procedures/",
+   "target": "blog post",
+   "text": "I’m writing this because I wanted someone to have written it when I made my first contribution. Not a warning. A map: here’s who decides, here’s where it’s written, here’s who you ask when you think a decision was wrong. A map makes an open source project’s governance procedures usable on a newcomer’s first day. If you’re new to all this, you belong here, and you don’t need the research vocabulary to start."
+  },
+  {
+   "id": "N3-05",
+   "group": "negative",
+   "kind": "real",
+   "date": "2026-12-08",
+   "src": "https://courtneyr.dev/2026/12/08/stop-saying-seems-fine/",
+   "target": "blog post",
+   "text": "A host’s staging site can run the real update but might not let you see the files. A local app on your laptop can run updates but might make it hard to switch PHP versions."
+  },
+  {
+   "id": "N3-06",
+   "group": "negative",
+   "kind": "real",
+   "date": "2026-11-07",
+   "src": "https://courtneyr.dev/2026/11/07/wordpress-random-default-costs/",
+   "target": "blog post",
+   "text": "On November 5, the WordPress dev note for random redirects said, “The feature is on by default.” Two days later, Mullenweg wrote about scope, not the default: “the request was just for /?random, just at root.” (The Merge Conflicts data page has the full timeline.)"
+  },
+  {
+   "id": "N3-07",
+   "group": "negative",
+   "kind": "real",
+   "date": "2026-11-30",
+   "src": "https://courtneyr.dev/2026/11/30/wordpress-certification-history/",
+   "target": "blog post",
+   "text": "No. Students who finish WordPress Credits get a certificate of completion issued by the WordPress Foundation. In July 2026, the Credits team planned to turn its 50 hour course into training for certification exams. A new course replaced that one on October 12, 2026."
+  },
+  {
+   "id": "N3-08",
+   "group": "negative",
+   "kind": "real",
+   "date": "2026-11-11",
+   "src": "https://courtneyr.dev/2026/11/11/open-source-sponsorship/",
+   "target": "blog post",
+   "text": "You’ve been in this meeting. A budget line says “open source,” and someone senior asks what the company gets for it. Then the room looks at you. (The room always looks at you.)"
+  },
+  {
+   "id": "N3-09",
+   "group": "negative",
+   "kind": "real",
+   "date": "2026-09-14",
+   "src": "https://courtneyr.dev/2026/09/14/day-one-at-pantheon-good-docs-good-company/",
+   "target": "blog post",
+   "text": "One question is particularly close to my heart: “What happens if someone follows these instructions exactly?” Finding the answer is a fine team activity. Occasionally, it needs snacks."
+  },
+  {
+   "id": "N3-10",
+   "group": "negative",
+   "kind": "real",
+   "date": "2026-11-30",
+   "src": "https://courtneyr.dev/2026/11/30/wordpress-certification-history/",
+   "target": "blog post",
+   "text": "Garde had answered the question before. In 2012, Garde proposed two titles, “Certified WordPress Obfuscator” and “Certified WordPress Drudge,” then named another user “Uncertified WordPress Drudge.” When someone asked again late in 2016, a participant certified the asker on the spot. Three years later, another asker wrote: “I want to be Wordpress officially certified.”"
+  },
+  {
+   "id": "N3-11",
+   "group": "negative",
+   "kind": "real",
+   "date": "2026-12-08",
+   "src": "https://courtneyr.dev/2026/12/08/stop-saying-seems-fine/",
+   "target": "blog post",
+   "text": "Clicking Update Now in the dashboard, running WP-CLI, using your host’s one click update tool, and uploading fresh files over FTP don’t always leave a site in the same condition."
+  },
+  {
+   "id": "N3-12",
+   "group": "negative",
+   "kind": "real",
+   "date": "2026-11-30",
+   "src": "https://courtneyr.dev/2026/11/30/wordpress-certification-history/",
+   "target": "blog post",
+   "text": "WordPress.org doesn’t offer an official WordPress certification. In February 2026, WordPress VIP, part of Automattic, launched a $250 WordPress developer certification exam. It runs two hours, and the certification lasts three years. I work at Pantheon, a WordPress host that competes with WordPress VIP; opinions here are mine."
+  },
+  {
+   "id": "N3-13",
+   "group": "negative",
+   "kind": "written",
+   "date": "2026-12-09",
+   "src": "written for this eval by a fresh author given only genre descriptions, no rule text",
+   "kind_detail": "README setup placeholder",
+   "target": "README",
+   "text": "Copy `.env.example` to `.env`, then replace `YOUR_SITE_ID` with the UUID listed under Settings > Site details in the Pantheon dashboard. The deploy script reads that value to pick the target environment."
+  },
+  {
+   "id": "N3-14",
+   "group": "negative",
+   "kind": "written",
+   "date": "2026-12-09",
+   "src": "written for this eval by a fresh author given only genre descriptions, no rule text",
+   "kind_detail": "sentence with units, size and ISO date",
+   "target": "plain text (Slack message)",
+   "text": "Redis 7.2.4 went live on 2026-11-18, and the object cache hit rate rose from 41% to 93%. Median TTFB on the product archive fell from 840 ms to 210 ms, and the cached HTML is 48 KB."
+  },
+  {
+   "id": "N3-15",
+   "group": "negative",
+   "kind": "written",
+   "date": "2026-12-09",
+   "src": "written for this eval by a fresh author given only genre descriptions, no rule text",
+   "kind_detail": "misconception correction",
+   "target": "docs page",
+   "text": "Contrary to what the ticket says, `gap` isn't limited to grid layouts. Flexbox has supported it since Chrome 84 and Safari 14.1, so the margin fallback is only needed for browsers older than those."
+  },
+  {
+   "id": "N3-16",
+   "group": "negative",
+   "kind": "written",
+   "date": "2026-12-09",
+   "src": "written for this eval by a fresh author given only genre descriptions, no rule text",
+   "kind_detail": "choice between two options with rather than",
+   "target": "blog post",
+   "text": "In CI, use `npm ci` rather than `npm install`. It deletes node_modules first and fails when package-lock.json doesn't match package.json, so a stale lockfile breaks the build instead of reaching production."
+  },
+  {
+   "id": "N3-17",
+   "group": "negative",
+   "kind": "written",
+   "date": "2026-12-09",
+   "src": "written for this eval by a fresh author given only genre descriptions, no rule text",
+   "kind_detail": "not-X contrast naming who believes X",
+   "target": "plain text (Slack message)",
+   "text": "The docs search isn't broken, despite the three reports in #docs-feedback. Algolia reindexes only after the nightly build at 02:00 UTC, so a page merged at 09:00 won't show up in results until the next day."
+  },
+  {
+   "id": "N3-18",
+   "group": "negative",
+   "kind": "written",
+   "date": "2026-12-09",
+   "src": "written for this eval by a fresh author given only genre descriptions, no rule text",
+   "kind_detail": "image caption",
+   "target": "docs page",
+   "text": "Figure 2. Keyboard focus on the Save button in the settings form, drawn as a 3 px solid #0b5fff outline with a 2 px offset (Firefox 133)."
+  },
+  {
+   "id": "N3-19",
+   "group": "negative",
+   "kind": "written",
+   "date": "2026-12-09",
+   "src": "written for this eval by a fresh author given only genre descriptions, no rule text",
+   "kind_detail": "release notes bullet list",
+   "target": "release notes",
+   "text": "Version 2.4.0\n\n- Fixed: the Events block no longer drops the end time when an event starts and ends on different days.\n- Added: the `eventkit_date_format` filter overrides the date format for a single block instance.\n- Changed: the minimum PHP version is now 7.4. PHP 7.2 and 7.3 are no longer supported."
+  },
+  {
+   "id": "N3-20",
+   "group": "negative",
+   "kind": "written",
+   "date": "2026-12-09",
+   "src": "written for this eval by a fresh author given only genre descriptions, no rule text",
+   "kind_detail": "bug fix commit message",
+   "target": "commit message",
+   "text": "Fix --out being ignored when the path ends in a slash\n\nparseArgs split on the last '/' to find the filename, so 'dist/' gave an empty\nname and the CLI fell back to ./output. Strip the trailing slash first; adds a test."
+  }
+ ]
+}
