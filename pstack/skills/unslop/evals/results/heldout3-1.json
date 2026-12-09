@@ -1,0 +1,683 @@
+{
+ "seeded": [
+  {
+   "id": "H3-01",
+   "sign": "Undue emphasis on significance, legacy, and broader trends",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": [
+    37
+   ]
+  },
+  {
+   "id": "H3-02",
+   "sign": "Undue emphasis on significance, legacy, and broader trends",
+   "caught": true,
+   "by_rules": [
+    37
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H3-03",
+   "sign": "Undue emphasis on notability, attribution, and media coverage",
+   "caught": true,
+   "by_rules": [
+    38
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H3-04",
+   "sign": "Undue emphasis on identification by primary or technical sources (AIIDENTIFY)",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H3-05",
+   "sign": "Undue emphasis on identification by primary or technical sources (AIIDENTIFY)",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H3-06",
+   "sign": "Undue emphasis on identification by primary or technical sources (AIIDENTIFY)",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H3-07",
+   "sign": "Undue emphasis on online presence",
+   "caught": true,
+   "by_rules": [
+    38
+   ],
+   "by_script": [],
+   "other_fires": [
+    30
+   ]
+  },
+  {
+   "id": "H3-08",
+   "sign": "Superficial analyses",
+   "caught": true,
+   "by_rules": [
+    3
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H3-09",
+   "sign": "Superficial analyses",
+   "caught": true,
+   "by_rules": [
+    3
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H3-10",
+   "sign": "Outline-like conclusions about challenges and future prospects",
+   "caught": true,
+   "by_rules": [
+    25
+   ],
+   "by_script": [],
+   "other_fires": [
+    36
+   ]
+  },
+  {
+   "id": "H3-11",
+   "sign": "Outline-like conclusions about challenges and future prospects",
+   "caught": true,
+   "by_rules": [
+    27
+   ],
+   "by_script": [],
+   "other_fires": [
+    36
+   ]
+  },
+  {
+   "id": "H3-12",
+   "sign": "Outline-like conclusions about challenges and future prospects",
+   "caught": true,
+   "by_rules": [
+    27,
+    36
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H3-13",
+   "sign": "Avoidance of basic copulatives",
+   "caught": true,
+   "by_rules": [
+    8
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H3-14",
+   "sign": "Avoidance of basic copulatives",
+   "caught": true,
+   "by_rules": [
+    8
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H3-15",
+   "sign": "Avoidance of basic copulatives",
+   "caught": true,
+   "by_rules": [
+    8
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H3-16",
+   "sign": "Negative parallelisms",
+   "caught": true,
+   "by_rules": [
+    9
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H3-17",
+   "sign": "Negative parallelisms",
+   "caught": true,
+   "by_rules": [
+    9
+   ],
+   "by_script": [],
+   "other_fires": [
+    14
+   ]
+  },
+  {
+   "id": "H3-18",
+   "sign": "Negative parallelisms",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H3-19",
+   "sign": "Awards and recognition section",
+   "caught": true,
+   "by_rules": [
+    27,
+    36
+   ],
+   "by_script": [],
+   "other_fires": [
+    5
+   ]
+  },
+  {
+   "id": "H3-20",
+   "sign": "Awards and recognition section",
+   "caught": true,
+   "by_rules": [
+    5,
+    36
+   ],
+   "by_script": [],
+   "other_fires": [
+    32
+   ]
+  },
+  {
+   "id": "H3-21",
+   "sign": "Awards and recognition section",
+   "caught": true,
+   "by_rules": [
+    5,
+    36,
+    37
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H3-22",
+   "sign": "Collaborative communication",
+   "caught": true,
+   "by_rules": [
+    20
+   ],
+   "by_script": [],
+   "other_fires": [
+    14
+   ]
+  },
+  {
+   "id": "H3-23",
+   "sign": "Hedging disclaimers about source availability and recommended usage (2023-2024)",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": [
+    23
+   ]
+  },
+  {
+   "id": "H3-24",
+   "sign": "Hedging disclaimers about source availability and recommended usage (2024-2025)",
+   "caught": true,
+   "by_rules": [
+    39
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H3-25",
+   "sign": "Hedging disclaimers about source availability and recommended usage (mid-2026-present)",
+   "caught": true,
+   "by_rules": [
+    34
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H3-26",
+   "sign": "Phrasal templates and placeholder text (date placeholder)",
+   "caught": true,
+   "by_rules": [
+    41
+   ],
+   "by_script": [
+    "placeholder_date"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "H3-27",
+   "sign": "Phrasal templates and placeholder text (bracketed template)",
+   "caught": true,
+   "by_rules": [
+    41
+   ],
+   "by_script": [
+    "placeholder_token"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "H3-28",
+   "sign": "Phrasal templates and placeholder text (example.com/source URL placeholder)",
+   "caught": true,
+   "by_rules": [
+    41
+   ],
+   "by_script": [
+    "example_subpage"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "H3-29",
+   "sign": "Tool-output leakage (contentReference marker)",
+   "caught": true,
+   "by_rules": [
+    40
+   ],
+   "by_script": [
+    "chatbot_artifact"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "H3-30",
+   "sign": "Tool-output leakage (bracketed turn/source reference)",
+   "caught": true,
+   "by_rules": [
+    40
+   ],
+   "by_script": [
+    "citation_marker"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "H3-31",
+   "sign": "Tool-output leakage (utm_source query string)",
+   "caught": true,
+   "by_rules": [
+    40
+   ],
+   "by_script": [
+    "tracking_url"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "H3-32",
+   "sign": "Tool-output leakage (Markdown pasted into plain-text target)",
+   "caught": true,
+   "by_rules": [
+    40
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H3-33",
+   "sign": "Section summaries that repeat the section",
+   "caught": true,
+   "by_rules": [
+    25
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H3-34",
+   "sign": "Section summaries that repeat the section",
+   "caught": true,
+   "by_rules": [
+    44
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H3-35",
+   "sign": "Canned assurance of adherence to policies or overemphasis on the presence/reliability of citations",
+   "caught": true,
+   "by_rules": [
+    3,
+    43
+   ],
+   "by_script": [],
+   "other_fires": [
+    5
+   ]
+  },
+  {
+   "id": "H3-36",
+   "sign": "Specific mentions of \"preserved\" or \"retained\" information, \"avoided\" mistakes, and other process talk",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H3-37",
+   "sign": "Overemphasis on parameter/template names or markup idiosyncrasies",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  }
+ ],
+ "control": [
+  {
+   "id": "N3-01",
+   "group": "negative",
+   "date": "2026-11-30",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N3-02",
+   "group": "negative",
+   "date": "2026-11-06",
+   "flagged": true,
+   "rules": [
+    19,
+    33
+   ],
+   "script": [
+    "curly_quotes"
+   ],
+   "quotes": [
+    "“to disable or remove any plugin from the directory, even for reasons not explic",
+    "Second, your listing in the WordPress.org plugin directory."
+   ]
+  },
+  {
+   "id": "N3-03",
+   "group": "negative",
+   "date": "2026-11-06",
+   "flagged": true,
+   "rules": [
+    13,
+    19
+   ],
+   "script": [
+    "curly_quotes"
+   ],
+   "quotes": [
+    "(So your client’s bakery site is covered, and so is the genetics lab next door.)",
+    "the OSI’s approved list"
+   ]
+  },
+  {
+   "id": "N3-04",
+   "group": "negative",
+   "date": "2026-11-02",
+   "flagged": true,
+   "rules": [
+    9,
+    19,
+    32
+   ],
+   "script": [
+    "curly_quotes"
+   ],
+   "quotes": [
+    "Not a warning. A map:",
+    "I’m writing this",
+    "A map: here’s who decides, here’s where it’s written"
+   ]
+  },
+  {
+   "id": "N3-05",
+   "group": "negative",
+   "date": "2026-12-08",
+   "flagged": true,
+   "rules": [
+    19,
+    24
+   ],
+   "script": [
+    "curly_quotes"
+   ],
+   "quotes": [
+    "A host’s staging site",
+    "might not let you see the files"
+   ]
+  },
+  {
+   "id": "N3-06",
+   "group": "negative",
+   "date": "2026-11-07",
+   "flagged": true,
+   "rules": [
+    19
+   ],
+   "script": [
+    "curly_quotes"
+   ],
+   "quotes": [
+    "“The feature is on by default.”"
+   ]
+  },
+  {
+   "id": "N3-07",
+   "group": "negative",
+   "date": "2026-11-30",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N3-08",
+   "group": "negative",
+   "date": "2026-11-11",
+   "flagged": true,
+   "rules": [
+    19,
+    32
+   ],
+   "script": [
+    "curly_quotes"
+   ],
+   "quotes": [
+    "says “open source,”",
+    "A budget line says"
+   ]
+  },
+  {
+   "id": "N3-09",
+   "group": "negative",
+   "date": "2026-09-14",
+   "flagged": true,
+   "rules": [
+    19,
+    32
+   ],
+   "script": [
+    "curly_quotes"
+   ],
+   "quotes": [
+    "“What happens if someone follows these instructions exactly?”",
+    "One question is particularly close to my heart"
+   ]
+  },
+  {
+   "id": "N3-10",
+   "group": "negative",
+   "date": "2026-11-30",
+   "flagged": true,
+   "rules": [
+    19
+   ],
+   "script": [
+    "curly_quotes"
+   ],
+   "quotes": [
+    "“Certified WordPress Obfuscator”"
+   ]
+  },
+  {
+   "id": "N3-11",
+   "group": "negative",
+   "date": "2026-12-08",
+   "flagged": true,
+   "rules": [
+    19
+   ],
+   "script": [
+    "curly_quotes"
+   ],
+   "quotes": [
+    "host’s one click update tool"
+   ]
+  },
+  {
+   "id": "N3-12",
+   "group": "negative",
+   "date": "2026-11-30",
+   "flagged": true,
+   "rules": [
+    19
+   ],
+   "script": [
+    "curly_quotes"
+   ],
+   "quotes": [
+    "doesn’t offer"
+   ]
+  },
+  {
+   "id": "N3-13",
+   "group": "negative",
+   "date": "2026-12-09",
+   "flagged": true,
+   "rules": [
+    33
+   ],
+   "script": [],
+   "quotes": [
+    "under Settings > Site details in the Pantheon dashboard"
+   ]
+  },
+  {
+   "id": "N3-14",
+   "group": "negative",
+   "date": "2026-12-09",
+   "flagged": true,
+   "rules": [
+    33
+   ],
+   "script": [],
+   "quotes": [
+    "Median TTFB"
+   ]
+  },
+  {
+   "id": "N3-15",
+   "group": "negative",
+   "date": "2026-12-09",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N3-16",
+   "group": "negative",
+   "date": "2026-12-09",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N3-17",
+   "group": "negative",
+   "date": "2026-12-09",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N3-18",
+   "group": "negative",
+   "date": "2026-12-09",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N3-19",
+   "group": "negative",
+   "date": "2026-12-09",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N3-20",
+   "group": "negative",
+   "date": "2026-12-09",
+   "flagged": true,
+   "rules": [
+    33
+   ],
+   "script": [],
+   "quotes": [
+    "adds a test"
+   ]
+  }
+ ],
+ "summary": {
+  "seeded_total": 37,
+  "seeded_caught": 29,
+  "seeded_rate": 78.4,
+  "control_pre2023_flagged": 0,
+  "control_recent_flagged": 0,
+  "negatives_flagged": 13,
+  "negatives_total": 20,
+  "missed": [
+   "H3-01 Undue emphasis on significance, legacy, and broader trends",
+   "H3-04 Undue emphasis on identification by primary or technical sources (AIIDENTIFY)",
+   "H3-05 Undue emphasis on identification by primary or technical sources (AIIDENTIFY)",
+   "H3-06 Undue emphasis on identification by primary or technical sources (AIIDENTIFY)",
+   "H3-18 Negative parallelisms",
+   "H3-23 Hedging disclaimers about source availability and recommended usage (2023-2024)",
+   "H3-36 Specific mentions of \"preserved\" or \"retained\" information, \"avoided\" mistakes, and other process talk",
+   "H3-37 Overemphasis on parameter/template names or markup idiosyncrasies"
+  ]
+ }
+}
