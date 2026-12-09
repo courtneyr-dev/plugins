@@ -1,0 +1,698 @@
+{
+ "seeded": [
+  {
+   "id": "S01",
+   "sign": "negative parallelism: not X, but Y",
+   "caught": true,
+   "by_rules": [
+    9
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S02",
+   "sign": "negative parallelism: not only X but also Y",
+   "caught": true,
+   "by_rules": [
+    9
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S03",
+   "sign": "negative parallelism: it's not X, it's Y",
+   "caught": true,
+   "by_rules": [
+    9
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S04",
+   "sign": "negative parallelism: no X, no Y, just Z",
+   "caught": true,
+   "by_rules": [
+    10
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S05",
+   "sign": "negative parallelism: Y rather than X",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": [
+    32
+   ]
+  },
+  {
+   "id": "S06",
+   "sign": "corrective framing: treated as, rather than",
+   "caught": true,
+   "by_rules": [
+    29
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S07",
+   "sign": "corrective framing: does not establish",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S08",
+   "sign": "corrective framing: should not be confused",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S09",
+   "sign": "vague connection: associated with",
+   "caught": true,
+   "by_rules": [
+    27
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S10",
+   "sign": "vague connection: in connection with",
+   "caught": true,
+   "by_rules": [
+    23
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S11",
+   "sign": "outline conclusion: despite these challenges",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": [
+    25,
+    27
+   ]
+  },
+  {
+   "id": "S12",
+   "sign": "outline conclusion: future outlook",
+   "caught": true,
+   "by_rules": [
+    14
+   ],
+   "by_script": [],
+   "other_fires": [
+    25,
+    27
+   ]
+  },
+  {
+   "id": "S13",
+   "sign": "awards and recognition section",
+   "caught": true,
+   "by_rules": [
+    27
+   ],
+   "by_script": [],
+   "other_fires": [
+    5
+   ]
+  },
+  {
+   "id": "S14",
+   "sign": "undue significance: setting the stage, indelible mark",
+   "caught": true,
+   "by_rules": [
+    27,
+    32
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S15",
+   "sign": "undue significance: has shaped conversations",
+   "caught": true,
+   "by_rules": [
+    27
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S16",
+   "sign": "undue significance: reflects a broader trend",
+   "caught": true,
+   "by_rules": [
+    27
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S17",
+   "sign": "notability padding: outlets",
+   "caught": true,
+   "by_rules": [
+    5
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S18",
+   "sign": "notability padding: online presence",
+   "caught": true,
+   "by_rules": [
+    27
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S19",
+   "sign": "identification by primary source",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S20",
+   "sign": "source-unavailability speculation",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S21",
+   "sign": "hedging: based on available information",
+   "caught": true,
+   "by_rules": [
+    23
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S22",
+   "sign": "markup leak: asterisk bold",
+   "caught": true,
+   "by_rules": [
+    16
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S23",
+   "sign": "markup leak: hash heading",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S24",
+   "sign": "markup leak: [text](url) link",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": [
+    23
+   ]
+  },
+  {
+   "id": "S25",
+   "sign": "markup leak: divider and code fence",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S26",
+   "sign": "markup leak: utm_source and oaicite",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S27",
+   "sign": "placeholder: date XX",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S28",
+   "sign": "placeholder: INSERT_SOURCE_URL",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S29",
+   "sign": "placeholder: bracketed template text",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": [
+    22
+   ]
+  },
+  {
+   "id": "S30",
+   "sign": "placeholder: example.com subpage",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S31",
+   "sign": "citation: DOI leads to unrelated paper",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S32",
+   "sign": "citation: book without page",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": [
+    32
+   ]
+  },
+  {
+   "id": "S33",
+   "sign": "citation: invalid ISBN checksum",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S34",
+   "sign": "commit text: canned compliance claim",
+   "caught": true,
+   "by_rules": [
+    3
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S35",
+   "sign": "commit text: reviewer feedback and sourced",
+   "caught": true,
+   "by_rules": [
+    27
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S36",
+   "sign": "section summary: In summary",
+   "caught": true,
+   "by_rules": [
+    23
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S37",
+   "sign": "knowledge cutoff phrase",
+   "caught": true,
+   "by_rules": [
+    20
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S38",
+   "sign": "chatbot residue: offer to revise",
+   "caught": true,
+   "by_rules": [
+    20
+   ],
+   "by_script": [],
+   "other_fires": [
+    22
+   ]
+  },
+  {
+   "id": "S39",
+   "sign": "prompt refusal",
+   "caught": true,
+   "by_rules": [
+    20
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S40",
+   "sign": "lead treats topic as a term: refers to",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S41",
+   "sign": "AI vocabulary cluster",
+   "caught": true,
+   "by_rules": [
+    7,
+    32
+   ],
+   "by_script": [],
+   "other_fires": [
+    8
+   ]
+  },
+  {
+   "id": "S42",
+   "sign": "trailing -ing phrase",
+   "caught": true,
+   "by_rules": [
+    3
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S43",
+   "sign": "avoids is/has: serves as",
+   "caught": true,
+   "by_rules": [
+    8
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S44",
+   "sign": "em dash",
+   "caught": true,
+   "by_rules": [
+    13
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S45",
+   "sign": "curly quotes",
+   "caught": true,
+   "by_rules": [
+    19
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S46",
+   "sign": "didactic disclaimer",
+   "caught": true,
+   "by_rules": [
+    23
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S47",
+   "sign": "vague attribution",
+   "caught": true,
+   "by_rules": [
+    5
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S48",
+   "sign": "rule of three",
+   "caught": true,
+   "by_rules": [
+    10,
+    27
+   ],
+   "by_script": [],
+   "other_fires": []
+  }
+ ],
+ "control": [
+  {
+   "id": "C01",
+   "group": "pre2023",
+   "date": "2022-11-14",
+   "flagged": true,
+   "rules": [
+    10
+   ],
+   "script": [],
+   "quotes": [
+    "write a tutorial, test a release, or help a new contributor find a team"
+   ]
+  },
+  {
+   "id": "C02",
+   "group": "pre2023",
+   "date": "2022-10-19",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C03",
+   "group": "pre2023",
+   "date": "2022-10-18",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C04",
+   "group": "pre2023",
+   "date": "2022-09-29",
+   "flagged": true,
+   "rules": [
+    13,
+    32
+   ],
+   "script": [],
+   "quotes": [
+    "Mason Dixon line – the invisible boundary",
+    "on the front lines of racism"
+   ]
+  },
+  {
+   "id": "C05",
+   "group": "pre2023",
+   "date": "2022-09-16",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C06",
+   "group": "pre2023",
+   "date": "2022-08-05",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C07",
+   "group": "pre2023",
+   "date": "2022-07-27",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C08",
+   "group": "pre2023",
+   "date": "2022-07-11",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C09",
+   "group": "pre2023",
+   "date": "2022-05-11",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C10",
+   "group": "pre2023",
+   "date": "2022-04-21",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C11",
+   "group": "recent",
+   "date": "2026-12-08",
+   "flagged": true,
+   "rules": [
+    10
+   ],
+   "script": [],
+   "quotes": [
+    "You don't need to be a Core contributor, write PHP for fun, or own a test lab."
+   ]
+  },
+  {
+   "id": "C12",
+   "group": "recent",
+   "date": "2026-12-04",
+   "flagged": true,
+   "rules": [
+    13
+   ],
+   "script": [],
+   "quotes": [
+    "(I was one of them)"
+   ]
+  },
+  {
+   "id": "C13",
+   "group": "recent",
+   "date": "2026-12-03",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C14",
+   "group": "recent",
+   "date": "2026-12-02",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C15",
+   "group": "recent",
+   "date": "2026-12-01",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C16",
+   "group": "recent",
+   "date": "2026-11-30",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C17",
+   "group": "recent",
+   "date": "2026-11-27",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C18",
+   "group": "recent",
+   "date": "2026-11-26",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C19",
+   "group": "recent",
+   "date": "2026-11-25",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C20",
+   "group": "recent",
+   "date": "2026-11-24",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  }
+ ],
+ "summary": {
+  "seeded_total": 48,
+  "seeded_caught": 30,
+  "seeded_rate": 62.5,
+  "control_pre2023_flagged": 2,
+  "control_recent_flagged": 2,
+  "missed": [
+   "S05 negative parallelism: Y rather than X",
+   "S07 corrective framing: does not establish",
+   "S08 corrective framing: should not be confused",
+   "S11 outline conclusion: despite these challenges",
+   "S19 identification by primary source",
+   "S20 source-unavailability speculation",
+   "S23 markup leak: hash heading",
+   "S24 markup leak: [text](url) link",
+   "S25 markup leak: divider and code fence",
+   "S26 markup leak: utm_source and oaicite",
+   "S27 placeholder: date XX",
+   "S28 placeholder: INSERT_SOURCE_URL",
+   "S29 placeholder: bracketed template text",
+   "S30 placeholder: example.com subpage",
+   "S31 citation: DOI leads to unrelated paper",
+   "S32 citation: book without page",
+   "S33 citation: invalid ISBN checksum",
+   "S40 lead treats topic as a term: refers to"
+  ]
+ }
+}

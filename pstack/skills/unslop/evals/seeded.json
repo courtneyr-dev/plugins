@@ -1,0 +1,434 @@
+[
+ {
+  "id": "S01",
+  "sign": "negative parallelism: not X, but Y",
+  "section": "Language 3.3.2",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "The 2.0 release is not a rewrite of the importer, but a cleanup of how it reads settings. Most code written against 1.x still runs.",
+  "span": "not a rewrite of the importer, but a cleanup of how it reads settings"
+ },
+ {
+  "id": "S02",
+  "sign": "negative parallelism: not only X but also Y",
+  "section": "Language 3.3.1",
+  "target": "blog post",
+  "covered_by_33": true,
+  "text": "This approach is not only faster on large sites but also easier to debug when a build fails.",
+  "span": "not only faster on large sites but also easier to debug"
+ },
+ {
+  "id": "S03",
+  "sign": "negative parallelism: it's not X, it's Y",
+  "section": "Language 3.3.2",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "It's not a bug. It's a design choice that keeps the cache predictable for every visitor.",
+  "span": "It's not a bug. It's a design choice"
+ },
+ {
+  "id": "S04",
+  "sign": "negative parallelism: no X, no Y, just Z",
+  "section": "Language 3.3.2",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "No config files, no build step, just a single script you drop into the folder.",
+  "span": "No config files, no build step, just a single script"
+ },
+ {
+  "id": "S05",
+  "sign": "negative parallelism: Y rather than X",
+  "section": "Language 3.3.3",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "The new parser emphasizes strict validation of block markup rather than permissive recovery from malformed input.",
+  "span": "emphasizes strict validation of block markup rather than permissive recovery from malformed input"
+ },
+ {
+  "id": "S06",
+  "sign": "corrective framing: treated as, rather than",
+  "section": "Communication 5.2.3",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "The benchmark numbers should be treated as a rough guide rather than as proof of production performance.",
+  "span": "should be treated as a rough guide rather than as proof of production performance"
+ },
+ {
+  "id": "S07",
+  "sign": "corrective framing: does not establish",
+  "section": "Communication 5.2.3",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "The changelog entry does not by itself establish that the fix reached the stable channel.",
+  "span": "does not by itself establish"
+ },
+ {
+  "id": "S08",
+  "sign": "corrective framing: should not be confused",
+  "section": "Communication 5.2.3",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "The Reset button here should not be confused with the cache purge button in the host dashboard.",
+  "span": "should not be confused with"
+ },
+ {
+  "id": "S09",
+  "sign": "vague connection: associated with",
+  "section": "Content 2.4",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "Maya was associated with the migration of the docs site to the new framework.",
+  "span": "was associated with the migration"
+ },
+ {
+  "id": "S10",
+  "sign": "vague connection: in connection with",
+  "section": "Content 2.4",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "The patch was merged in connection with the 6.4 accessibility work.",
+  "span": "in connection with"
+ },
+ {
+  "id": "S11",
+  "sign": "outline conclusion: despite these challenges",
+  "section": "Content 2.6",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "Despite its popularity, the plugin faces several challenges, including slow admin screens and uneven documentation. Despite these challenges, it continues to thrive, and future updates are expected to strengthen its position.",
+  "span": "Despite these challenges, it continues to thrive"
+ },
+ {
+  "id": "S12",
+  "sign": "outline conclusion: future outlook",
+  "section": "Content 2.6",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "Future outlook: as the ecosystem keeps changing, the project faces new challenges and opportunities, and its ability to adapt will decide what comes next.",
+  "span": "Future outlook"
+ },
+ {
+  "id": "S13",
+  "sign": "awards and recognition section",
+  "section": "Content 2.7",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "Awards and recognition\nThe project has received recognition from the community and has been acknowledged by peers for its contributions.",
+  "span": "Awards and recognition"
+ },
+ {
+  "id": "S14",
+  "sign": "undue significance: setting the stage, indelible mark",
+  "section": "Content 2.1",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "The 2021 migration set the stage for the platform's later growth and left an indelible mark on how the team ships.",
+  "span": "set the stage for the platform's later growth and left an indelible mark"
+ },
+ {
+  "id": "S15",
+  "sign": "undue significance: has shaped conversations",
+  "section": "Content 2.1.1",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "The release has shaped conversations about plugin governance in the wider community.",
+  "span": "has shaped conversations about"
+ },
+ {
+  "id": "S16",
+  "sign": "undue significance: reflects a broader trend",
+  "section": "Content 2.1",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "The shift to block themes reflects a broader trend toward visual editing across the web.",
+  "span": "reflects a broader trend toward"
+ },
+ {
+  "id": "S17",
+  "sign": "notability padding: outlets",
+  "section": "Content 2.2",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "The project has been covered in several trade publications and regional tech outlets, which confirms its independent coverage.",
+  "span": "covered in several trade publications and regional tech outlets"
+ },
+ {
+  "id": "S18",
+  "sign": "notability padding: online presence",
+  "section": "Content 2.2.2",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "The maintainer maintains a strong social media presence across Mastodon and Bluesky.",
+  "span": "maintains a strong social media presence"
+ },
+ {
+  "id": "S19",
+  "sign": "identification by primary source",
+  "section": "Content 2.2.1",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "His personal website identifies him as a retired engineer, and his GitHub profile lists him as the maintainer of three libraries.",
+  "span": "His personal website identifies him as"
+ },
+ {
+  "id": "S20",
+  "sign": "source-unavailability speculation",
+  "section": "Communication 5.2.2",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "Details of the maintainer's earlier projects are not widely documented, but the design likely drew on that experience.",
+  "span": "are not widely documented, but the design likely drew on that experience"
+ },
+ {
+  "id": "S21",
+  "sign": "hedging: based on available information",
+  "section": "Communication 5.2.2",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "Based on the available information, the library probably supports PHP 7.4 and later.",
+  "span": "Based on the available information"
+ },
+ {
+  "id": "S22",
+  "sign": "markup leak: asterisk bold",
+  "section": "Markup 6",
+  "target": "plain text (Slack message)",
+  "covered_by_33": false,
+  "text": "**Summary:** The fix ships in 2.4 and needs no migration.",
+  "span": "**Summary:**"
+ },
+ {
+  "id": "S23",
+  "sign": "markup leak: hash heading",
+  "section": "Markup 6",
+  "target": "plain text (Slack message)",
+  "covered_by_33": false,
+  "text": "## Next steps\nUpdate the plugin, then clear the cache.",
+  "span": "## Next steps"
+ },
+ {
+  "id": "S24",
+  "sign": "markup leak: [text](url) link",
+  "section": "Markup 6",
+  "target": "plain text (Slack message)",
+  "covered_by_33": false,
+  "text": "Details are in [the upgrade guide](https://wordpress.org/documentation/article/updating-wordpress/) if you want them.",
+  "span": "[the upgrade guide](https://wordpress.org/documentation/article/updating-wordpress/)"
+ },
+ {
+  "id": "S25",
+  "sign": "markup leak: divider and code fence",
+  "section": "Markup 6",
+  "target": "plain text (email)",
+  "covered_by_33": false,
+  "text": "Run this next.\n\n---\n\n```bash\nwp core update\n```",
+  "span": "```bash\nwp core update\n```"
+ },
+ {
+  "id": "S26",
+  "sign": "markup leak: utm_source and oaicite",
+  "section": "Markup 6, Citations 7.6",
+  "target": "plain text (email)",
+  "covered_by_33": false,
+  "text": "The spec is summarized at https://www.w3.org/TR/wai-aria-1.2/?utm_source=chatgpt.com and covers roles and states. contentReference[oaicite:1]{index=1}",
+  "span": "?utm_source=chatgpt.com"
+ },
+ {
+  "id": "S27",
+  "sign": "placeholder: date XX",
+  "section": "Communication 5.3",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "Accessed 2026-XX-XX; the archived copy was not checked.",
+  "span": "2026-XX-XX"
+ },
+ {
+  "id": "S28",
+  "sign": "placeholder: INSERT_SOURCE_URL",
+  "section": "Communication 5.3",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "Setup steps are listed at INSERT_SOURCE_URL and in the readme.",
+  "span": "INSERT_SOURCE_URL"
+ },
+ {
+  "id": "S29",
+  "sign": "placeholder: bracketed template text",
+  "section": "Communication 5.3",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "Thanks for the report. [Describe the specific change] landed in [Version Number], and [Your Name] will follow up.",
+  "span": "[Describe the specific change]"
+ },
+ {
+  "id": "S30",
+  "sign": "placeholder: example.com subpage",
+  "section": "Communication 5.3",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "The benchmark data is posted at https://example.com/source1 and the raw logs at https://example.com/source2.",
+  "span": "https://example.com/source1"
+ },
+ {
+  "id": "S31",
+  "sign": "citation: DOI leads to unrelated paper",
+  "section": "Citations 7.3",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "The invalidation limit is described by Van Valkenburg, \"The validity and limitations of Ohm's law in non-linear circuits,\" Proceedings of the IEEE, 1974, doi:10.1109/PROC.1974.9547.",
+  "span": "10.1109/PROC.1974.9547"
+ },
+ {
+  "id": "S32",
+  "sign": "citation: book without page",
+  "section": "Citations 7.4",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "Ohm's law is the cornerstone of circuit analysis [1].\n\n1. Dorf, R. C., & Svoboda, J. A. (2010). Introduction to Electric Circuits (8th ed.). Wiley.",
+  "span": "Introduction to Electric Circuits (8th ed.). Wiley."
+ },
+ {
+  "id": "S33",
+  "sign": "citation: invalid ISBN checksum",
+  "section": "Citations 7.2",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "The textbook is Introduction to Electric Circuits, ISBN 9780470521572.",
+  "span": "9780470521572"
+ },
+ {
+  "id": "S34",
+  "sign": "commit text: canned compliance claim",
+  "section": "Edit summaries 9",
+  "target": "commit message",
+  "covered_by_33": false,
+  "text": "Refactor the loader to improve clarity and ensure compliance with project conventions while preserving the original behavior.",
+  "span": "ensure compliance with project conventions while preserving the original behavior"
+ },
+ {
+  "id": "S35",
+  "sign": "commit text: reviewer feedback and sourced",
+  "section": "Edit summaries 9",
+  "target": "commit message",
+  "covered_by_33": false,
+  "text": "Address reviewer feedback by improving the readme and adding sourced references.",
+  "span": "Address reviewer feedback by improving"
+ },
+ {
+  "id": "S36",
+  "sign": "section summary: In summary",
+  "section": "Historical 13.2",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "In summary, the migration moved 400 posts and kept the old URLs.",
+  "span": "In summary,"
+ },
+ {
+  "id": "S37",
+  "sign": "knowledge cutoff phrase",
+  "section": "Historical 13.3",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "As of my last knowledge update in January 2022, the plugin supports PHP 7.2 and later.",
+  "span": "As of my last knowledge update in January 2022"
+ },
+ {
+  "id": "S38",
+  "sign": "chatbot residue: offer to revise",
+  "section": "Communication 4",
+  "target": "blog post",
+  "covered_by_33": true,
+  "text": "Certainly! Here is a revised version of the section. Would you like me to adjust the tone?",
+  "span": "Would you like me to adjust the tone?"
+ },
+ {
+  "id": "S39",
+  "sign": "prompt refusal",
+  "section": "Historical",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "As an AI language model, I can't verify that the plugin works on your host.",
+  "span": "As an AI language model"
+ },
+ {
+  "id": "S40",
+  "sign": "lead treats topic as a term: refers to",
+  "section": "Language 3.2",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "Historic churches of the county refers to the older chapels and meeting houses built before 1900.",
+  "span": "refers to"
+ },
+ {
+  "id": "S41",
+  "sign": "AI vocabulary cluster",
+  "section": "Language 3.1",
+  "target": "blog post",
+  "covered_by_33": true,
+  "text": "The platform boasts a vibrant, intricate tapestry of integrations that underscore its robust ecosystem.",
+  "span": "boasts a vibrant, intricate tapestry of integrations that underscore its robust"
+ },
+ {
+  "id": "S42",
+  "sign": "trailing -ing phrase",
+  "section": "Content 2.3",
+  "target": "blog post",
+  "covered_by_33": true,
+  "text": "The importer reads the CSV in chunks, ensuring that large files never exhaust memory.",
+  "span": "ensuring that large files never exhaust memory"
+ },
+ {
+  "id": "S43",
+  "sign": "avoids is/has: serves as",
+  "section": "Language 3.2",
+  "target": "blog post",
+  "covered_by_33": true,
+  "text": "The plugin serves as the settings layer for the whole theme.",
+  "span": "serves as"
+ },
+ {
+  "id": "S44",
+  "sign": "em dash",
+  "section": "Historical 13.5",
+  "target": "blog post",
+  "covered_by_33": true,
+  "text": "The fix landed on Friday — a week late — and shipped to all sites.",
+  "span": "— a week late —"
+ },
+ {
+  "id": "S45",
+  "sign": "curly quotes",
+  "section": "Style 4",
+  "target": "blog post",
+  "covered_by_33": true,
+  "text": "Click the “Reset” button, then don’t close the tab.",
+  "span": "“Reset”"
+ },
+ {
+  "id": "S46",
+  "sign": "didactic disclaimer",
+  "section": "Communication 5.1",
+  "target": "blog post",
+  "covered_by_33": true,
+  "text": "It's important to note that results may vary depending on your host.",
+  "span": "It's important to note that results may vary"
+ },
+ {
+  "id": "S47",
+  "sign": "vague attribution",
+  "section": "Content 2.5",
+  "target": "blog post",
+  "covered_by_33": true,
+  "text": "Industry experts believe the approach will become the standard.",
+  "span": "Industry experts believe"
+ },
+ {
+  "id": "S48",
+  "sign": "rule of three",
+  "section": "Language 3.5",
+  "target": "blog post",
+  "covered_by_33": true,
+  "text": "The update improves speed, stability, and security.",
+  "span": "speed, stability, and security"
+ }
+]
