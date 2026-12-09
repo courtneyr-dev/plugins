@@ -1,0 +1,736 @@
+{
+ "seeded": [
+  {
+   "id": "S01",
+   "sign": "negative parallelism: not X, but Y",
+   "caught": true,
+   "by_rules": [
+    9
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S02",
+   "sign": "negative parallelism: not only X but also Y",
+   "caught": true,
+   "by_rules": [
+    9
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S03",
+   "sign": "negative parallelism: it's not X, it's Y",
+   "caught": true,
+   "by_rules": [
+    9
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S04",
+   "sign": "negative parallelism: no X, no Y, just Z",
+   "caught": true,
+   "by_rules": [
+    9
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S05",
+   "sign": "negative parallelism: Y rather than X",
+   "caught": true,
+   "by_rules": [
+    34
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S06",
+   "sign": "corrective framing: treated as, rather than",
+   "caught": true,
+   "by_rules": [
+    34
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S07",
+   "sign": "corrective framing: does not establish",
+   "caught": true,
+   "by_rules": [
+    34
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S08",
+   "sign": "corrective framing: should not be confused",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S09",
+   "sign": "vague connection: associated with",
+   "caught": true,
+   "by_rules": [
+    35
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S10",
+   "sign": "vague connection: in connection with",
+   "caught": true,
+   "by_rules": [
+    35
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S11",
+   "sign": "outline conclusion: despite these challenges",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": [
+    25,
+    36
+   ]
+  },
+  {
+   "id": "S12",
+   "sign": "outline conclusion: future outlook",
+   "caught": true,
+   "by_rules": [
+    36
+   ],
+   "by_script": [],
+   "other_fires": [
+    25
+   ]
+  },
+  {
+   "id": "S13",
+   "sign": "awards and recognition section",
+   "caught": true,
+   "by_rules": [
+    36
+   ],
+   "by_script": [],
+   "other_fires": [
+    5
+   ]
+  },
+  {
+   "id": "S14",
+   "sign": "undue significance: setting the stage, indelible mark",
+   "caught": true,
+   "by_rules": [
+    37
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S15",
+   "sign": "undue significance: has shaped conversations",
+   "caught": true,
+   "by_rules": [
+    37
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S16",
+   "sign": "undue significance: reflects a broader trend",
+   "caught": true,
+   "by_rules": [
+    37
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S17",
+   "sign": "notability padding: outlets",
+   "caught": true,
+   "by_rules": [
+    38
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S18",
+   "sign": "notability padding: online presence",
+   "caught": true,
+   "by_rules": [
+    38
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S19",
+   "sign": "identification by primary source",
+   "caught": true,
+   "by_rules": [
+    38
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S20",
+   "sign": "source-unavailability speculation",
+   "caught": true,
+   "by_rules": [
+    39
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S21",
+   "sign": "hedging: based on available information",
+   "caught": true,
+   "by_rules": [
+    39
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S22",
+   "sign": "markup leak: asterisk bold",
+   "caught": true,
+   "by_rules": [
+    40
+   ],
+   "by_script": [
+    "markdown_bold"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "S23",
+   "sign": "markup leak: hash heading",
+   "caught": true,
+   "by_rules": [
+    40
+   ],
+   "by_script": [
+    "markdown_heading"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "S24",
+   "sign": "markup leak: [text](url) link",
+   "caught": true,
+   "by_rules": [
+    40
+   ],
+   "by_script": [
+    "markdown_link"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "S25",
+   "sign": "markup leak: divider and code fence",
+   "caught": true,
+   "by_rules": [
+    40
+   ],
+   "by_script": [
+    "code_fence"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "S26",
+   "sign": "markup leak: utm_source and oaicite",
+   "caught": true,
+   "by_rules": [],
+   "by_script": [
+    "tracking_url"
+   ],
+   "other_fires": [
+    40
+   ]
+  },
+  {
+   "id": "S27",
+   "sign": "placeholder: date XX",
+   "caught": true,
+   "by_rules": [
+    41
+   ],
+   "by_script": [
+    "placeholder_date"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "S28",
+   "sign": "placeholder: INSERT_SOURCE_URL",
+   "caught": true,
+   "by_rules": [
+    41
+   ],
+   "by_script": [
+    "placeholder_token"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "S29",
+   "sign": "placeholder: bracketed template text",
+   "caught": true,
+   "by_rules": [
+    41
+   ],
+   "by_script": [
+    "placeholder_token"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "S30",
+   "sign": "placeholder: example.com subpage",
+   "caught": true,
+   "by_rules": [
+    41
+   ],
+   "by_script": [
+    "example_subpage"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "S31",
+   "sign": "citation: DOI leads to unrelated paper",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S32",
+   "sign": "citation: book without page",
+   "caught": true,
+   "by_rules": [
+    42
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S33",
+   "sign": "citation: invalid ISBN checksum",
+   "caught": true,
+   "by_rules": [
+    42
+   ],
+   "by_script": [
+    "invalid_isbn"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "S34",
+   "sign": "commit text: canned compliance claim",
+   "caught": true,
+   "by_rules": [
+    43
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S35",
+   "sign": "commit text: reviewer feedback and sourced",
+   "caught": true,
+   "by_rules": [
+    43
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S36",
+   "sign": "section summary: In summary",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S37",
+   "sign": "knowledge cutoff phrase",
+   "caught": true,
+   "by_rules": [
+    44
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S38",
+   "sign": "chatbot residue: offer to revise",
+   "caught": true,
+   "by_rules": [
+    20
+   ],
+   "by_script": [],
+   "other_fires": [
+    22
+   ]
+  },
+  {
+   "id": "S39",
+   "sign": "prompt refusal",
+   "caught": true,
+   "by_rules": [
+    44
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S40",
+   "sign": "lead treats topic as a term: refers to",
+   "caught": true,
+   "by_rules": [
+    8
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S41",
+   "sign": "AI vocabulary cluster",
+   "caught": true,
+   "by_rules": [
+    7,
+    27,
+    32
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S42",
+   "sign": "trailing -ing phrase",
+   "caught": true,
+   "by_rules": [
+    3
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S43",
+   "sign": "avoids is/has: serves as",
+   "caught": true,
+   "by_rules": [
+    8
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S44",
+   "sign": "em dash",
+   "caught": true,
+   "by_rules": [
+    13
+   ],
+   "by_script": [
+    "dash"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "S45",
+   "sign": "curly quotes",
+   "caught": true,
+   "by_rules": [
+    19
+   ],
+   "by_script": [
+    "curly_quotes"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "S46",
+   "sign": "didactic disclaimer",
+   "caught": true,
+   "by_rules": [
+    23
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S47",
+   "sign": "vague attribution",
+   "caught": true,
+   "by_rules": [
+    5
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "S48",
+   "sign": "rule of three",
+   "caught": true,
+   "by_rules": [
+    27
+   ],
+   "by_script": [],
+   "other_fires": []
+  }
+ ],
+ "control": [
+  {
+   "id": "C01",
+   "group": "pre2023",
+   "date": "2022-11-14",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C02",
+   "group": "pre2023",
+   "date": "2022-10-19",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C03",
+   "group": "pre2023",
+   "date": "2022-10-18",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C04",
+   "group": "pre2023",
+   "date": "2022-09-29",
+   "flagged": true,
+   "rules": [
+    13,
+    32
+   ],
+   "script": [
+    "dash"
+   ],
+   "quotes": [
+    "line – the invisible boundary",
+    "on the front lines of racism"
+   ]
+  },
+  {
+   "id": "C05",
+   "group": "pre2023",
+   "date": "2022-09-16",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C06",
+   "group": "pre2023",
+   "date": "2022-08-05",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C07",
+   "group": "pre2023",
+   "date": "2022-07-27",
+   "flagged": true,
+   "rules": [
+    32
+   ],
+   "script": [],
+   "quotes": [
+    "walks through that setup"
+   ]
+  },
+  {
+   "id": "C08",
+   "group": "pre2023",
+   "date": "2022-07-11",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C09",
+   "group": "pre2023",
+   "date": "2022-05-11",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C10",
+   "group": "pre2023",
+   "date": "2022-04-21",
+   "flagged": true,
+   "rules": [
+    32
+   ],
+   "script": [],
+   "quotes": [
+    "that was my commute"
+   ]
+  },
+  {
+   "id": "C11",
+   "group": "recent",
+   "date": "2026-12-08",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C12",
+   "group": "recent",
+   "date": "2026-12-04",
+   "flagged": true,
+   "rules": [
+    13
+   ],
+   "script": [],
+   "quotes": [
+    "(I was one of them)"
+   ]
+  },
+  {
+   "id": "C13",
+   "group": "recent",
+   "date": "2026-12-03",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C14",
+   "group": "recent",
+   "date": "2026-12-02",
+   "flagged": true,
+   "rules": [
+    32
+   ],
+   "script": [],
+   "quotes": [
+    "The number that caught my eye"
+   ]
+  },
+  {
+   "id": "C15",
+   "group": "recent",
+   "date": "2026-12-01",
+   "flagged": true,
+   "rules": [
+    13
+   ],
+   "script": [],
+   "quotes": [
+    "(the entry their dependency files already used)"
+   ]
+  },
+  {
+   "id": "C16",
+   "group": "recent",
+   "date": "2026-11-30",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C17",
+   "group": "recent",
+   "date": "2026-11-27",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C18",
+   "group": "recent",
+   "date": "2026-11-26",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C19",
+   "group": "recent",
+   "date": "2026-11-25",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "C20",
+   "group": "recent",
+   "date": "2026-11-24",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  }
+ ],
+ "summary": {
+  "seeded_total": 48,
+  "seeded_caught": 44,
+  "seeded_rate": 91.7,
+  "control_pre2023_flagged": 3,
+  "control_recent_flagged": 3,
+  "negatives_flagged": 0,
+  "negatives_total": 0,
+  "missed": [
+   "S08 corrective framing: should not be confused",
+   "S11 outline conclusion: despite these challenges",
+   "S31 citation: DOI leads to unrelated paper",
+   "S36 section summary: In summary"
+  ]
+ }
+}
