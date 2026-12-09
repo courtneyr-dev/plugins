@@ -90,15 +90,29 @@ def score(res_dir, key_path, use_mech):
     s, c = rep["seeded"], rep["control"]
     rep["summary"] = {
         "seeded_total": len(s), "seeded_caught": sum(x["caught"] for x in s),
-        "seeded_rate": round(100 * sum(x["caught"] for x in s) / len(s), 1),
+        "seeded_rate": round(100 * sum(x["caught"] for x in s) / max(1, len(s)), 1),
         "control_pre2023_flagged": sum(x["flagged"] for x in c if x["group"] == "pre2023"),
         "control_recent_flagged": sum(x["flagged"] for x in c if x["group"] == "recent"),
+        "negatives_flagged": sum(x["flagged"] for x in c if x["group"] == "negative"),
+        "negatives_total": sum(1 for x in c if x["group"] == "negative"),
         "missed": [f'{x["id"]} {x["sign"]}' for x in s if not x["caught"]],
     }
     return rep
 
 
+def use_heldout():
+    """Swap in the frozen held-out set: positives act as seeded, negatives as controls."""
+    global SEEDED, CONTROL
+    h = json.loads((HERE / "heldout.json").read_text())
+    SEEDED, CONTROL = h["positives"], h["negatives"]
+
+
 if __name__ == "__main__":
+    if "--set" in sys.argv:
+        i = sys.argv.index("--set")
+        if sys.argv[i + 1] == "heldout":
+            use_heldout()
+        del sys.argv[i:i + 2]
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
     b = sub.add_parser("blind"); b.add_argument("out"); b.add_argument("--batches", type=int, default=4); b.add_argument("--seed", type=int, default=20261209)

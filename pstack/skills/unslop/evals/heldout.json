@@ -1,0 +1,403 @@
+{
+ "frozen": "2026-12-09: scored once against the rules at commit 652c0965 before any change; do not tune rules against these passages",
+ "positives": [
+  {
+   "id": "H01",
+   "sign": "contrast: read X instead of Y (34)",
+   "section": "held-out",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Read the grant as a bet on maintainers instead of a prize for the project. Nine of the twelve awardees already ran releases.",
+   "span": "Read the grant as a bet on maintainers instead of a prize for the project"
+  },
+  {
+   "id": "H02",
+   "sign": "contrast: never a mandate (34)",
+   "section": "held-out",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "What the committee produced was a compromise document, never a mandate. It lists three options and picks none.",
+   "span": "a compromise document, never a mandate"
+  },
+  {
+   "id": "H03",
+   "sign": "vague connection: tied to (35)",
+   "section": "held-out",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Her name is tied to the early theme review team and to several accessibility efforts.",
+   "span": "tied to the early theme review team"
+  },
+  {
+   "id": "H04",
+   "sign": "vague connection: linked with (35)",
+   "section": "held-out",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "He is linked with the 2016 REST API work, though the commit log shows only two patches.",
+   "span": "linked with the 2016 REST API work"
+  },
+  {
+   "id": "H05",
+   "sign": "outline ending: in spite of obstacles (36)",
+   "section": "held-out",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "In spite of those obstacles, the team pressed on and looks to a bright future for the plugin directory.",
+   "span": "In spite of those obstacles, the team pressed on and looks to a bright future"
+  },
+  {
+   "id": "H06",
+   "sign": "outline ending: what comes next (36)",
+   "section": "held-out",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "What comes next for the project is still being written, and the community will decide the direction.",
+   "span": "What comes next for the project is still being written"
+  },
+  {
+   "id": "H07",
+   "sign": "significance padding: lasting mark (37)",
+   "section": "held-out",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "The release left a lasting mark on how teams ship plugins, and it echoes wider shifts across the open web.",
+   "span": "left a lasting mark on how teams ship plugins"
+  },
+  {
+   "id": "H08",
+   "sign": "significance padding: signals shift (37)",
+   "section": "held-out",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "The 2.1 changelog signals a pivot in how the project sees itself, a sign of the ecosystem maturing.",
+   "span": "signals a pivot in how the project sees itself, a sign of the ecosystem maturing"
+  },
+  {
+   "id": "H09",
+   "sign": "source padding: social platforms (38)",
+   "section": "held-out",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "She has an active presence across several social platforms, and her work appears in a range of specialist publications.",
+   "span": "an active presence across several social platforms"
+  },
+  {
+   "id": "H10",
+   "sign": "source padding: her own site says (38)",
+   "section": "held-out",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Her own site describes her as a speaker and organizer, and the conference page repeats that description.",
+   "span": "Her own site describes her as a speaker and organizer"
+  },
+  {
+   "id": "H11",
+   "sign": "source-gap hedging then guess (39)",
+   "section": "held-out",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "The records I could access are silent on the founding year, which suggests it was likely around 2014.",
+   "span": "The records I could access are silent on the founding year, which suggests it was likely around 2014"
+  },
+  {
+   "id": "H12",
+   "sign": "source-gap hedging: details scarce (39)",
+   "section": "held-out",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Details about the funding are scarce in the sources at hand, so it is probably a small grant.",
+   "span": "Details about the funding are scarce in the sources at hand, so it is probably a small grant"
+  },
+  {
+   "id": "H13",
+   "sign": "markup leak: h3 heading in Slack (40)",
+   "section": "held-out",
+   "target": "plain text (Slack message)",
+   "covered_by_33": false,
+   "text": "### Summary\nThe deploy finished and the cache is warm.",
+   "span": "### Summary"
+  },
+  {
+   "id": "H14",
+   "sign": "markup leak: link syntax in Slack (40)",
+   "section": "held-out",
+   "target": "plain text (Slack message)",
+   "covered_by_33": false,
+   "text": "Steps are in [the runbook](https://docs.example.org/runbook) if the job stalls.",
+   "span": "[the runbook](https://docs.example.org/runbook)"
+  },
+  {
+   "id": "H15",
+   "sign": "markup leak: source marker variant (40)",
+   "section": "held-out",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "The plugin was first released in 2015.【4:2†source】 It now has 40,000 installs.",
+   "span": "【4:2†source】"
+  },
+  {
+   "id": "H16",
+   "sign": "placeholder: recipient and company (41)",
+   "section": "held-out",
+   "target": "email",
+   "covered_by_33": false,
+   "text": "Dear [Recipient Name], thank you for choosing [Company Name]. Your order ships Friday.",
+   "span": "[Recipient Name]"
+  },
+  {
+   "id": "H17",
+   "sign": "placeholder: TODO token (41)",
+   "section": "held-out",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "For setup details, see TODO_ADD_LINK_HERE before you start.",
+   "span": "TODO_ADD_LINK_HERE"
+  },
+  {
+   "id": "H18",
+   "sign": "citation: invalid ISBN-13 checksum (42)",
+   "section": "held-out",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "The case study is covered in Smith, Soil Maps, p. 214 (ISBN 978-0-306-40615-8).",
+   "span": "ISBN 978-0-306-40615-8"
+  },
+  {
+   "id": "H19",
+   "sign": "citation: book behind a claim without page (42)",
+   "section": "held-out",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Roughly 70 percent of volunteers quit within a year (Jones, Open Source Burnout, ISBN 9780306406157).",
+   "span": "Roughly 70 percent of volunteers quit within a year (Jones, Open Source Burnout, ISBN 9780306406157)"
+  },
+  {
+   "id": "H20",
+   "sign": "canned commit text: best practices (43)",
+   "section": "held-out",
+   "target": "commit message",
+   "covered_by_33": false,
+   "text": "Refactored the importer for improved maintainability and adherence to best practices.",
+   "span": "improved maintainability and adherence to best practices"
+  },
+  {
+   "id": "H21",
+   "sign": "canned commit text: addressed feedback (43)",
+   "section": "held-out",
+   "target": "commit message",
+   "covered_by_33": false,
+   "text": "Addressed feedback and updated documentation as discussed in review.",
+   "span": "Addressed feedback and updated documentation as discussed in review"
+  },
+  {
+   "id": "H22",
+   "sign": "section summary: to sum up (44)",
+   "section": "held-out",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "To sum up, the migration is faster, cheaper, and easier to maintain.",
+   "span": "To sum up, the migration is faster, cheaper, and easier to maintain"
+  },
+  {
+   "id": "H23",
+   "sign": "cutoff phrase (44)",
+   "section": "held-out",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "My training data ends before this release, so check the changelog for newer flags.",
+   "span": "My training data ends before this release"
+  },
+  {
+   "id": "H24",
+   "sign": "avoids is/has: acts as, constitutes (8)",
+   "section": "held-out",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "The plugin acts as a bridge between the editor and the REST API and constitutes the primary extension point.",
+   "span": "acts as a bridge between the editor and the REST API and constitutes the primary extension point"
+  },
+  {
+   "id": "H25",
+   "sign": "avoids is/has: forms (8)",
+   "section": "held-out",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "The settings page forms the main entry for site owners and presents a single form.",
+   "span": "forms the main entry for site owners"
+  },
+  {
+   "id": "H26",
+   "sign": "negative parallelism: merely/but (9)",
+   "section": "held-out",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "This isn't merely a bug fix; it is a rethinking of how the cache works.",
+   "span": "isn't merely a bug fix; it is a rethinking of how the cache works"
+  },
+  {
+   "id": "H27",
+   "sign": "negative parallelism: nothing/everything (9)",
+   "section": "held-out",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Nothing about this release is incremental. Everything about it is foundational.",
+   "span": "Nothing about this release is incremental. Everything about it is foundational"
+  },
+  {
+   "id": "H28",
+   "sign": "rule of three: stacked adjectives (10)",
+   "section": "held-out",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "The tool is fast, reliable, and scalable, built to feel intuitive, flexible, and powerful.",
+   "span": "fast, reliable, and scalable, built to feel intuitive, flexible, and powerful"
+  },
+  {
+   "id": "H29",
+   "sign": "rule of three: padded triple (10)",
+   "section": "held-out",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "The workshop builds skills, confidence, and community, and leaves attendees inspired, informed, and ready.",
+   "span": "builds skills, confidence, and community, and leaves attendees inspired, informed, and ready"
+  },
+  {
+   "id": "H30",
+   "sign": "AI vocabulary cluster, house words (7)",
+   "section": "held-out",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "The team utilized a seamless workflow, and the myriad plugins moreover shared one build step.",
+   "span": "utilized a seamless workflow, and the myriad plugins moreover shared one build step"
+  },
+  {
+   "id": "H31",
+   "sign": "AI vocabulary cluster, second group (7)",
+   "section": "held-out",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "The festival garners meticulous attention to detail, nestled in an enduring valley with an intricate trail map.",
+   "span": "garners meticulous attention to detail, nestled in an enduring valley with an intricate trail map"
+  }
+ ],
+ "negatives": [
+  {
+   "id": "N01",
+   "group": "negative",
+   "date": "",
+   "why": "real choice (34)",
+   "src": "written for this eval; human-style negatives",
+   "target": "blog post",
+   "text": "Use SQLite rather than Postgres for the test suite; it starts in 40 ms and needs no server."
+  },
+  {
+   "id": "N02",
+   "group": "negative",
+   "date": "",
+   "why": "literal connection (35)",
+   "src": "written for this eval; human-style negatives",
+   "target": "blog post",
+   "text": "The plugin connects to the REST API over HTTPS using an application password."
+  },
+  {
+   "id": "N03",
+   "group": "negative",
+   "date": "",
+   "why": "specific hardship (36)",
+   "src": "written for this eval; human-style negatives",
+   "target": "blog post",
+   "text": "Downloads fell 30 percent after the rename, but the team kept the monthly release schedule and shipped 6.4 on time."
+  },
+  {
+   "id": "N04",
+   "group": "negative",
+   "date": "",
+   "why": "concrete consequence (37)",
+   "src": "written for this eval; human-style negatives",
+   "target": "blog post",
+   "text": "The 2019 release changed the block API, so every plugin with a custom block needed a migration."
+  },
+  {
+   "id": "N05",
+   "group": "negative",
+   "date": "",
+   "why": "specific source detail (38)",
+   "src": "written for this eval; human-style negatives",
+   "target": "blog post",
+   "text": "Her profile lists four talks; the video of the 2022 one is on YouTube and runs 38 minutes."
+  },
+  {
+   "id": "N06",
+   "group": "negative",
+   "date": "",
+   "why": "states what was checked (39)",
+   "src": "written for this eval; human-style negatives",
+   "target": "blog post",
+   "text": "I searched the archive for the founding year and found nothing; the first dated post is from March 2014."
+  },
+  {
+   "id": "N07",
+   "group": "negative",
+   "date": "",
+   "why": "docs template placeholder (41)",
+   "src": "written for this eval; human-style negatives",
+   "target": "markdown",
+   "text": "Replace [your-site-url] in wp-config.php with your domain, then reload."
+  },
+  {
+   "id": "N08",
+   "group": "negative",
+   "date": "",
+   "why": "valid ISBN with page (42)",
+   "src": "written for this eval; human-style negatives",
+   "target": "blog post",
+   "text": "The soil-map case is in Smith, Soil Maps (ISBN 978-0-306-40615-7), p. 214."
+  },
+  {
+   "id": "N09",
+   "group": "negative",
+   "date": "",
+   "why": "specific commit (43)",
+   "src": "written for this eval; human-style negatives",
+   "target": "commit message",
+   "text": "Fix null check in render(); crash on empty block lists (#412)"
+  },
+  {
+   "id": "N10",
+   "group": "negative",
+   "date": "",
+   "why": "summary with a new fact (44)",
+   "src": "written for this eval; human-style negatives",
+   "target": "blog post",
+   "text": "Overall, the Tuesday outage cost three hours of orders and about $1,900 in refunds."
+  },
+  {
+   "id": "N11",
+   "group": "negative",
+   "date": "",
+   "why": "literal 'offers' (8)",
+   "src": "written for this eval; human-style negatives",
+   "target": "blog post",
+   "text": "The file offers no write access; it is read-only because the host mounts it that way."
+  },
+  {
+   "id": "N12",
+   "group": "negative",
+   "date": "",
+   "why": "real correction (9)",
+   "src": "written for this eval; human-style negatives",
+   "target": "blog post",
+   "text": "It isn't a bug, it's the documented behavior since 6.4; the changelog entry is under Editor."
+  },
+  {
+   "id": "N13",
+   "group": "negative",
+   "date": "",
+   "why": "three real items (10)",
+   "src": "written for this eval; human-style negatives",
+   "target": "blog post",
+   "text": "She ships on Fridays, tests on three PHP versions, and writes the upgrade notes herself."
+  }
+ ]
+}
