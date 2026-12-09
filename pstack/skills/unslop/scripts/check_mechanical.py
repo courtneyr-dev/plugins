@@ -9,6 +9,7 @@ markdown allows it. Source: Wikipedia "Signs of AI writing" r1390338269 (markup,
 placeholders, tracking URLs) plus unslop rules 13 and 19 (dashes, curly quotes).
 """
 import argparse, json, re, sys
+from bisect import bisect_left
 
 MD = ("plain", "commit")
 HOUSE = {"curly_quotes", "dash"}  # rules 19 and 13: house style, not AI detection
@@ -48,6 +49,10 @@ INSTRUCTION = re.compile(r"(?i)\b(?:replace|swap (?:in|out)|substitute|fill in|s
 
 def scan(text, target):
     hits = []
+    newlines = [i for i, c in enumerate(text) if c == "\n"]
+
+    def line_of(pos):
+        return bisect_left(newlines, pos) + 1
     for check, pat, targets, fl in PATTERNS:
         if targets and target not in targets:
             continue
@@ -58,10 +63,10 @@ def scan(text, target):
                 line = text[text.rfind("\n", 0, m.start()) + 1:(text.find("\n", m.end()) if text.find("\n", m.end()) != -1 else len(text))]
                 if INSTRUCTION.search(line):
                     continue  # tells the reader to supply the value
-            hits.append({"check": check, "class": "house-style" if check in HOUSE else "ai-sign", "match": m.group(0), "line": text.count("\n", 0, m.start()) + 1})
+            hits.append({"check": check, "class": "house-style" if check in HOUSE else "ai-sign", "match": m.group(0), "line": line_of(m.start())})
     for m in re.finditer(r"(?i)\bISBN(?:-1[03])?:?\s*((?:\d[-\s]?){9,12}[\dXx])\b", text):
         if isbn_ok(m.group(1)) is False:
-            hits.append({"check": "invalid_isbn", "class": "ai-sign", "match": m.group(1), "line": text.count("\n", 0, m.start()) + 1})
+            hits.append({"check": "invalid_isbn", "class": "ai-sign", "match": m.group(1), "line": line_of(m.start())})
     return sorted(hits, key=lambda h: h["line"])
 
 
