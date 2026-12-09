@@ -15,7 +15,7 @@ A rule fires on the text, not on the writer. Fixing the phrase is not enough: wh
 
 3. No trailing "-ing" phrases that add no fact ("highlighting...", "ensuring...").
 5. No vague attributions ("experts believe"). Name the source or delete.
-7. No AI vocabulary: additionally, crucial, delve, enhance, foster, landscape, pivotal, showcase, testament, underscore, vibrant. Also flag three or more of these in one passage: align with, bolstered, boasts, deep dive, emphasizing, enduring, garner, highlight (as a verb), interplay, intricate, meticulous, nestled, robust, tapestry, valuable. One of the second group alone is fine; the source says they cluster. A literal use (an underscore character) passes.
+7. No AI vocabulary: additionally, consequently, crucial, delve, enhance, foster, furthermore, landscape, leverage (as a verb), moreover, myriad, paradigm, pivotal, seamless, showcase, subsequently, synergy, testament, underscore, utilize, vibrant. Also flag three or more of these in one passage: align with, bolstered, boasts, deep dive, emphasizing, enduring, garner, highlight (as a verb), interplay, intricate, meticulous, nestled, robust, tapestry, valuable. One of the second group alone is fine; the source says they cluster. A literal use (an underscore character) passes.
 8. Say "is" or "has", not "serves as", "stands as", "boasts", "features", "marks", "functions as", "represents", "offers", or "refers to" in a sentence that defines its own topic. "Has been featured" is fine.
 9. No "not just X, but Y", "not only X but also Y", "it's not X, it's Y", "X is not Y but Z", or "no X, no Y, just Z". State the point.
 10. Don't force ideas into threes. A list of three real, distinct items passes; flag three items that restate one point, or threes in most sentences.
@@ -40,7 +40,7 @@ A rule fires on the text, not on the writer. Fixing the phrase is not enough: wh
 30. Cut adverbs or use a stronger verb. Give the number.
 31. Use the plain word: "use", not "utilize" or "leverage".
 32. No metaphor, aphorism, personified code, or figurative verb where a literal phrase exists.
-33. Write whole sentences with their articles and verbs. Spell out arrows and abbreviations.
+33. Write whole sentences with their articles and verbs. Spell out arrows and abbreviations. Rules 32 and 33 are house style: they fire on human prose by design.
 34. No contrast against a view nobody holds: "Y rather than X", "should be treated as X rather than Y", "does not by itself establish", "should not be confused with", "should be distinguished from". Keep it only when you can name who believes the other side. Otherwise state Y.
 35. No "associated with", "connected with", "connected to", "in connection with", or "in association with" in place of the fact. Say who did what.
 36. No outline-style endings: "Despite these challenges", "faces several challenges", "Future outlook", or a heading of the form "Awards and recognition" or "Challenges and legacy" over a vague paragraph. Name the challenge and the plan, with a number or a date.
@@ -49,6 +49,6 @@ A rule fires on the text, not on the writer. Fixing the phrase is not enough: wh
 39. No source-gap hedging that ends in a guess: "not widely documented", "based on the available information", "in the provided sources", then "likely" or "probably". Say what you checked and what you couldn't find, or delete the guess.
 40. No Markdown in a plain-text target (Slack, Docs, email, classic editor): asterisk bold, "#" headings, "---" dividers, [text](url) links, code fences. In any target: no "oaicite" or "contentReference", no "utm_source=chatgpt.com", "utm_source=openai", "utm_source=copilot.com", or "referrer=grok.com" in a URL. Script-checked.
 41. No unfilled placeholders: "2026-XX-XX", "INSERT_SOURCE_URL", bracketed template text such as "[Your Name]" or "[Describe the change]", or example.com subpages such as "example.com/source1". Script-checked.
-42. Every citation resolves: the DOI opens the cited paper, the ISBN checksum passes, the link loads, a book citation behind a specific claim gives a page. ISBN and URL shape are script-checked; run `python3 -I scripts/check_citations.py FILE` for DOI and link resolution.
+42. Applies only to a cited DOI, ISBN, URL or book. Every such citation resolves: the DOI opens the cited paper, the ISBN checksum passes, the link loads, a book citation behind a specific claim gives a page. ISBN and URL shape are script-checked; run `python3 -I scripts/check_citations.py FILE` for DOI and link resolution.
 43. No canned assurances in commit or PR text: "ensure compliance with", "while preserving the original", "per reviewer feedback", "improved clarity and consistency", "added sourced". Name the file and the behavior that changed.
 44. No section summaries that repeat the section ("In summary", "In conclusion", "Overall,"), and no knowledge-cutoff or model-identity phrases ("as of my last knowledge update", "as an AI language model").
