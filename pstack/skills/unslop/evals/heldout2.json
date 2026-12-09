@@ -1,0 +1,419 @@
+{
+ "note": "Written 2026-12-09 by fresh-context authors who saw only the Wikipedia sign descriptions (rev 1390338269), never SKILL.md, seeded.json or heldout.json. Real negatives are excerpts of public courtneyr.dev posts (vault notes withheld: they would reach a model provider). Scored once; no rule or script changes after scoring.",
+ "positives": [
+  {
+   "id": "H2-01",
+   "sign": "Undue emphasis on significance, legacy, and broader trends",
+   "section": "Wikipedia sign, fresh author",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Our move from MySQL to Postgres in 2021 marked a pivotal moment in the history of the platform team, reflecting a broader shift toward managed data services across the industry. The cutover took eleven hours and touched forty services.",
+   "span": "marked a pivotal moment in the history of the platform team, reflecting a broader shift toward managed data services across the industry"
+  },
+  {
+   "id": "H2-02",
+   "sign": "Claims that a topic has influenced discussions about related topics",
+   "section": "Wikipedia sign, fresh author",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Since the 2.0 API landed, it has sparked conversations about versioning, deprecation windows, and the responsibilities of maintainers. Several downstream projects have since pinned to 1.x while they plan their upgrades, and the issue tracker has filled with migration questions.",
+   "span": "it has sparked conversations about versioning, deprecation windows, and the responsibilities of maintainers"
+  },
+  {
+   "id": "H2-03",
+   "sign": "Undue emphasis on notability, attribution, and media coverage",
+   "section": "Wikipedia sign, fresh author",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Fieldnote has been featured in independent tech newsletters and regional developer outlets, and its approach to offline sync has been profiled in several trade publications. The team shipped version 3.4 last week, which adds conflict markers for shared notebooks.",
+   "span": "has been featured in independent tech newsletters and regional developer outlets, and its approach to offline sync has been profiled in several trade publications"
+  },
+  {
+   "id": "H2-04",
+   "sign": "Undue emphasis on identification by primary or tertiary sources",
+   "section": "Wikipedia sign, fresh author",
+   "target": "docs page",
+   "covered_by_33": false,
+   "text": "According to the package registry listing, the tool is described as a lightweight command-line formatter. Its changelog also records support for Node 20, and its repository metadata lists MIT as the license. To format a file, run the command with the path as the first argument.",
+   "span": "According to the package registry listing, the tool is described as a lightweight command-line formatter"
+  },
+  {
+   "id": "H2-05",
+   "sign": "Undue emphasis on online presence",
+   "section": "Wikipedia sign, fresh author",
+   "target": "README",
+   "covered_by_33": false,
+   "text": "Quillstack is an open source note-taking library for TypeScript. The project maintains a strong digital presence across Discord, Mastodon, and its public roadmap board, where contributors regularly share updates and release plans.",
+   "span": "maintains a strong digital presence across Discord, Mastodon, and its public roadmap board"
+  },
+  {
+   "id": "H2-06",
+   "sign": "Superficial analyses",
+   "section": "Wikipedia sign, fresh author",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "The new caching layer cut median response time from 340 ms to 90 ms, reflecting the team's deep commitment to performance and enhancing the overall experience for users across every region we serve.",
+   "span": "reflecting the team's deep commitment to performance and enhancing the overall experience for users across every region we serve"
+  },
+  {
+   "id": "H2-07",
+   "sign": "Vague expression of connection or association",
+   "section": "Wikipedia sign, fresh author",
+   "target": "email",
+   "covered_by_33": false,
+   "text": "Hi Dana, quick update on the billing work. Priya was associated with the Q3 migration, and she has been connected with the vendor relationship since then, so she's probably the right person to ask about the invoice export format.",
+   "span": "Priya was associated with the Q3 migration, and she has been connected with the vendor relationship since then"
+  },
+  {
+   "id": "H2-08",
+   "sign": "Vague attributions and overgeneralization of opinions",
+   "section": "Wikipedia sign, fresh author",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Industry reports suggest that most teams abandon their monorepos within two years, and some experts argue the tooling cost is the main reason. We kept ours for five, so here is what we changed to make it hold up.",
+   "span": "Industry reports suggest that most teams abandon their monorepos within two years, and some experts argue the tooling cost is the main reason"
+  },
+  {
+   "id": "H2-09",
+   "sign": "Outline-like conclusions about challenges and future prospects",
+   "section": "Wikipedia sign, fresh author",
+   "target": "docs page",
+   "covered_by_33": false,
+   "text": "Despite its flexibility, the plugin system faces several challenges, including version drift and limited sandboxing. Despite these challenges, it continues to serve as a foundation for the ecosystem, and ongoing improvements are expected to strengthen it further in the coming releases.",
+   "span": "Despite its flexibility, the plugin system faces several challenges, including version drift and limited sandboxing. Despite these challenges, it continues to serve as a foundation for the ecosystem"
+  },
+  {
+   "id": "H2-10",
+   "sign": "\"Awards and recognition\" section",
+   "section": "Wikipedia sign, fresh author",
+   "target": "README",
+   "covered_by_33": false,
+   "text": "## Awards and recognition\n\nIn 2023, Tidepool received a community choice badge from the Open Tools Forum and was shortlisted for a developer experience prize. The maintainers accepted the shortlist placement at the autumn meetup in Lisbon.",
+   "span": "## Awards and recognition"
+  },
+  {
+   "id": "H2-11",
+   "sign": "High density of \"AI vocabulary\" words",
+   "section": "Wikipedia sign, fresh author",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Additionally, the intricate interplay between the scheduler and the vibrant plugin landscape underscores why meticulous testing is crucial. Teams that skip it tend to find out in production, which is a costly place to learn.",
+   "span": "Additionally, the intricate interplay between the scheduler and the vibrant plugin landscape underscores why meticulous testing is crucial"
+  },
+  {
+   "id": "H2-12",
+   "sign": "Avoidance of basic copulatives (\"is\"/\"are\" phrases)",
+   "section": "Wikipedia sign, fresh author",
+   "target": "README",
+   "covered_by_33": false,
+   "text": "The cli.js module serves as the entry point for the command line tool and boasts a configuration file that features three sections: paths, filters, and output. It functions as the only file most users will ever need to edit.",
+   "span": "serves as the entry point for the command line tool and boasts a configuration file that features three sections"
+  },
+  {
+   "id": "H2-13",
+   "sign": "Not just X, but also Y",
+   "section": "Wikipedia sign, fresh author",
+   "target": "email",
+   "covered_by_33": false,
+   "text": "Thanks for sending the rollback script. Having looked it over, it's not only slow but also quietly risky, since it skips the lock check before it drops the temp tables. Can we pair on a fix tomorrow morning?",
+   "span": "it's not only slow but also quietly risky"
+  },
+  {
+   "id": "H2-14",
+   "sign": "Not X, but Y",
+   "section": "Wikipedia sign, fresh author",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "A feature flag isn't a switch, it's a contract between the code you deploy and the people who depend on it. Treat it like a switch and you'll eventually ship a flag nobody dares to turn off.",
+   "span": "A feature flag isn't a switch, it's a contract between the code you deploy and the people who depend on it"
+  },
+  {
+   "id": "H2-15",
+   "sign": "Y rather than X",
+   "section": "Wikipedia sign, fresh author",
+   "target": "docs page",
+   "covered_by_33": false,
+   "text": "The linter prioritizes consistent formatting across the repository rather than individual style preferences. Rules are read from the shared config file at the project root, and local overrides are ignored unless the strict flag is disabled.",
+   "span": "prioritizes consistent formatting across the repository rather than individual style preferences"
+  },
+  {
+   "id": "H2-16",
+   "sign": "Leads treating Wikipedia lists or broad article titles as proper nouns",
+   "section": "Wikipedia sign, fresh author",
+   "target": "docs page",
+   "covered_by_33": false,
+   "text": "Idempotency key refers to a unique string that a client sends along with a request so that the server can detect and ignore repeats. Send the key in the Idempotency-Key header, and keep it under 64 characters.",
+   "span": "Idempotency key refers to a unique string that a client sends along with a request"
+  },
+  {
+   "id": "H2-17",
+   "sign": "Collaborative communication",
+   "section": "Wikipedia sign, fresh author",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Cold starts on serverless platforms usually come from container initialization, not your handler code. Trimming dependencies cut our median start from 900 ms to 340 ms. Would you like me to expand the section on provisioned concurrency, or draft a shorter version for your newsletter?",
+   "span": "Would you like me to expand the section on provisioned concurrency, or draft a shorter version for your newsletter?"
+  },
+  {
+   "id": "H2-18",
+   "sign": "Collaborative communication",
+   "section": "Wikipedia sign, fresh author",
+   "target": "plain text (Slack message)",
+   "covered_by_33": false,
+   "text": "Certainly! Here is a cleaned-up version of the incident summary: the payment queue stalled at 14:02 UTC after a bad deploy, and we rolled back at 14:19. I hope this helps! Let me know if you'd like a more detailed breakdown for the postmortem.",
+   "span": "I hope this helps! Let me know if you'd like a more detailed breakdown for the postmortem."
+  },
+  {
+   "id": "H2-19",
+   "sign": "Hedging disclaimers about source availability",
+   "section": "Wikipedia sign, fresh author",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Pellworm Coffee opened its first roastery in Tacoma in 2011. While specific details about its early sourcing contracts are not widely documented in the available sources, the company likely bought from small cooperatives in Guatemala and Ethiopia.",
+   "span": "While specific details about its early sourcing contracts are not widely documented in the available sources"
+  },
+  {
+   "id": "H2-20",
+   "sign": "Phrasal templates and placeholder text",
+   "section": "Wikipedia sign, fresh author",
+   "target": "email",
+   "covered_by_33": false,
+   "text": "Hi team, I hope this message finds you well. I am writing to follow up on the renewal for [Customer Name]. Their contract expires on [Expiration Date], and I'd like to schedule a call with [Account Executive] to review pricing.",
+   "span": "[Customer Name]"
+  },
+  {
+   "id": "H2-21",
+   "sign": "URL placeholders",
+   "section": "Wikipedia sign, fresh author",
+   "target": "README",
+   "covered_by_33": false,
+   "text": "## Data sources\n\nThe sample dataset comes from the city open data portal ([source](INSERT_SOURCE_URL_1)). Retrieved on 2026-XX-XX. A mirror of the shapefiles is available at PASTE_MIRROR_URL_HERE for offline builds.",
+   "span": "INSERT_SOURCE_URL_1"
+  },
+  {
+   "id": "H2-22",
+   "sign": "Markup irregularities",
+   "section": "Wikipedia sign, fresh author",
+   "target": "plain text (Slack message)",
+   "covered_by_33": false,
+   "text": "Heads up on the deploy window: the migration finishes in about 20 minutes and read replicas lag until then.:contentReference[oaicite:2]{index=2} Please hold off on schema changes until I confirm it's done.",
+   "span": "contentReference[oaicite:2]{index=2}"
+  },
+  {
+   "id": "H2-23",
+   "sign": "Markup irregularities",
+   "section": "Wikipedia sign, fresh author",
+   "target": "email",
+   "covered_by_33": false,
+   "text": "## Summary of changes\n\n**Billing:** invoices now round to the nearest cent.\n\n---\n\n**Support:** ticket SLAs moved from 24 hours to 8 hours for enterprise accounts. Please review before Friday's call.",
+   "span": "## Summary of changes"
+  },
+  {
+   "id": "H2-24",
+   "sign": "utm_source=",
+   "section": "Wikipedia sign, fresh author",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Rust's borrow checker rejects the pattern because two mutable references would overlap, a point the official explainer covers well (https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html?utm_source=chatgpt.com). Cloning the vector is the quick fix, though it costs an allocation.",
+   "span": "?utm_source=chatgpt.com"
+  },
+  {
+   "id": "H2-25",
+   "sign": "DOIs that lead to unrelated articles",
+   "section": "Wikipedia sign, fresh author",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Sleep restriction raises evening cortisol in adults, though effects fade after two recovery nights [1].\n\n1. Harmon, L. T., & Reyes, D. (2019). Cortisol rhythms after partial sleep restriction. Journal of Sleep Endocrinology, 41(3), 212-219. doi:10.1016/j.jsl.2019.04.118",
+   "span": "1. Harmon, L. T., & Reyes, D. (2019). Cortisol rhythms after partial sleep restriction. Journal of Sleep Endocrinology, 41(3), 212-219. doi:10.1016/j.jsl.2019.04.118"
+  },
+  {
+   "id": "H2-26",
+   "sign": "Book citations without page numbers or URLs",
+   "section": "Wikipedia sign, fresh author",
+   "target": "README",
+   "covered_by_33": false,
+   "text": "The scheduler follows the fair-queueing model, which gives each tenant a proportional share of capacity [1].\n\n1. Kleppmann, M. (2017). Designing Data-Intensive Applications. Sebastopol, CA: O'Reilly Media. ISBN 9781449373320.",
+   "span": "1. Kleppmann, M. (2017). Designing Data-Intensive Applications. Sebastopol, CA: O'Reilly Media. ISBN 9781449373320."
+  },
+  {
+   "id": "H2-27",
+   "sign": "Canned assurance of adherence to guidelines",
+   "section": "Wikipedia sign, fresh author",
+   "target": "commit message",
+   "covered_by_33": false,
+   "text": "Refactor session handling for improved clarity and maintainability\n\nRevised the auth middleware to ensure adherence to project coding standards and best practices, enhanced readability, and streamlined error handling in line with the style guide.",
+   "span": "ensure adherence to project coding standards and best practices"
+  },
+  {
+   "id": "H2-28",
+   "sign": "Specific mentions of preserved/avoided information",
+   "section": "Wikipedia sign, fresh author",
+   "target": "commit message",
+   "covered_by_33": false,
+   "text": "Rewrite retry backoff in http client\n\nSwitched to jittered exponential backoff while preserving the existing public API and avoiding changes to the config schema. Retained all current timeout defaults and aimed to keep log output unchanged.",
+   "span": "while preserving the existing public API and avoiding changes to the config schema"
+  },
+  {
+   "id": "H2-29",
+   "sign": "Overemphasis on presence/reliability of citations",
+   "section": "Wikipedia sign, fresh author",
+   "target": "commit message",
+   "covered_by_33": false,
+   "text": "Expand performance section\n\nAdded sourced benchmark content with citations from independent, peer-reviewed references, improved attribution for each figure, and added verified links to secondary sources throughout the section.",
+   "span": "Added sourced benchmark content with citations from independent, peer-reviewed references"
+  },
+  {
+   "id": "H2-30",
+   "sign": "Didactic disclaimers",
+   "section": "Wikipedia sign, fresh author",
+   "target": "email",
+   "covered_by_33": false,
+   "text": "The new retention policy deletes inactive accounts after 18 months. However, it's important to note that regulations vary by region, and the notice period you need may differ. It is crucial to differentiate between legal holds and routine deletion to prevent confusion.",
+   "span": "it's important to note that regulations vary by region"
+  }
+ ],
+ "negatives": [
+  {
+   "id": "N2-01",
+   "group": "negative",
+   "date": "2026-11-24",
+   "kind": "real",
+   "src": "https://courtneyr.dev/2026/11/24/testing-wordpress-7-2-this-week-in-wordpress-390/",
+   "target": "blog post",
+   "text": "However, a plugin that styles a core icon may rely on HTML that changed. If your code does that, test it with a beta and with the earlier versions you support."
+  },
+  {
+   "id": "N2-02",
+   "group": "negative",
+   "date": "2026-11-20",
+   "kind": "real",
+   "src": "https://courtneyr.dev/2026/11/20/open-source-finances/",
+   "target": "blog post",
+   "text": "A 2025 post says \"all sponsorships need to be approved by Matt Mullenweg (@matt) and Mary Hubbard (@4thhubbard) from project leadership.\" That's sponsor approval, not a budget vote. I didn't check who approves sponsors elsewhere."
+  },
+  {
+   "id": "N2-03",
+   "group": "negative",
+   "date": "2026-11-19",
+   "kind": "real",
+   "src": "https://courtneyr.dev/2026/11/19/open-source-leadership/",
+   "target": "blog post",
+   "text": "That's my reading, not a statement anyone made, and my table shows Automattic's seats already falling in 2024. In 2018, it held rep seats on 4 of 11 teams, in 2019 on 3 of 12, and in 2020 on 6 of 13."
+  },
+  {
+   "id": "N2-04",
+   "group": "negative",
+   "date": "2026-11-18",
+   "kind": "real",
+   "src": "https://courtneyr.dev/2026/11/18/open-source-board-seats/",
+   "target": "blog post",
+   "text": "I didn't find it written anywhere, though unknown isn't the same as absent. If you know how MariaDB's open source board turns pool entries into seats, tell me, and I'll update this post with the source."
+  },
+  {
+   "id": "N2-05",
+   "group": "negative",
+   "date": "2026-11-12",
+   "kind": "real",
+   "src": "https://courtneyr.dev/2026/11/12/first-open-source-contribution/",
+   "target": "blog post",
+   "text": "My take, which is only mine, is that work that isn't code gets counted last, because work no tool logs waits for a person to record it, and much of that work isn't code."
+  },
+  {
+   "id": "N2-06",
+   "group": "negative",
+   "date": "2026-10-21",
+   "kind": "real",
+   "src": "https://courtneyr.dev/2026/10/21/php-security-updates-october-2026/",
+   "target": "blog post",
+   "text": "This is a PHP infrastructure issue, not a Drupal-specific vulnerability."
+  },
+  {
+   "id": "N2-07",
+   "group": "negative",
+   "date": "2026-10-20",
+   "kind": "real",
+   "src": "https://courtneyr.dev/2026/10/20/wordpress-accessibility-remediation-claude-checker-pro/",
+   "target": "blog post",
+   "text": "I exported every open row as JSON through WP-CLI instead of working from the Issues Explorer screen. Cluster by rule plus element."
+  },
+  {
+   "id": "N2-08",
+   "group": "negative",
+   "date": "2026-11-12",
+   "kind": "real",
+   "src": "https://courtneyr.dev/2026/11/12/first-open-source-contribution/",
+   "target": "blog post",
+   "text": "[PNG, 1.40 MB] Checking attendees in, 2009: no badge, no credit list."
+  },
+  {
+   "id": "N2-09",
+   "group": "negative",
+   "date": "",
+   "kind": "synthetic",
+   "why": "(1) README step telling reader to replace a bracketed value",
+   "src": "fresh author, human-style negative",
+   "target": "README",
+   "text": "Copy .env.example to .env, then open it and replace [YOUR_STRIPE_TEST_KEY] with the secret key from the Developers tab of your Stripe dashboard. Test keys start with sk_test_. Don't commit the file."
+  },
+  {
+   "id": "N2-10",
+   "group": "negative",
+   "date": "",
+   "kind": "synthetic",
+   "why": "(2) docs text with units",
+   "src": "fresh author, human-style negative",
+   "target": "docs page",
+   "text": "The cache holds up to 2 GB of rendered pages and evicts the least recently used entries first. Entries expire after 300 ms of staleness on the hot path, so a cold read adds about 40% more latency than a warm one."
+  },
+  {
+   "id": "N2-11",
+   "group": "negative",
+   "date": "",
+   "kind": "synthetic",
+   "why": "(3) docs line correcting a common misunderstanding with the correcting fact",
+   "src": "fresh author, human-style negative",
+   "target": "docs page",
+   "text": "Deleting a branch in Git doesn't delete its commits. The commits stay in the repository until garbage collection prunes unreachable objects, which by default happens after 14 days, so you can recover one with git reflog before then."
+  },
+  {
+   "id": "N2-12",
+   "group": "negative",
+   "date": "",
+   "kind": "synthetic",
+   "why": "(4) design note comparing two options with 'rather than' where the team chose",
+   "src": "fresh author, human-style negative",
+   "target": "blog post",
+   "text": "We store job state in Postgres rather than Redis. Redis was faster by about 2 ms per write, but we already back up Postgres nightly and a lost queue entry meant a customer's invoice never sent."
+  },
+  {
+   "id": "N2-13",
+   "group": "negative",
+   "date": "",
+   "kind": "synthetic",
+   "why": "(5) commit message naming the file and the behavior changed",
+   "src": "fresh author, human-style negative",
+   "target": "commit message",
+   "text": "fix(parser): return null from parseDate in src/lib/dates.js on empty strings\n\nIt used to throw a TypeError when the input was \"\", which crashed the import job on any CSV row with a blank date column."
+  },
+  {
+   "id": "N2-14",
+   "group": "negative",
+   "date": "",
+   "kind": "synthetic",
+   "why": "(6) paragraph saying plainly what the writer searched and couldn't find",
+   "src": "fresh author, human-style negative",
+   "target": "docs page",
+   "text": "I searched the v2 changelog, the GitHub issues for the label \"rate-limit\", and the support forum for the phrase \"429 retry\". None of them states whether the client retries automatically. I couldn't confirm the behavior, so this page doesn't document it."
+  },
+  {
+   "id": "N2-15",
+   "group": "negative",
+   "date": "",
+   "kind": "synthetic",
+   "why": "(7) list of three genuinely distinct items",
+   "src": "fresh author, human-style negative",
+   "target": "README",
+   "text": "Before you start, have these ready:\n\n- Node.js 20 or later, installed locally\n- A PostgreSQL 15 database you can write to\n- An API token from the Mapbox account settings page"
+  }
+ ]
+}

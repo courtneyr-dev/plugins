@@ -100,18 +100,18 @@ def score(res_dir, key_path, use_mech):
     return rep
 
 
-def use_heldout():
-    """Swap in the frozen held-out set: positives act as seeded, negatives as controls."""
+def use_heldout(name="heldout"):
+    """Swap in a frozen held-out set: positives act as seeded, negatives as controls."""
     global SEEDED, CONTROL
-    h = json.loads((HERE / "heldout.json").read_text())
+    h = json.loads((HERE / (name + ".json")).read_text())
     SEEDED, CONTROL = h["positives"], h["negatives"]
 
 
 if __name__ == "__main__":
     if "--set" in sys.argv:
         i = sys.argv.index("--set")
-        if sys.argv[i + 1] == "heldout":
-            use_heldout()
+        if sys.argv[i + 1] in ("heldout", "heldout2"):
+            use_heldout(sys.argv[i + 1])
         del sys.argv[i:i + 2]
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
