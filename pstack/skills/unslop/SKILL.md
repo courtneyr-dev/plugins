@@ -9,17 +9,19 @@ Edit text to remove AI patterns. Scan for the patterns below, then rewrite. Pres
 
 When asked to review rather than rewrite, return one line per rule below that the text breaks, by rule number: ⚠ one or two, ✗ three or more, with the worst instance quoted. Say ✓ none found when no rule fires. Follow with a "What's working" line naming what already reads as human, so a rewrite keeps it.
 
-Rule numbers are stable ids that other skills cite. A removed rule leaves a gap.
+Rule numbers are stable ids that other skills cite. A removed rule leaves a gap. Rule 7 is the only copy of the AI-word list: other skills cite it by number.
+
+A rule fires on the text, not on the writer. Fixing the phrase is not enough: when a rule flags an unsupported claim, supply the fact or delete the sentence. These are not tells, so don't flag them: perfect grammar, formal register, a transition word alone, plain "there is" or "has", mixed casual and formal tone. Source for rules 34 to 44: Wikipedia "Signs of AI writing", revision 1390338269 (2026-12-08). Run `python3 -I scripts/check_mechanical.py --target plain|markdown|commit FILE` and include its hits in a review; it checks rules 13, 19, 40, 41 and 42 without a model.
 
 3. No trailing "-ing" phrases that add no fact ("highlighting...", "ensuring...").
 5. No vague attributions ("experts believe"). Name the source or delete.
-7. No AI vocabulary: additionally, crucial, delve, enhance, foster, landscape, pivotal, showcase, testament, underscore, vibrant.
-8. Say "is" or "has", not "serves as", "stands as", "boasts", "features".
-9. No "not just X, but Y". State the point.
-10. Don't force ideas into threes.
+7. No AI vocabulary: additionally, crucial, delve, enhance, foster, landscape, pivotal, showcase, testament, underscore, vibrant. Also flag three or more of these in one passage: align with, bolstered, boasts, deep dive, emphasizing, enduring, garner, highlight (as a verb), interplay, intricate, meticulous, nestled, robust, tapestry, valuable. One of the second group alone is fine; the source says they cluster. A literal use (an underscore character) passes.
+8. Say "is" or "has", not "serves as", "stands as", "boasts", "features", "marks", "functions as", "represents", "offers", or "refers to" in a sentence that defines its own topic. "Has been featured" is fine.
+9. No "not just X, but Y", "not only X but also Y", "it's not X, it's Y", "X is not Y but Z", or "no X, no Y, just Z". State the point.
+10. Don't force ideas into threes. A list of three real, distinct items passes; flag three items that restate one point, or threes in most sentences.
 11. One name per thing. Repeat it.
 12. No "from X to Y" unless X and Y sit on a real scale.
-13. No em dashes, en dashes, or hyphens used as dashes, and no parentheses in their place. Use a period or a comma.
+13. No em dashes, en dashes, or hyphens used as dashes, and no parentheses in their place. Use a period or a comma. This is house style, not an AI test: newer models avoid em dashes, so a text without them proves nothing.
 14. A colon goes before a list or an example, never mid-sentence as a connector.
 15. Don't bold every proper noun or acronym.
 16. No bold label and colon that restates its line ("**Performance:** Performance improved..."). A bold lead-in that ends in a period and adds new detail is fine.
@@ -39,3 +41,14 @@ Rule numbers are stable ids that other skills cite. A removed rule leaves a gap.
 31. Use the plain word: "use", not "utilize" or "leverage".
 32. No metaphor, aphorism, personified code, or figurative verb where a literal phrase exists.
 33. Write whole sentences with their articles and verbs. Spell out arrows and abbreviations.
+34. No contrast against a view nobody holds: "Y rather than X", "should be treated as X rather than Y", "does not by itself establish", "should not be confused with", "should be distinguished from". Keep it only when you can name who believes the other side. Otherwise state Y.
+35. No "associated with", "connected with", "connected to", "in connection with", or "in association with" in place of the fact. Say who did what.
+36. No outline-style endings: "Despite these challenges", "faces several challenges", "Future outlook", or a heading of the form "Awards and recognition" or "Challenges and legacy" over a vague paragraph. Name the challenge and the plan, with a number or a date.
+37. No significance padding: "set the stage for", "indelible mark", "has shaped conversations about", "reflects a broader trend", "plays a role in the ecosystem", "forms part of the wider history". Give the date, number, or change, or delete the sentence.
+38. No source padding: naming outlet types ("trade publications", "independent coverage"), "maintains a strong digital presence", "his website identifies him as", "is listed in". Say what the source says, or cut it.
+39. No source-gap hedging that ends in a guess: "not widely documented", "based on the available information", "in the provided sources", then "likely" or "probably". Say what you checked and what you couldn't find, or delete the guess.
+40. No Markdown in a plain-text target (Slack, Docs, email, classic editor): asterisk bold, "#" headings, "---" dividers, [text](url) links, code fences. In any target: no "oaicite" or "contentReference", no "utm_source=chatgpt.com", "utm_source=openai", "utm_source=copilot.com", or "referrer=grok.com" in a URL. Script-checked.
+41. No unfilled placeholders: "2026-XX-XX", "INSERT_SOURCE_URL", bracketed template text such as "[Your Name]" or "[Describe the change]", or example.com subpages such as "example.com/source1". Script-checked.
+42. Every citation resolves: the DOI opens the cited paper, the ISBN checksum passes, the link loads, a book citation behind a specific claim gives a page. ISBN and URL shape are script-checked; run `python3 -I scripts/check_citations.py FILE` for DOI and link resolution.
+43. No canned assurances in commit or PR text: "ensure compliance with", "while preserving the original", "per reviewer feedback", "improved clarity and consistency", "added sourced". Name the file and the behavior that changed.
+44. No section summaries that repeat the section ("In summary", "In conclusion", "Overall,"), and no knowledge-cutoff or model-identity phrases ("as of my last knowledge update", "as an AI language model").
