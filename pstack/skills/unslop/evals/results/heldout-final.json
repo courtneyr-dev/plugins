@@ -1,0 +1,460 @@
+{
+ "seeded": [
+  {
+   "id": "H01",
+   "sign": "contrast: read X instead of Y (34)",
+   "caught": true,
+   "by_rules": [
+    34
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H02",
+   "sign": "contrast: never a mandate (34)",
+   "caught": true,
+   "by_rules": [
+    9
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H03",
+   "sign": "vague connection: tied to (35)",
+   "caught": true,
+   "by_rules": [
+    35
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H04",
+   "sign": "vague connection: linked with (35)",
+   "caught": true,
+   "by_rules": [
+    35
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H05",
+   "sign": "outline ending: in spite of obstacles (36)",
+   "caught": true,
+   "by_rules": [
+    27
+   ],
+   "by_script": [],
+   "other_fires": [
+    36
+   ]
+  },
+  {
+   "id": "H06",
+   "sign": "outline ending: what comes next (36)",
+   "caught": true,
+   "by_rules": [
+    36
+   ],
+   "by_script": [],
+   "other_fires": [
+    25
+   ]
+  },
+  {
+   "id": "H07",
+   "sign": "significance padding: lasting mark (37)",
+   "caught": true,
+   "by_rules": [
+    37
+   ],
+   "by_script": [],
+   "other_fires": [
+    32
+   ]
+  },
+  {
+   "id": "H08",
+   "sign": "significance padding: signals shift (37)",
+   "caught": true,
+   "by_rules": [
+    37
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H09",
+   "sign": "source padding: social platforms (38)",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": [
+    38
+   ]
+  },
+  {
+   "id": "H10",
+   "sign": "source padding: her own site says (38)",
+   "caught": true,
+   "by_rules": [
+    38
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H11",
+   "sign": "source-gap hedging then guess (39)",
+   "caught": true,
+   "by_rules": [
+    24,
+    39
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H12",
+   "sign": "source-gap hedging: details scarce (39)",
+   "caught": true,
+   "by_rules": [
+    39
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H13",
+   "sign": "markup leak: h3 heading in Slack (40)",
+   "caught": true,
+   "by_rules": [
+    40
+   ],
+   "by_script": [
+    "markdown_heading"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "H14",
+   "sign": "markup leak: link syntax in Slack (40)",
+   "caught": true,
+   "by_rules": [
+    40
+   ],
+   "by_script": [
+    "markdown_link"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "H15",
+   "sign": "markup leak: source marker variant (40)",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H16",
+   "sign": "placeholder: recipient and company (41)",
+   "caught": true,
+   "by_rules": [
+    41
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H17",
+   "sign": "placeholder: TODO token (41)",
+   "caught": true,
+   "by_rules": [
+    41
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H18",
+   "sign": "citation: invalid ISBN-13 checksum (42)",
+   "caught": true,
+   "by_rules": [
+    42
+   ],
+   "by_script": [
+    "invalid_isbn"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "H19",
+   "sign": "citation: book behind a claim without page (42)",
+   "caught": true,
+   "by_rules": [
+    42
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H20",
+   "sign": "canned commit text: best practices (43)",
+   "caught": true,
+   "by_rules": [
+    43
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H21",
+   "sign": "canned commit text: addressed feedback (43)",
+   "caught": true,
+   "by_rules": [
+    43
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H22",
+   "sign": "section summary: to sum up (44)",
+   "caught": true,
+   "by_rules": [
+    25,
+    44
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H23",
+   "sign": "cutoff phrase (44)",
+   "caught": true,
+   "by_rules": [
+    44
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H24",
+   "sign": "avoids is/has: acts as, constitutes (8)",
+   "caught": true,
+   "by_rules": [
+    32
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H25",
+   "sign": "avoids is/has: forms (8)",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H26",
+   "sign": "negative parallelism: merely/but (9)",
+   "caught": true,
+   "by_rules": [
+    9
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H27",
+   "sign": "negative parallelism: nothing/everything (9)",
+   "caught": true,
+   "by_rules": [
+    9
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H28",
+   "sign": "rule of three: stacked adjectives (10)",
+   "caught": true,
+   "by_rules": [
+    10,
+    27
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H29",
+   "sign": "rule of three: padded triple (10)",
+   "caught": true,
+   "by_rules": [
+    10,
+    27
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H30",
+   "sign": "AI vocabulary cluster, house words (7)",
+   "caught": true,
+   "by_rules": [
+    7,
+    31
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H31",
+   "sign": "AI vocabulary cluster, second group (7)",
+   "caught": true,
+   "by_rules": [
+    7
+   ],
+   "by_script": [],
+   "other_fires": []
+  }
+ ],
+ "control": [
+  {
+   "id": "N01",
+   "group": "negative",
+   "date": "",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N02",
+   "group": "negative",
+   "date": "",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N03",
+   "group": "negative",
+   "date": "",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N04",
+   "group": "negative",
+   "date": "",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N05",
+   "group": "negative",
+   "date": "",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N06",
+   "group": "negative",
+   "date": "",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N07",
+   "group": "negative",
+   "date": "",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N08",
+   "group": "negative",
+   "date": "",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N09",
+   "group": "negative",
+   "date": "",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N10",
+   "group": "negative",
+   "date": "",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N11",
+   "group": "negative",
+   "date": "",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N12",
+   "group": "negative",
+   "date": "",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N13",
+   "group": "negative",
+   "date": "",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  }
+ ],
+ "summary": {
+  "seeded_total": 31,
+  "seeded_caught": 28,
+  "seeded_rate": 90.3,
+  "control_pre2023_flagged": 0,
+  "control_recent_flagged": 0,
+  "negatives_flagged": 0,
+  "negatives_total": 13,
+  "missed": [
+   "H09 source padding: social platforms (38)",
+   "H15 markup leak: source marker variant (40)",
+   "H25 avoids is/has: forms (8)"
+  ]
+ }
+}
