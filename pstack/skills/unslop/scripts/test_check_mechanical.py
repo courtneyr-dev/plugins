@@ -59,6 +59,23 @@ class CleanPasses(unittest.TestCase):
         self.assertNotIn("example_subpage", checks("Use example.com in docs."))
 
 
+class ReplaceInstructionAndMarkers(unittest.TestCase):
+    def test_replace_instruction_passes(self):
+        self.assertNotIn("placeholder_token", checks("Open config.php and replace [YOUR_API_KEY] with the key from your dashboard.", "markdown"))
+        self.assertNotIn("placeholder_token", checks("Set YOUR_SITE_URL to your domain; swap in your value.", "markdown"))
+
+    def test_unfilled_placeholder_still_fails(self):
+        self.assertIn("placeholder_token", checks("Dear [Your Name], thanks for writing.", "markdown"))
+        self.assertIn("placeholder_token", checks("Steps at INSERT_SOURCE_URL.", "markdown"))
+
+    def test_citation_markers_fail(self):
+        for s in ("Node 20 is supported.\u30103:1\u2020source\u3011 Ok.", "Study found a drop.\u301012\u2020L4-L9\u3011", "Spec. [oai_citation:0\u2021Docs](https://docs.example.org/spec)", "Launched 2018 (source: turn1view0) today."):
+            self.assertIn("citation_marker", checks(s, "markdown"), s)
+
+    def test_normal_brackets_and_parens_pass(self):
+        self.assertNotIn("citation_marker", checks("See the source: the 2018 report [1] and (source: our survey).", "markdown"))
+
+
 class EvalSets(unittest.TestCase):
     def test_every_mechanical_seed_is_caught_and_no_control_flags(self):
         seeded = json.loads((EVALS / "seeded.json").read_text())

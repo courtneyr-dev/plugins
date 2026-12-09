@@ -36,9 +36,13 @@ PATTERNS = [
     ("placeholder_date", r"\b(?:20\d\d|YYYY)-(?:XX|xx)-(?:XX|xx)\b|\b(?:XX|xx)-(?:XX|xx)-20\d\d\b", None, 0),
     ("placeholder_token", r"\b(?:INSERT|ADD|YOUR)_[A-Z0-9_]{3,}\b|\[(?:Your|Insert|Describe|Add|Enter|Brief|Interesting)\b[^\]\n]{0,70}\]", None, 0),
     ("example_subpage", r"https?://(?:www\.)?example\.(?:com|org|net)/[^\s)\]]+", None, 0),
+    ("citation_marker", r"\u3010[^\u3011\n]*\u2020[^\u3011\n]*\u3011|\[oai_citation:[^\]\n]*\][^\s]*|\(source: turn\d+\w*\)|\bturn\d+(?:view|search|news|image)\d+", None, 0),
     ("curly_quotes", "[‘’“”]", None, 0),
     ("dash", "—|–|(?<=\\S) - (?=\\S)", None, 0),
 ]
+
+
+INSTRUCTION = re.compile(r"(?i)\b(?:replace|swap (?:in|out)|substitute|fill in|set \S+ to|enter your|use your)\b")
 
 
 def scan(text, target):
@@ -49,6 +53,10 @@ def scan(text, target):
         for m in re.finditer(pat, text, fl):
             if check == "markdown_divider" and m.start() == 0:
                 continue  # YAML front matter
+            if check == "placeholder_token":
+                line = text[text.rfind("\n", 0, m.start()) + 1:(text.find("\n", m.end()) if text.find("\n", m.end()) != -1 else len(text))]
+                if INSTRUCTION.search(line):
+                    continue  # tells the reader to supply the value
             hits.append({"check": check, "class": "house-style" if check in HOUSE else "ai-sign", "match": m.group(0), "line": text.count("\n", 0, m.start()) + 1})
     for m in re.finditer(r"(?i)\bISBN(?:-1[03])?:?\s*((?:\d[-\s]?){9,12}[\dXx])\b", text):
         if isbn_ok(m.group(1)) is False:
