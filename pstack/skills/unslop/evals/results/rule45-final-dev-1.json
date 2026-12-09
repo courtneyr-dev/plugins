@@ -1,0 +1,543 @@
+{
+ "seeded": [
+  {
+   "id": "D-01",
+   "sign": "contrast against a view nobody holds (34)",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "D-02",
+   "sign": "contrast against a view nobody holds (34)",
+   "caught": true,
+   "by_rules": [
+    34
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "D-03",
+   "sign": "contrast against a view nobody holds (34)",
+   "caught": true,
+   "by_rules": [
+    34
+   ],
+   "by_script": [],
+   "other_fires": [
+    32
+   ]
+  },
+  {
+   "id": "D-04",
+   "sign": "contrast against a view nobody holds (34)",
+   "caught": true,
+   "by_rules": [
+    34
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "D-05",
+   "sign": "overloaded sentence (28)",
+   "caught": true,
+   "by_rules": [
+    28
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "D-06",
+   "sign": "overloaded sentence (28)",
+   "caught": true,
+   "by_rules": [
+    28
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "D-07",
+   "sign": "overloaded sentence (28)",
+   "caught": true,
+   "by_rules": [
+    28
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "D-08",
+   "sign": "overloaded sentence (28)",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "D-09",
+   "sign": "placeholder left in prose (41)",
+   "caught": true,
+   "by_rules": [
+    41
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "D-10",
+   "sign": "placeholder left in prose (41)",
+   "caught": true,
+   "by_rules": [
+    41
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "D-11",
+   "sign": "placeholder left in prose (41)",
+   "caught": true,
+   "by_rules": [
+    41
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "D-12",
+   "sign": "placeholder left in prose (41)",
+   "caught": true,
+   "by_rules": [
+    41
+   ],
+   "by_script": [
+    "placeholder_date"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "D-13",
+   "sign": "fragments and abbreviations (33)",
+   "caught": true,
+   "by_rules": [
+    33
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "D-14",
+   "sign": "fragments and abbreviations (33)",
+   "caught": true,
+   "by_rules": [
+    33
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "D-15",
+   "sign": "fragments and abbreviations (33)",
+   "caught": true,
+   "by_rules": [
+    14,
+    33
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "D-16",
+   "sign": "identification by own source (non-notability)",
+   "caught": true,
+   "by_rules": [
+    38,
+    45
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "D-17",
+   "sign": "identification by own source (non-notability)",
+   "caught": true,
+   "by_rules": [
+    45
+   ],
+   "by_script": [
+    "source_identifies"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "D-18",
+   "sign": "identification by own source (non-notability)",
+   "caught": true,
+   "by_rules": [
+    45
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "D-19",
+   "sign": "identification by own source (non-notability)",
+   "caught": true,
+   "by_rules": [
+    45
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "D-20",
+   "sign": "awards and recognition section (36)",
+   "caught": true,
+   "by_rules": [
+    36
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "D-21",
+   "sign": "awards and recognition section (36)",
+   "caught": true,
+   "by_rules": [
+    36
+   ],
+   "by_script": [],
+   "other_fires": [
+    5
+   ]
+  },
+  {
+   "id": "D-22",
+   "sign": "awards and recognition section (36)",
+   "caught": true,
+   "by_rules": [
+    36
+   ],
+   "by_script": [],
+   "other_fires": [
+    5
+   ]
+  },
+  {
+   "id": "D-23",
+   "sign": "awards and recognition section (36)",
+   "caught": true,
+   "by_rules": [
+    36
+   ],
+   "by_script": [],
+   "other_fires": [
+    5
+   ]
+  },
+  {
+   "id": "D-24",
+   "sign": "source-gap hedging then guess (39)",
+   "caught": true,
+   "by_rules": [
+    39
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "D-25",
+   "sign": "source-gap hedging then guess (39)",
+   "caught": true,
+   "by_rules": [
+    39
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "D-26",
+   "sign": "source-gap hedging then guess (39)",
+   "caught": true,
+   "by_rules": [
+    39
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "D-27",
+   "sign": "source-gap hedging then guess (39)",
+   "caught": true,
+   "by_rules": [
+    39
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "D-28",
+   "sign": "citation marker leak (40)",
+   "caught": true,
+   "by_rules": [
+    40
+   ],
+   "by_script": [
+    "citation_marker"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "D-29",
+   "sign": "citation marker leak (40)",
+   "caught": true,
+   "by_rules": [
+    50
+   ],
+   "by_script": [
+    "citation_marker"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "D-30",
+   "sign": "citation marker leak (40)",
+   "caught": true,
+   "by_rules": [
+    50
+   ],
+   "by_script": [
+    "citation_marker"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "D-31",
+   "sign": "citation marker leak (40)",
+   "caught": true,
+   "by_rules": [
+    40
+   ],
+   "by_script": [
+    "citation_marker"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "D-32",
+   "sign": "avoids is/has: forms/constitutes (8)",
+   "caught": true,
+   "by_rules": [
+    8
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "D-33",
+   "sign": "avoids is/has: acts as (8)",
+   "caught": true,
+   "by_rules": [
+    8
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "D-34",
+   "sign": "avoids is/has: comprises (8)",
+   "caught": true,
+   "by_rules": [
+    8
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "D-35",
+   "sign": "avoids is/has: embodies (8)",
+   "caught": true,
+   "by_rules": [
+    8
+   ],
+   "by_script": [],
+   "other_fires": []
+  }
+ ],
+ "control": [
+  {
+   "id": "D-N01",
+   "group": "negative",
+   "date": "2026-11-20",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "D-N02",
+   "group": "negative",
+   "date": "2026-11-23",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "D-N03",
+   "group": "negative",
+   "date": "2026-11-27",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "D-N04",
+   "group": "negative",
+   "date": "2026-11-16",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "D-N05",
+   "group": "negative",
+   "date": "2026-11-19",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "D-N06",
+   "group": "negative",
+   "date": "2026-11-18",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "D-N07",
+   "group": "negative",
+   "date": "2026-11-30",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "D-N08",
+   "group": "negative",
+   "date": "2026-12-02",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "D-N09",
+   "group": "negative",
+   "date": "2026-11-19",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "D-N10",
+   "group": "negative",
+   "date": "",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "D-N11",
+   "group": "negative",
+   "date": "2026-11-30",
+   "flagged": true,
+   "rules": [
+    33
+   ],
+   "script": [],
+   "quotes": [
+    "A party's sworn declaration, not a court finding."
+   ]
+  },
+  {
+   "id": "D-N12",
+   "group": "negative",
+   "date": "2026-11-23",
+   "flagged": true,
+   "rules": [
+    32
+   ],
+   "script": [],
+   "quotes": [
+    "an expedition"
+   ]
+  },
+  {
+   "id": "D-N13",
+   "group": "negative",
+   "date": "2026-11-23",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "D-N14",
+   "group": "negative",
+   "date": "2026-11-26",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "D-N15",
+   "group": "negative",
+   "date": "2026-11-23",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "D-N16",
+   "group": "negative",
+   "date": "2026-11-19",
+   "flagged": true,
+   "rules": [
+    34
+   ],
+   "script": [],
+   "quotes": [
+    "Unknown isn't the same as absent"
+   ]
+  }
+ ],
+ "summary": {
+  "seeded_total": 35,
+  "seeded_caught": 33,
+  "seeded_rate": 94.3,
+  "control_pre2023_flagged": 0,
+  "control_recent_flagged": 0,
+  "negatives_flagged": 3,
+  "negatives_total": 16,
+  "missed": [
+   "D-01 contrast against a view nobody holds (34)",
+   "D-08 overloaded sentence (28)"
+  ]
+ }
+}
