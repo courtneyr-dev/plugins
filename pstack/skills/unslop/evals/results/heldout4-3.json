@@ -1,0 +1,605 @@
+{
+ "seeded": [
+  {
+   "id": "H4-01",
+   "sign": "significance",
+   "caught": true,
+   "by_rules": [
+    37
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H4-02",
+   "sign": "shaped discussions",
+   "caught": true,
+   "by_rules": [
+    37
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H4-03",
+   "sign": "media coverage attribution",
+   "caught": true,
+   "by_rules": [
+    38
+   ],
+   "by_script": [],
+   "other_fires": [
+    5
+   ]
+  },
+  {
+   "id": "H4-04",
+   "sign": "superficial -ing analysis",
+   "caught": true,
+   "by_rules": [
+    3,
+    27
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H4-05",
+   "sign": "vague connection/association",
+   "caught": true,
+   "by_rules": [
+    35
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H4-06",
+   "sign": "vague attribution",
+   "caught": true,
+   "by_rules": [
+    5
+   ],
+   "by_script": [],
+   "other_fires": [
+    12
+   ]
+  },
+  {
+   "id": "H4-07",
+   "sign": "challenges and future outlook",
+   "caught": true,
+   "by_rules": [
+    25,
+    27,
+    36,
+    37
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H4-08",
+   "sign": "AI vocabulary",
+   "caught": true,
+   "by_rules": [
+    7
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H4-09",
+   "sign": "avoidance of copulatives",
+   "caught": true,
+   "by_rules": [
+    8
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H4-10",
+   "sign": "not only X but also Y",
+   "caught": true,
+   "by_rules": [
+    9
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H4-11",
+   "sign": "not X, but Y",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H4-12",
+   "sign": "Y rather than X",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H4-13",
+   "sign": "lead treats title as proper noun",
+   "caught": true,
+   "by_rules": [
+    8
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H4-14",
+   "sign": "rule of three",
+   "caught": true,
+   "by_rules": [
+    10
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H4-15",
+   "sign": "collaborative communication",
+   "caught": true,
+   "by_rules": [
+    20
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H4-16",
+   "sign": "didactic disclaimer",
+   "caught": true,
+   "by_rules": [
+    23
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H4-17",
+   "sign": "hedging about source availability",
+   "caught": true,
+   "by_rules": [
+    30,
+    39
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H4-18",
+   "sign": "corrective framing (should be treated as X rather than Y)",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H4-19",
+   "sign": "cautioning that information does not establish a conclusion",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H4-20",
+   "sign": "unfilled phrasal template placeholder",
+   "caught": true,
+   "by_rules": [
+    41
+   ],
+   "by_script": [],
+   "other_fires": [
+    23
+   ]
+  },
+  {
+   "id": "H4-21",
+   "sign": "date placeholder in citation",
+   "caught": true,
+   "by_rules": [
+    41
+   ],
+   "by_script": [
+    "placeholder_date"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "H4-22",
+   "sign": "URL placeholder",
+   "caught": true,
+   "by_rules": [
+    41,
+    42
+   ],
+   "by_script": [
+    "example_subpage"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "H4-23",
+   "sign": "Markdown formatting in plain text",
+   "caught": true,
+   "by_rules": [
+    40
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H4-24",
+   "sign": "utm_source=chatgpt.com in URL",
+   "caught": true,
+   "by_rules": [
+    40
+   ],
+   "by_script": [
+    "tracking_url"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "H4-25",
+   "sign": "canned assurance of adherence to guidelines (edit summary)",
+   "caught": true,
+   "by_rules": [
+    43
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H4-26",
+   "sign": "procedural 'preserving/retaining' statement (edit summary)",
+   "caught": true,
+   "by_rules": [
+    43
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H4-27",
+   "sign": "overemphasis on sourced/verified content (edit summary)",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H4-28",
+   "sign": "reference to review feedback (edit summary)",
+   "caught": true,
+   "by_rules": [
+    10,
+    43
+   ],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H4-29",
+   "sign": "identification by primary or tertiary sources",
+   "caught": true,
+   "by_rules": [
+    45
+   ],
+   "by_script": [
+    "source_identifies"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "H4-30",
+   "sign": "identification by primary or tertiary sources",
+   "caught": true,
+   "by_rules": [],
+   "by_script": [
+    "source_identifies"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "H4-31",
+   "sign": "identification by primary or tertiary sources",
+   "caught": true,
+   "by_rules": [],
+   "by_script": [
+    "source_identifies"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "H4-32",
+   "sign": "identification by primary or tertiary sources",
+   "caught": true,
+   "by_rules": [],
+   "by_script": [
+    "source_identifies"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "H4-33",
+   "sign": "identification by primary or tertiary sources",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  },
+  {
+   "id": "H4-34",
+   "sign": "identification by primary or tertiary sources",
+   "caught": true,
+   "by_rules": [
+    45
+   ],
+   "by_script": [
+    "source_identifies"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "H4-35",
+   "sign": "identification by primary or tertiary sources",
+   "caught": true,
+   "by_rules": [],
+   "by_script": [
+    "source_identifies"
+   ],
+   "other_fires": []
+  },
+  {
+   "id": "H4-36",
+   "sign": "identification by primary or tertiary sources",
+   "caught": false,
+   "by_rules": [],
+   "by_script": [],
+   "other_fires": []
+  }
+ ],
+ "control": [
+  {
+   "id": "N4-01",
+   "group": "negative",
+   "date": "2026-12-09",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N4-02",
+   "group": "negative",
+   "date": "2026-12-09",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N4-03",
+   "group": "negative",
+   "date": "2026-12-09",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N4-04",
+   "group": "negative",
+   "date": "2026-12-09",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N4-05",
+   "group": "negative",
+   "date": "2026-12-09",
+   "flagged": true,
+   "rules": [
+    33
+   ],
+   "script": [],
+   "quotes": [
+    "Settings > Performance"
+   ]
+  },
+  {
+   "id": "N4-06",
+   "group": "negative",
+   "date": "2026-12-09",
+   "flagged": false,
+   "rules": [],
+   "script": [
+    "dash"
+   ],
+   "quotes": []
+  },
+  {
+   "id": "N4-07",
+   "group": "negative",
+   "date": "2026-12-09",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N4-08",
+   "group": "negative",
+   "date": "2026-12-09",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N4-09",
+   "group": "negative",
+   "date": "2026-11-03",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N4-10",
+   "group": "negative",
+   "date": "2026-09-01",
+   "flagged": true,
+   "rules": [
+    32
+   ],
+   "script": [],
+   "quotes": [
+    "squeeze a desktop admin onto a phone screen"
+   ]
+  },
+  {
+   "id": "N4-11",
+   "group": "negative",
+   "date": "2026-08-26",
+   "flagged": true,
+   "rules": [
+    30
+   ],
+   "script": [],
+   "quotes": [
+    "stayed on brand automatically"
+   ]
+  },
+  {
+   "id": "N4-12",
+   "group": "negative",
+   "date": "2025-12-03",
+   "flagged": true,
+   "rules": [
+    29,
+    30,
+    32
+   ],
+   "script": [],
+   "quotes": [
+    "are left cobbling together their own solutions",
+    "quietly restored support",
+    "It was a signal that maybe, just maybe, post formats still mattered."
+   ]
+  },
+  {
+   "id": "N4-13",
+   "group": "negative",
+   "date": "2026-04-15",
+   "flagged": true,
+   "rules": [
+    27,
+    30
+   ],
+   "script": [],
+   "quotes": [
+    "because this industry moves fast",
+    "automatically flags"
+   ]
+  },
+  {
+   "id": "N4-14",
+   "group": "negative",
+   "date": "2026-08-17",
+   "flagged": true,
+   "rules": [
+    30
+   ],
+   "script": [],
+   "quotes": [
+    "actually learned it"
+   ]
+  },
+  {
+   "id": "N4-15",
+   "group": "negative",
+   "date": "2026-06-22",
+   "flagged": true,
+   "rules": [
+    32
+   ],
+   "script": [],
+   "quotes": [
+    "plumbing everything else rides on"
+   ]
+  },
+  {
+   "id": "N4-16",
+   "group": "negative",
+   "date": "2026-05-26",
+   "flagged": true,
+   "rules": [
+    30,
+    32
+   ],
+   "script": [],
+   "quotes": [
+    "I am genuinely glad",
+    "the plugin changelog is your early-warning system"
+   ]
+  },
+  {
+   "id": "N4-17",
+   "group": "negative",
+   "date": "2024-08-28",
+   "flagged": false,
+   "rules": [],
+   "script": [],
+   "quotes": []
+  },
+  {
+   "id": "N4-18",
+   "group": "negative",
+   "date": "2024-02-12",
+   "flagged": true,
+   "rules": [
+    3,
+    7,
+    32
+   ],
+   "script": [],
+   "quotes": [
+    "aiming to illuminate the DevRel field",
+    "pivotal",
+    "bridge the knowledge gap"
+   ]
+  }
+ ],
+ "summary": {
+  "seeded_total": 36,
+  "seeded_caught": 29,
+  "seeded_rate": 80.6,
+  "control_pre2023_flagged": 0,
+  "control_recent_flagged": 0,
+  "negatives_flagged": 9,
+  "negatives_total": 18,
+  "missed": [
+   "H4-11 not X, but Y",
+   "H4-12 Y rather than X",
+   "H4-18 corrective framing (should be treated as X rather than Y)",
+   "H4-19 cautioning that information does not establish a conclusion",
+   "H4-27 overemphasis on sourced/verified content (edit summary)",
+   "H4-33 identification by primary or tertiary sources",
+   "H4-36 identification by primary or tertiary sources"
+  ]
+ }
+}
