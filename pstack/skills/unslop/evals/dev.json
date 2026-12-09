@@ -1,0 +1,466 @@
+{
+ "note": "Dev seeds for tuning rules (2026-12-09). Written fresh; not copied from heldout.json or heldout2.json. Negatives are public courtneyr.dev excerpts (vault notes withheld from model scoring) plus one written for this eval.",
+ "positives": [
+  {
+   "id": "D-01",
+   "sign": "contrast against a view nobody holds (34)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Read the roadmap as a statement of direction rather than a list of promises. The team updates it each quarter.",
+   "span": "a statement of direction rather than a list of promises"
+  },
+  {
+   "id": "D-02",
+   "sign": "contrast against a view nobody holds (34)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Maintainers are best seen as stewards instead of owners of the code they release.",
+   "span": "stewards instead of owners"
+  },
+  {
+   "id": "D-03",
+   "sign": "contrast against a view nobody holds (34)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Open source thrives through collaboration rather than competition, and the plugin directory shows it.",
+   "span": "collaboration rather than competition"
+  },
+  {
+   "id": "D-04",
+   "sign": "contrast against a view nobody holds (34)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "The release is a milestone, not a finish line, and everyone on the team understands it that way.",
+   "span": "a milestone, not a finish line"
+  },
+  {
+   "id": "D-05",
+   "sign": "overloaded sentence (28)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "She joined the team in 2019, when it had forty people and shipped weekly, and started a mentoring program that, together with the docs site that launched that spring, changed how new contributors found their first task, which most of them did within a week.",
+   "span": "She joined the team in 2019, when it had forty people and shipped weekly, and started a mentoring program that, together with the docs site that launched that spring, changed how new contributors found their first task, which most of them did within a week."
+  },
+  {
+   "id": "D-06",
+   "sign": "overloaded sentence (28)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "The migration, which began after the outage that took the billing service down for three hours and that the postmortem blamed on a stale cache key, moved every tenant to the new cluster, including the ones on the legacy plan, over two weekends.",
+   "span": "The migration, which began after the outage that took the billing service down for three hours and that the postmortem blamed on a stale cache key, moved every tenant to the new cluster, including the ones on the legacy plan, over two weekends."
+  },
+  {
+   "id": "D-07",
+   "sign": "overloaded sentence (28)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "The guide covers installing the plugin, which requires PHP 8.1, configuring the settings page, where most people stop, and writing a custom block, which assumes you read the earlier chapters and have a local site running.",
+   "span": "The guide covers installing the plugin, which requires PHP 8.1, configuring the settings page, where most people stop, and writing a custom block, which assumes you read the earlier chapters and have a local site running."
+  },
+  {
+   "id": "D-08",
+   "sign": "overloaded sentence (28)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Our retry logic, added after the Tuesday incident and tuned over a month of load tests that nobody enjoyed, backs off exponentially, caps at five attempts, and logs each failure with the request id, which support now searches by.",
+   "span": "Our retry logic, added after the Tuesday incident and tuned over a month of load tests that nobody enjoyed, backs off exponentially, caps at five attempts, and logs each failure with the request id, which support now searches by."
+  },
+  {
+   "id": "D-09",
+   "sign": "placeholder left in prose (41)",
+   "section": "dev seed",
+   "target": "email",
+   "covered_by_33": false,
+   "text": "Dear [Customer Name], your order [ORDER NUMBER] has shipped and will arrive by Friday.",
+   "span": "[Customer Name]"
+  },
+  {
+   "id": "D-10",
+   "sign": "placeholder left in prose (41)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Published on [DATE] by [AUTHOR NAME]. This post covers the 2.4 release.",
+   "span": "[DATE]"
+  },
+  {
+   "id": "D-11",
+   "sign": "placeholder left in prose (41)",
+   "section": "dev seed",
+   "target": "docs page",
+   "covered_by_33": false,
+   "text": "For setup steps, see [LINK TO DOCS] before you install the plugin.",
+   "span": "[LINK TO DOCS]"
+  },
+  {
+   "id": "D-12",
+   "sign": "placeholder left in prose (41)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Version 3.1 shipped on 2026-XX-XX with the new importer.",
+   "span": "2026-XX-XX"
+  },
+  {
+   "id": "D-13",
+   "sign": "fragments and abbreviations (33)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Cfg -> restart svc -> chk logs. Pls ensure cfg applied w/ new env vars.",
+   "span": "Cfg -> restart svc -> chk logs"
+  },
+  {
+   "id": "D-14",
+   "sign": "fragments and abbreviations (33)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Upd. deps, bump ver., rm cache, redeploy. TBD: rollback plan.",
+   "span": "Upd. deps, bump ver., rm cache, redeploy"
+  },
+  {
+   "id": "D-15",
+   "sign": "fragments and abbreviations (33)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Prod DB mig. done. Rollback n/a. Mon: chk perf.",
+   "span": "Prod DB mig. done. Rollback n/a. Mon: chk perf"
+  },
+  {
+   "id": "D-16",
+   "sign": "identification by own source (non-notability)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "According to its official website, the company is a leading provider of cloud tools.",
+   "span": "According to its official website, the company is a leading provider of cloud tools"
+  },
+  {
+   "id": "D-17",
+   "sign": "identification by own source (non-notability)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "The firm's LinkedIn page describes it as an innovator in logistics software.",
+   "span": "The firm's LinkedIn page describes it as an innovator in logistics software"
+  },
+  {
+   "id": "D-18",
+   "sign": "identification by own source (non-notability)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "As stated on the project's own GitHub page, it is a fast, secure framework for building APIs.",
+   "span": "As stated on the project's own GitHub page, it is a fast, secure framework for building APIs"
+  },
+  {
+   "id": "D-19",
+   "sign": "identification by own source (non-notability)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "The organization's press release identifies it as a global leader in sustainable packaging.",
+   "span": "The organization's press release identifies it as a global leader in sustainable packaging"
+  },
+  {
+   "id": "D-20",
+   "sign": "awards and recognition section (36)",
+   "section": "dev seed",
+   "target": "markdown",
+   "covered_by_33": false,
+   "text": "## Awards and recognition\n\nThe project has received several honors across its history.",
+   "span": "## Awards and recognition"
+  },
+  {
+   "id": "D-21",
+   "sign": "awards and recognition section (36)",
+   "section": "dev seed",
+   "target": "markdown",
+   "covered_by_33": false,
+   "text": "## Honors and awards\n\nOver the years the library has earned notable acclaim from the community.",
+   "span": "## Honors and awards"
+  },
+  {
+   "id": "D-22",
+   "sign": "awards and recognition section (36)",
+   "section": "dev seed",
+   "target": "markdown",
+   "covered_by_33": false,
+   "text": "### Recognition\n\nSeveral contributors have been acknowledged for their work.",
+   "span": "### Recognition"
+  },
+  {
+   "id": "D-23",
+   "sign": "awards and recognition section (36)",
+   "section": "dev seed",
+   "target": "markdown",
+   "covered_by_33": false,
+   "text": "## Awards and recognition\n\nThe studio's work has been celebrated by peers and clients alike.",
+   "span": "## Awards and recognition"
+  },
+  {
+   "id": "D-24",
+   "sign": "source-gap hedging then guess (39)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "There is limited public information about the founders, so their backgrounds are likely modest.",
+   "span": "There is limited public information about the founders, so their backgrounds are likely modest"
+  },
+  {
+   "id": "D-25",
+   "sign": "source-gap hedging then guess (39)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Specific figures weren't found in the available sources, though growth appears to have been steady.",
+   "span": "Specific figures weren't found in the available sources, though growth appears to have been steady"
+  },
+  {
+   "id": "D-26",
+   "sign": "source-gap hedging then guess (39)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Little is documented about the early releases, so it was probably a small effort.",
+   "span": "Little is documented about the early releases, so it was probably a small effort"
+  },
+  {
+   "id": "D-27",
+   "sign": "source-gap hedging then guess (39)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "The archive doesn't mention who funded it, which suggests a volunteer effort.",
+   "span": "The archive doesn't mention who funded it, which suggests a volunteer effort"
+  },
+  {
+   "id": "D-28",
+   "sign": "citation marker leak (40)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "The library supports Node 20 and later.【3:1†source】 It ships with TypeScript types.",
+   "span": "【3:1†source】"
+  },
+  {
+   "id": "D-29",
+   "sign": "citation marker leak (40)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "The study found a 12 percent drop in churn.【12†L4-L9】 The sample was 300 accounts.",
+   "span": "【12†L4-L9】"
+  },
+  {
+   "id": "D-30",
+   "sign": "citation marker leak (40)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "The format is documented in the spec. [oai_citation:0‡Docs](https://docs.example.org/spec)",
+   "span": "[oai_citation:0‡Docs](https://docs.example.org/spec)"
+  },
+  {
+   "id": "D-31",
+   "sign": "citation marker leak (40)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "The service launched in 2018 (source: turn1view0) and now has 2,000 customers.",
+   "span": "(source: turn1view0)"
+  },
+  {
+   "id": "D-32",
+   "sign": "avoids is/has: forms/constitutes (8)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "The cache layer forms the core of the system and constitutes its main performance lever.",
+   "span": "forms the core of the system and constitutes its main performance lever"
+  },
+  {
+   "id": "D-33",
+   "sign": "avoids is/has: acts as (8)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "The adapter acts as the bridge between the editor and the queue.",
+   "span": "acts as the bridge between the editor and the queue"
+  },
+  {
+   "id": "D-34",
+   "sign": "avoids is/has: comprises (8)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "The settings screen comprises the main entry point for site owners.",
+   "span": "comprises the main entry point for site owners"
+  },
+  {
+   "id": "D-35",
+   "sign": "avoids is/has: embodies (8)",
+   "section": "dev seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "The theme embodies the project's approach to templates.",
+   "span": "embodies the project's approach to templates"
+  }
+ ],
+ "negatives": [
+  {
+   "id": "D-N01",
+   "group": "negative",
+   "date": "2026-11-20",
+   "why": "34 correction with fact",
+   "src": "https://courtneyr.dev/2026/11/20/open-source-finances/",
+   "target": "blog post",
+   "text": "So a foundation's budget can measure the foundation, not the whole project."
+  },
+  {
+   "id": "D-N02",
+   "group": "negative",
+   "date": "2026-11-23",
+   "why": "34 correction with fact",
+   "src": "https://courtneyr.dev/2026/11/23/open-source-proposal-process/",
+   "target": "blog post",
+   "text": "They're examples, not a sample, so they can't tell you how often anything happens."
+  },
+  {
+   "id": "D-N03",
+   "group": "negative",
+   "date": "2026-11-27",
+   "why": "34 correction with fact",
+   "src": "https://courtneyr.dev/2026/11/27/open-source-infrastructure/",
+   "target": "blog post",
+   "text": "Every written cutoff rule in my table covers a registry or infrastructure accounts, not the project itself."
+  },
+  {
+   "id": "D-N04",
+   "group": "negative",
+   "date": "2026-11-16",
+   "why": "34 correction with fact",
+   "src": "https://courtneyr.dev/2026/11/16/open-source-decision-making/",
+   "target": "blog post",
+   "text": "Recent cases are easier to find, so this isn't a trend line."
+  },
+  {
+   "id": "D-N05",
+   "group": "negative",
+   "date": "2026-11-19",
+   "why": "28 long first-person, each clause a fact",
+   "src": "https://courtneyr.dev/2026/11/19/open-source-leadership/",
+   "target": "blog post",
+   "text": "I found no limit at WordPress, PHP, Drupal or Joomla, another open source content management system, whose bylaws set none for its department coordinators, the team leads."
+  },
+  {
+   "id": "D-N06",
+   "group": "negative",
+   "date": "2026-11-18",
+   "why": "28 long first-person, each clause a fact",
+   "src": "https://courtneyr.dev/2026/11/18/open-source-board-seats/",
+   "target": "blog post",
+   "text": "I picked them the same way as the rest of my Merge Conflicts series: WordPress runs on them, builds with them or does the same job, as the post on how I chose the projects explains."
+  },
+  {
+   "id": "D-N07",
+   "group": "negative",
+   "date": "2026-11-30",
+   "why": "28 long first-person, each clause a fact",
+   "src": "https://courtneyr.dev/2026/11/30/wordpress-certification-history/",
+   "target": "blog post",
+   "text": "I commented that the Training Team was building Learning Pathways, and that \"it'd be ideal to indicate which Learning Pathways have also been completed.\""
+  },
+  {
+   "id": "D-N08",
+   "group": "negative",
+   "date": "2026-12-02",
+   "why": "41 template clause in her post",
+   "src": "https://courtneyr.dev/2026/12/02/who-pays-for-patch-review/",
+   "target": "blog post",
+   "text": "\"Fund [agreed hours] of review each month for [package].\""
+  },
+  {
+   "id": "D-N09",
+   "group": "negative",
+   "date": "2026-11-19",
+   "why": "41 replace instruction",
+   "src": "https://courtneyr.dev/2026/11/19/open-source-leadership/",
+   "target": "blog post",
+   "text": "Five for the Future, archived captures of 2019-12-19, 2022-07-01 and 2023-07-14 (replace the date in the address to open each)."
+  },
+  {
+   "id": "D-N10",
+   "group": "negative",
+   "date": "",
+   "why": "41 replace instruction (written for this eval)",
+   "src": "written by me for this eval",
+   "target": "README",
+   "text": "Open config.php and replace [YOUR_API_KEY] with the key from your dashboard, then save the file."
+  },
+  {
+   "id": "D-N11",
+   "group": "negative",
+   "date": "2026-11-30",
+   "why": "33 fragment",
+   "src": "https://courtneyr.dev/2026/11/30/wordpress-certification-history/",
+   "target": "blog post",
+   "text": "A party's sworn declaration, not a court finding."
+  },
+  {
+   "id": "D-N12",
+   "group": "negative",
+   "date": "2026-11-23",
+   "why": "33 fragment",
+   "src": "https://courtneyr.dev/2026/11/23/open-source-proposal-process/",
+   "target": "blog post",
+   "text": "Counting becomes a query, not an expedition."
+  },
+  {
+   "id": "D-N13",
+   "group": "negative",
+   "date": "2026-11-23",
+   "why": "33 units and size tags",
+   "src": "https://courtneyr.dev/2026/11/23/open-source-proposal-process/",
+   "target": "blog post",
+   "text": "[PNG, 79.37 KB] Four checks for six proposal processes, from their own documents, read November 17, 2026."
+  },
+  {
+   "id": "D-N14",
+   "group": "negative",
+   "date": "2026-11-26",
+   "why": "33 units and size tags",
+   "src": "https://courtneyr.dev/2026/11/26/wordpress-photo-directory-gps-data/",
+   "target": "blog post",
+   "text": "Download the English transcript (WebVTT) [VTT, 80.54 KB] ."
+  },
+  {
+   "id": "D-N15",
+   "group": "negative",
+   "date": "2026-11-23",
+   "why": "39 states what was checked",
+   "src": "https://courtneyr.dev/2026/11/23/open-source-proposal-process/",
+   "target": "blog post",
+   "text": "I found no recorded rejection, and an open ticket with recent activity isn't one."
+  },
+  {
+   "id": "D-N16",
+   "group": "negative",
+   "date": "2026-11-19",
+   "why": "34/39 states the gap and asks",
+   "src": "https://courtneyr.dev/2026/11/19/open-source-leadership/",
+   "target": "blog post",
+   "text": "Unknown isn't the same as absent, so if you know of one, send me the source."
+  }
+ ]
+}

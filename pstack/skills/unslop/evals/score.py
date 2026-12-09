@@ -110,7 +110,7 @@ def use_heldout(name="heldout"):
 if __name__ == "__main__":
     if "--set" in sys.argv:
         i = sys.argv.index("--set")
-        if sys.argv[i + 1] in ("heldout", "heldout2"):
+        if sys.argv[i + 1] in ("heldout", "heldout2", "dev"):
             use_heldout(sys.argv[i + 1])
         del sys.argv[i:i + 2]
     ap = argparse.ArgumentParser()
