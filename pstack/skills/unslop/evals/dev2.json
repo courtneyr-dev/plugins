@@ -1,0 +1,238 @@
+{
+ "note": "Dev2 seeds for the own-source identification sign (2026-12-09). Authors saw only the Wikipedia AIIDENTIFY and online-presence text (rev 1390338269). Tune on these; never on heldout sets. Real negatives are public courtneyr.dev excerpts not in any earlier set, curly quotes straightened.",
+ "positives": [
+  {
+   "id": "E-01",
+   "sign": "identification by primary or tertiary sources",
+   "section": "dev2 seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "We moved our image pipeline to Cloudflare Images this spring. The vendor's pricing page lists Cloudflare Images as a managed storage and delivery service, and our bill dropped by a third after the move.",
+   "span": "The vendor's pricing page lists Cloudflare Images as a managed storage and delivery service"
+  },
+  {
+   "id": "E-02",
+   "sign": "identification by primary or tertiary sources",
+   "section": "dev2 seed",
+   "target": "docs page",
+   "covered_by_33": false,
+   "text": "Use the sync command to pull remote settings into your local config. The project's changelog records Marisol as a maintainer of the sync module, so route questions about it to her.",
+   "span": "The project's changelog records Marisol as a maintainer of the sync module"
+  },
+  {
+   "id": "E-03",
+   "sign": "identification by primary or tertiary sources",
+   "section": "dev2 seed",
+   "target": "README",
+   "covered_by_33": false,
+   "text": "This repository holds the build scripts for the docs site. The repository's GitHub profile describes Tidepool as an open source static site toolkit, and the scripts here follow its conventions.",
+   "span": "The repository's GitHub profile describes Tidepool as an open source static site toolkit"
+  },
+  {
+   "id": "E-04",
+   "sign": "identification by primary or tertiary sources",
+   "section": "dev2 seed",
+   "target": "email",
+   "covered_by_33": false,
+   "text": "Thanks for sending the intro on Northwind Labs. Their company registry entry identifies Northwind Labs as a limited liability company based in Austin, so we can use the standard US contract.",
+   "span": "Their company registry entry identifies Northwind Labs as a limited liability company based in Austin"
+  },
+  {
+   "id": "E-05",
+   "sign": "identification by primary or tertiary sources",
+   "section": "dev2 seed",
+   "target": "release notes",
+   "covered_by_33": false,
+   "text": "Version 3.4 adds a dark theme and fixes two crash bugs. The project's roadmap page confirms the dark theme as a planned feature since the 3.0 cycle, and it now ships by default.",
+   "span": "The project's roadmap page confirms the dark theme as a planned feature since the 3.0 cycle"
+  },
+  {
+   "id": "E-06",
+   "sign": "identification by primary or tertiary sources",
+   "section": "dev2 seed",
+   "target": "plain text (Slack message)",
+   "covered_by_33": false,
+   "text": "Quick note on the speaker for Thursday: her conference bio describes Dana Okafor as a database reliability engineer. She'll cover failover testing for about 30 minutes.",
+   "span": "her conference bio describes Dana Okafor as a database reliability engineer"
+  },
+  {
+   "id": "E-07",
+   "sign": "identification by primary or tertiary sources",
+   "section": "dev2 seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Our meetup grew from 12 to 140 members in a year. The event's listing on the community calendar identifies the October session as a hands-on workshop on accessibility testing, and it filled in two days.",
+   "span": "The event's listing on the community calendar identifies the October session as a hands-on workshop on accessibility testing"
+  },
+  {
+   "id": "E-08",
+   "sign": "identification by primary or tertiary sources",
+   "section": "dev2 seed",
+   "target": "docs page",
+   "covered_by_33": false,
+   "text": "Set the retry limit in the worker config. The service's API reference describes the worker queue as a first-in, first-out system with at-least-once delivery, so design your handlers to be idempotent.",
+   "span": "The service's API reference describes the worker queue as a first-in, first-out system with at-least-once delivery"
+  },
+  {
+   "id": "E-09",
+   "sign": "identification by primary or tertiary sources",
+   "section": "dev2 seed",
+   "target": "README",
+   "covered_by_33": false,
+   "text": "The plugin renders maps from GeoJSON files. According to its entry in the WordPress plugin directory, the plugin is listed as compatible with WordPress 6.4 and later, and the tests here target that range.",
+   "span": "According to its entry in the WordPress plugin directory, the plugin is listed as compatible with WordPress 6.4 and later"
+  },
+  {
+   "id": "E-10",
+   "sign": "identification by primary or tertiary sources",
+   "section": "dev2 seed",
+   "target": "email",
+   "covered_by_33": false,
+   "text": "I checked the vendor before our call. Their SEC filing records Brightline Systems as a publicly traded company with 900 employees, which fits our procurement threshold for large suppliers.",
+   "span": "Their SEC filing records Brightline Systems as a publicly traded company with 900 employees"
+  },
+  {
+   "id": "E-11",
+   "sign": "identification by primary or tertiary sources",
+   "section": "dev2 seed",
+   "target": "release notes",
+   "covered_by_33": false,
+   "text": "This release adds an export option for audit logs. The vendor's status page confirms the logging service as generally available in all regions, so the export works on every plan.",
+   "span": "The vendor's status page confirms the logging service as generally available in all regions"
+  },
+  {
+   "id": "E-12",
+   "sign": "online presence",
+   "section": "dev2 seed",
+   "target": "blog post",
+   "covered_by_33": false,
+   "text": "Our contributor group meets monthly to review pull requests. The team maintains an active social media presence, posting meeting summaries and release news each week.",
+   "span": "The team maintains an active social media presence"
+  },
+  {
+   "id": "E-13",
+   "sign": "online presence",
+   "section": "dev2 seed",
+   "target": "README",
+   "covered_by_33": false,
+   "text": "Quillcraft is a small open source editor for technical writers. The project maintains a strong digital presence on Mastodon and GitHub Discussions, where maintainers answer questions.",
+   "span": "The project maintains a strong digital presence on Mastodon and GitHub Discussions"
+  },
+  {
+   "id": "E-14",
+   "sign": "online presence",
+   "section": "dev2 seed",
+   "target": "plain text (Slack message)",
+   "covered_by_33": false,
+   "text": "Welcome to the new volunteers joining the docs sprint. Our community maintains an active online presence across the forum, Discord, and the newsletter, so pick whichever channel suits you.",
+   "span": "Our community maintains an active online presence across the forum, Discord, and the newsletter"
+  }
+ ],
+ "negatives": [
+  {
+   "id": "E-N01",
+   "group": "negative",
+   "date": "2026-12-09",
+   "why": "legit 1",
+   "src": "written for this eval by a fresh author given only the sign text",
+   "target": "docs page",
+   "text": "The `wp_get_attachment_metadata_legacy()` helper is gone. The PyPI listing for acme-media 4.0.0 and the 4.0.0 entry in CHANGELOG.md both say it was removed on 2025-03-11, so any call to it on 4.x raises an AttributeError. Replace it with `get_media_meta()`, which has been available since 3.8."
+  },
+  {
+   "id": "E-N02",
+   "group": "negative",
+   "date": "2026-12-09",
+   "why": "legit 2",
+   "src": "written for this eval by a fresh author given only the sign text",
+   "target": "release notes",
+   "text": "We lowered the default request timeout from 30 seconds to 10. The upstream changelog for httpkit 2.6.1 gives the reason: connections that hung past 10 seconds accounted for 91% of the retry storms reported in issue 1184. If your jobs upload large files, set `timeout=60` explicitly."
+  },
+  {
+   "id": "E-N03",
+   "group": "negative",
+   "date": "2026-12-09",
+   "why": "legit 3",
+   "src": "written for this eval by a fresh author given only the sign text",
+   "target": "blog post",
+   "text": "Maria Okafor maintains the open source Gantry deploy tool and has spoken at three PyCon US events. She publishes slides and recordings of every talk on her own site, okafor.dev/talks, including the 2024 session on zero-downtime database migrations."
+  },
+  {
+   "id": "E-N04",
+   "group": "negative",
+   "date": "2026-12-09",
+   "why": "legit 4",
+   "src": "written for this eval by a fresh author given only the sign text",
+   "target": "email",
+   "text": "For the incident write-up, the vendor's status page dates the outage precisely. It lists the incident as opened at 14:07 UTC on 2026-02-19 and resolved at 16:42 UTC, so 2 hours 35 minutes in total. Our own alerts fired at 14:12, five minutes after theirs."
+  },
+  {
+   "id": "E-N05",
+   "group": "negative",
+   "date": "2026-12-09",
+   "why": "legit 5",
+   "src": "written for this eval by a fresh author given only the sign text",
+   "target": "README",
+   "text": "Cost figures in this repo come from the public usage dashboard at status.example-cloud.com/usage, not from our invoices. Check the \"Compute hours\" panel for the month in question: October 2026 shows 18,420 hours, and the table in docs/costs.md uses that number. If your figure differs by more than 1%, open an issue."
+  },
+  {
+   "id": "E-N06",
+   "group": "negative",
+   "date": "2026-11-17",
+   "why": "real courtneyr.dev excerpt",
+   "src": "https://courtneyr.dev/2026/11/17/open-source-fork/",
+   "target": "blog post",
+   "text": "Here's the catch, though. A fork is a right, not a remedy. It lets you leave a decision behind, but it doesn't explain that decision or reverse it. And code you keep isn't code you maintain. Not one fork in this set left with its open source original's name. The trademark policies I read explain why. Drupal's policy names a fork called \"ImprovedDrupal\" as a use its automatic license doesn't cover. Oracle's guidelines bar the MySQL marks from an open source distribution's name without permission.",
+   "normalization": "WordPress curly quotes straightened"
+  },
+  {
+   "id": "E-N07",
+   "group": "negative",
+   "date": "2026-11-13",
+   "why": "real courtneyr.dev excerpt",
+   "src": "https://courtneyr.dev/2026/11/13/open-governance-license/",
+   "target": "blog post",
+   "text": "A license is a grant. It hands the same permissions to anyone who gets the code, and nobody fills out an application. The Free Software Definition names four freedoms, to use, study, change and share. Copyleft licenses, like the GNU General Public License (GPL), require shared changes to keep the same license. Permissive licenses, like MIT, don't. WordPress uses GPL version 2 or any later version. Ghost and Node.js use MIT. So notice what no license file I read mentions: a vote, an account or an appeal. That's governance, and none of these open source licenses touches it.",
+   "normalization": "WordPress curly quotes straightened"
+  },
+  {
+   "id": "E-N08",
+   "group": "negative",
+   "date": "2026-11-10",
+   "why": "real courtneyr.dev excerpt",
+   "src": "https://courtneyr.dev/2026/11/10/open-source-stack/",
+   "target": "blog post",
+   "text": "Next, the web server takes each request and hands it to PHP. Both common servers review changes by committee, so start with what they share. At the Apache HTTP Server, a Project Management Committee governs, and its voting rules say, \"No veto can be overruled.\" What surprised me most was that NGINX sends every contribution through F5's Contributor License Agreement. No change enters \"an F5 Open Source repository\" until its author has agreed to it. F5, Inc. is the company named in the copyright notice on NGINX's governance page. That page says \"the technical committee for that project\" reviews contributions, but not who sits on it.",
+   "normalization": "WordPress curly quotes straightened"
+  },
+  {
+   "id": "E-N09",
+   "group": "negative",
+   "date": "2026-11-09",
+   "why": "real courtneyr.dev excerpt",
+   "src": "https://courtneyr.dev/2026/11/09/open-source-projects-compared/",
+   "target": "blog post",
+   "text": "Third, the JavaScript side. The Block Editor Handbook calls Node.js, which runs JavaScript outside the browser, \"essential\" for block development. Node.js and the OpenJS Foundation, whose copyright sits on the Node.js site, get separate rows, because they decide different things. Fourth come five other content management systems, from Drupal to Ghost, because they do the same job WordPress does. You may have met one in a client's old stack.",
+   "normalization": "WordPress curly quotes straightened"
+  },
+  {
+   "id": "E-N10",
+   "group": "negative",
+   "date": "2026-11-05",
+   "why": "real courtneyr.dev excerpt",
+   "src": "https://courtneyr.dev/2026/11/05/history-of-open-source/",
+   "target": "blog post",
+   "text": "Here's the twist. The license that keeps every copy changeable is itself a text nobody else may change. Its header says \"changing it is not allowed.\" Then section 7 adds that \"The Free Software Foundation may publish revised and/or new versions of the General Public License from time to time.\" So the next version is the FSF's to write. In 1991, Linus Torvalds wrote the Linux kernel, the core of an operating system. Its first release notes say \"You may not distibute this for a fee\" (the typo is theirs).",
+   "normalization": "WordPress curly quotes straightened"
+  },
+  {
+   "id": "E-N11",
+   "group": "negative",
+   "date": "2026-11-04",
+   "why": "real courtneyr.dev excerpt",
+   "src": "https://courtneyr.dev/2026/11/04/free-as-in-freedom/",
+   "target": "blog post",
+   "text": "What surprised me most was that the GNU Manifesto's own footnote calls its \"give it away free\" wording careless, because it blurred price and freedom. Then footnote 1 says: \"The wording here was careless. The intention was that nobody would have to pay for permission to use the GNU system.\" The footnote explains the slip, too. Readers took it to mean \"copies of GNU should always be distributed at little or no charge.\" \"That was never the intent,\" the footnote says.",
+   "normalization": "WordPress curly quotes straightened"
+  }
+ ]
+}
