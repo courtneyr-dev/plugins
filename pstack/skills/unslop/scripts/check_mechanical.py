@@ -26,15 +26,15 @@ def isbn_ok(s):
 
 # (check, regex, targets or None for all, flags)
 PATTERNS = [
-    ("markdown_bold", r"\*\*[^*\n]+\*\*", MD, 0),
-    ("markdown_heading", r"^#{1,6}[ \t]+\S", MD, re.M),
+    ("markdown_bold", r"(?<![\w*])\*\*[^*\s][^*\n]*\*\*(?![\w*])", MD, 0),
+    ("markdown_heading", r"^#{1,6}[ \t]+\S", ("plain",), re.M),
     ("markdown_divider", r"^[ \t]*-{3,}[ \t]*$", MD, re.M),
     ("markdown_link", r"\[[^\]\n]+\]\(https?://[^)\s]+\)", MD, 0),
     ("code_fence", r"```", MD, 0),
     ("tracking_url", r"[?&](?:utm_source=(?:openai|chatgpt\.com|copilot\.com)|referrer=grok\.com)", None, 0),
     ("chatbot_artifact", r"contentReference\[[^\]]*\]|oaicite:\d+|\bciteturn\d+\w*|:contentReference", None, 0),
     ("placeholder_date", r"\b(?:20\d\d|YYYY)-(?:XX|xx)-(?:XX|xx)\b|\b(?:XX|xx)-(?:XX|xx)-20\d\d\b", None, 0),
-    ("placeholder_token", r"\b(?:INSERT|ADD|YOUR)_[A-Z0-9_]{3,}\b|\[(?:Your|Insert|Describe|Add|Enter|Brief|Article|Version|Interesting|Award|Date|Link|Name)\b[^\]\n]{0,70}\]", None, 0),
+    ("placeholder_token", r"\b(?:INSERT|ADD|YOUR)_[A-Z0-9_]{3,}\b|\[(?:Your|Insert|Describe|Add|Enter|Brief|Interesting)\b[^\]\n]{0,70}\]", None, 0),
     ("example_subpage", r"https?://(?:www\.)?example\.(?:com|org|net)/[^\s)\]]+", None, 0),
     ("curly_quotes", "[‘’“”]", None, 0),
     ("dash", "—|–|(?<=\\S) - (?=\\S)", None, 0),
@@ -47,6 +47,8 @@ def scan(text, target):
         if targets and target not in targets:
             continue
         for m in re.finditer(pat, text, fl):
+            if check == "markdown_divider" and m.start() == 0:
+                continue  # YAML front matter
             hits.append({"check": check, "class": "house-style" if check in HOUSE else "ai-sign", "match": m.group(0), "line": text.count("\n", 0, m.start()) + 1})
     for m in re.finditer(r"(?i)\bISBN(?:-1[03])?:?\s*((?:\d[-\s]?){9,12}[\dXx])\b", text):
         if isbn_ok(m.group(1)) is False:

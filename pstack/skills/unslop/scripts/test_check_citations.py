@@ -31,4 +31,5 @@ class T(unittest.TestCase):
         self.assertEqual(cc.main(["x", p]), 0)
 
 
-unittest.main()
+if __name__ == "__main__":
+    unittest.main()
