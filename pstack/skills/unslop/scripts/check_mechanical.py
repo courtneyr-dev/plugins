@@ -1,0 +1,74 @@
+#!/usr/bin/env python3
+"""Deterministic checks for mechanical AI-writing signs and house-style slips. No model, no network.
+
+  check_mechanical.py [FILE] [--target plain|markdown|commit] [--json]
+
+Reads FILE or stdin. Exit 0 when clean, 1 when any check fires.
+Targets: plain (Slack, Docs, email, classic editor) and commit flag Markdown syntax;
+markdown allows it. Source: Wikipedia "Signs of AI writing" r1390338269 (markup,
+placeholders, tracking URLs) plus unslop rules 13 and 19 (dashes, curly quotes).
+"""
+import argparse, json, re, sys
+
+MD = ("plain", "commit")
+HOUSE = {"curly_quotes", "dash"}  # rules 19 and 13: house style, not AI detection
+
+
+def isbn_ok(s):
+    d = re.sub(r"[-\s]", "", s)
+    if len(d) == 10 and re.fullmatch(r"\d{9}[\dXx]", d):
+        v = [10 if c in "Xx" else int(c) for c in d]
+        return sum((10 - i) * x for i, x in enumerate(v)) % 11 == 0
+    if len(d) == 13 and d.isdigit():
+        return sum(int(c) * (1 if i % 2 == 0 else 3) for i, c in enumerate(d)) % 10 == 0
+    return None
+
+
+# (check, regex, targets or None for all, flags)
+PATTERNS = [
+    ("markdown_bold", r"\*\*[^*\n]+\*\*", MD, 0),
+    ("markdown_heading", r"^#{1,6}[ \t]+\S", MD, re.M),
+    ("markdown_divider", r"^[ \t]*-{3,}[ \t]*$", MD, re.M),
+    ("markdown_link", r"\[[^\]\n]+\]\(https?://[^)\s]+\)", MD, 0),
+    ("code_fence", r"```", MD, 0),
+    ("tracking_url", r"[?&](?:utm_source=(?:openai|chatgpt\.com|copilot\.com)|referrer=grok\.com)", None, 0),
+    ("chatbot_artifact", r"contentReference\[[^\]]*\]|oaicite:\d+|\bciteturn\d+\w*|:contentReference", None, 0),
+    ("placeholder_date", r"\b(?:20\d\d|YYYY)-(?:XX|xx)-(?:XX|xx)\b|\b(?:XX|xx)-(?:XX|xx)-20\d\d\b", None, 0),
+    ("placeholder_token", r"\b(?:INSERT|ADD|YOUR)_[A-Z0-9_]{3,}\b|\[(?:Your|Insert|Describe|Add|Enter|Brief|Article|Version|Interesting|Award|Date|Link|Name)\b[^\]\n]{0,70}\]", None, 0),
+    ("example_subpage", r"https?://(?:www\.)?example\.(?:com|org|net)/[^\s)\]]+", None, 0),
+    ("curly_quotes", "[‘’“”]", None, 0),
+    ("dash", "—|–|(?<=\\S) - (?=\\S)", None, 0),
+]
+
+
+def scan(text, target):
+    hits = []
+    for check, pat, targets, fl in PATTERNS:
+        if targets and target not in targets:
+            continue
+        for m in re.finditer(pat, text, fl):
+            hits.append({"check": check, "class": "house-style" if check in HOUSE else "ai-sign", "match": m.group(0), "line": text.count("\n", 0, m.start()) + 1})
+    for m in re.finditer(r"(?i)\bISBN(?:-1[03])?:?\s*((?:\d[-\s]?){9,12}[\dXx])\b", text):
+        if isbn_ok(m.group(1)) is False:
+            hits.append({"check": "invalid_isbn", "class": "ai-sign", "match": m.group(1), "line": text.count("\n", 0, m.start()) + 1})
+    return sorted(hits, key=lambda h: h["line"])
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("file", nargs="?")
+    ap.add_argument("--target", choices=["plain", "markdown", "commit"], default="markdown")
+    ap.add_argument("--json", action="store_true")
+    a = ap.parse_args()
+    text = open(a.file, encoding="utf8").read() if a.file else sys.stdin.read()
+    hits = scan(text, a.target)
+    if a.json:
+        print(json.dumps(hits, ensure_ascii=False))
+    else:
+        for h in hits:
+            print(f'{h["line"]}: {h["check"]}: {h["match"]!r}')
+    return 1 if hits else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

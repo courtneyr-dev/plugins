@@ -1,0 +1,162 @@
+[
+ {
+  "id": "C01",
+  "group": "pre2023",
+  "src": "https://courtneyr.dev/2022/11/14/github-sponsors-wordpress-contributors-meetup/",
+  "date": "2022-11-14",
+  "target": "blog post",
+  "text": "In WordPress, you can write a tutorial, test a release, or help a new contributor find a team. The WordPress Training Team shows what educators contribute. The WordPress Accessibility Day archive brings talks on testing and design. GitHub's Octocat builder and Hey, GitHub! accessibility demo appear in the organizer's notes."
+ },
+ {
+  "id": "C02",
+  "group": "pre2023",
+  "src": "https://courtneyr.dev/2022/10/19/leveling-up-entry-level-wordpress-developers/",
+  "date": "2022-10-19",
+  "target": "blog post",
+  "text": "What does good onboarding look like for an entry level WordPress developer? Kim Coleman and Matt Cromwell made that the topic of WP Product Talk, recorded live, and invited me as a special guest host. I brought my developer relations work and my years teaching high school students who were exploring careers."
+ },
+ {
+  "id": "C03",
+  "group": "pre2023",
+  "src": "https://courtneyr.dev/2022/10/18/selling-across-channels-woosesh-2022-do-the-woo/",
+  "date": "2022-10-18",
+  "target": "blog post",
+  "text": "I connected two WooSesh talks: one about linking your site to social selling outlets, and Beka's talk on selling across channels. For example, I used a local coffee shop. I can order online and pick up a ready drink, buy their beans through social posts, and pay through one system either way. That way, your website stays the hub that connects those channels."
+ },
+ {
+  "id": "C04",
+  "group": "pre2023",
+  "src": "https://courtneyr.dev/2022/09/29/unlearning-racism-orange-shirt-day-in-the-usa/",
+  "date": "2022-09-29",
+  "target": "blog post",
+  "text": "I live in a place that has historically been on the front lines of racism. I am only a few miles north of the Mason Dixon line – the invisible boundary between slaves and free people in the USA that spans much of Pennsylvania and Maryland. South of that line continued to permit slavery for nearly 100 years."
+ },
+ {
+  "id": "C05",
+  "group": "pre2023",
+  "src": "https://courtneyr.dev/2022/09/16/wordcamp-us-2022-contributor-day-wpwatercooler-429/",
+  "date": "2022-09-16",
+  "target": "blog post",
+  "text": "I'd led the Training table alongside contributors I'd admired for years. By my rough memory of the count, close to 40 percent of attendees stayed for contributor day. The venue's internet was thin, so teams picked tasks that didn't need much bandwidth. The Photos team went on a photo walk instead of uploading in the room."
+ },
+ {
+  "id": "C06",
+  "group": "pre2023",
+  "src": "https://courtneyr.dev/2022/08/05/wp-watercooler-devbranch-ep21-post-formats-status/",
+  "date": "2022-08-05",
+  "target": "blog post",
+  "text": "Is there still room for post formats once WordPress themes are built from blocks? WPwatercooler's Dev Branch asked me that on episode 21. Jason Cosper is a fan of post formats, and so am I. Post formats are also how I first learned to write PHP for the Training team."
+ },
+ {
+  "id": "C07",
+  "group": "pre2023",
+  "src": "https://courtneyr.dev/2022/07/27/test-category-templates-wordpress-site-editor/",
+  "date": "2022-07-27",
+  "target": "blog post",
+  "text": "Give two categories a few posts each. Then build a category template and check what the Query Loop shows on the front end. The original category customization test walks through that setup. If an archive picks up the wrong posts, record the category URL, the theme, and the steps you took."
+ },
+ {
+  "id": "C08",
+  "group": "pre2023",
+  "src": "https://courtneyr.dev/2022/07/11/block-locking-this-week-in-wordpress-216/",
+  "date": "2022-07-11",
+  "target": "blog post",
+  "text": "What should a client be able to change in a block theme, and what should stay locked? That question came up on This Week in WordPress 216, WP Builds' Monday news panel. I joined Nathan Wrigley, Kathy Zant, Bob Dunncolleaguemet and Gen Herres, after a detour about my electric violin."
+ },
+ {
+  "id": "C09",
+  "group": "pre2023",
+  "src": "https://courtneyr.dev/2022/05/11/wp-tavern-26-courtney-robertson-on-how-the-learn-project-is-educating-people-about-wordpress/",
+  "date": "2022-05-11",
+  "target": "blog post",
+  "text": "How did a team that wrote lesson plans for meetup organizers end up running Learn WordPress? Nathan Wrigley asked me to tell that story on WP Tavern's Jukebox podcast, episode 26. I was the guest, speaking as a GoDaddy Pro developer advocate who spent part of my job on the Training team."
+ },
+ {
+  "id": "C10",
+  "group": "pre2023",
+  "src": "https://courtneyr.dev/2022/04/21/build-your-developer-network-career-and-business/",
+  "date": "2022-04-21",
+  "target": "blog post",
+  "text": "First, speaking builds a developer network, but you don't need a keynote to begin. For example, I suggested a local meetup, a BNI group, a Chamber of Commerce mixer or Toastmasters. Even as an extrovert, I need time to decompress after an event. When I taught, that was my commute. At conferences, it's the speaker room."
+ },
+ {
+  "id": "C11",
+  "group": "recent",
+  "src": "https://courtneyr.dev/2026/12/08/stop-saying-seems-fine/",
+  "date": "2026-12-08",
+  "target": "blog post",
+  "text": "\"Seems fine\" answers the client's question right up until something breaks. Then nobody knows what was tested. This post is for people who build and look after WordPress sites for other people. You don't need to be a Core contributor, write PHP for fun, or own a test lab. You need a copy of the site, a short list of what matters to the client, and the habit of writing down what you checked."
+ },
+ {
+  "id": "C12",
+  "group": "recent",
+  "src": "https://courtneyr.dev/2026/12/04/open-source-mentorship-retention/",
+  "date": "2026-12-04",
+  "target": "blog post",
+  "text": "In its spring 2024 cohort report, the WordPress program counted 52 mentees and 28 mentors (I was one of them), and 44 mentees graduated. The working group also recorded who planned to keep contributing or join a release squad. How many followed through? WordPress cohort graduates · April 24 working group recap"
+ },
+ {
+  "id": "C13",
+  "group": "recent",
+  "src": "https://courtneyr.dev/2026/12/03/wordpress-update-access-site-owner-recourse/",
+  "date": "2026-12-03",
+  "target": "blog post",
+  "text": "I've written about the servers before. My article on update infrastructure looked at who runs the servers and what release signing can verify. My article on forks asked what a fork keeps. So here I followed the notices and looked for the choices I'd have on a site I maintain. (I read the notices and court records for this piece. I didn't interview affected owners.)"
+ },
+ {
+  "id": "C14",
+  "group": "recent",
+  "src": "https://courtneyr.dev/2026/12/02/who-pays-for-patch-review/",
+  "date": "2026-12-02",
+  "target": "blog post",
+  "text": "The number that caught my eye was in the community pull request count. In 2025, the PHP Foundation says its contractors reviewed or commented on 1,685 community pull requests in PHP's core repository. The same report counts 662 pull requests its contractors wrote that someone merged across nine PHP repositories. Look at which side of the pull request each count describes. Only the first tells you how many community patches got some attention from the funded team. PHP Foundation's 2025 impact report"
+ },
+ {
+  "id": "C15",
+  "group": "recent",
+  "src": "https://courtneyr.dev/2026/12/01/open-source-maintainer-succession/",
+  "date": "2026-12-01",
+  "target": "blog post",
+  "text": "In December 2023, Juliette Reinders Folmer wrote that she could commit code to PHP_CodeSniffer's repository. Her access stopped at commits. She had no admin access or login for PEAR and Packagist. She asked Squizlabs to move the repo to PHPCSStandards. When Squizlabs declined, she says, she forked the code. Packagist now points squizlabs/php_codesniffer to the new repo. Users could keep the package name (the entry their dependency files already used) even though the source changed. Reinders Folmer's handoff account · PHP_CodeSniffer on Packagist"
+ },
+ {
+  "id": "C16",
+  "group": "recent",
+  "src": "https://courtneyr.dev/2026/11/30/wordpress-certification-history/",
+  "date": "2026-11-30",
+  "target": "blog post",
+  "text": "I helped write the Training Team's December 2020 post Learn WordPress: Blue sky thinking. In 2022, I was one of the team's representatives. My own questions and messages are also part of this account. It draws on public chat logs, Make posts, GitHub issues, public Slack channels, news reports, podcasts, and four recordings. Slack links open only for people signed in to the Making WordPress Slack."
+ },
+ {
+  "id": "C17",
+  "group": "recent",
+  "src": "https://courtneyr.dev/2026/11/27/open-source-infrastructure/",
+  "date": "2026-11-27",
+  "target": "blog post",
+  "text": "WP Engine said its customers were blocked \"from updating and installing plugins and themes via WP Admin.\" I wanted to know who could do that elsewhere, so I checked the infrastructure at twelve open source projects. I picked projects whose release and infrastructure pages are public. Each got five questions. Who runs the download server, and who pays for it? Who signs releases? Does the client check signatures by default? And what written rule covers cutting off access?"
+ },
+ {
+  "id": "C18",
+  "group": "recent",
+  "src": "https://courtneyr.dev/2026/11/26/wordpress-photo-directory-gps-data/",
+  "date": "2026-11-26",
+  "target": "blog post",
+  "text": "This is the gap Adam Warner asked about at State of the Word in December 2021. WordPress later gave moderators a way to inspect the data. A request to let the people who submit photos remove it has been open since June 2022. It still has no owner or milestone."
+ },
+ {
+  "id": "C19",
+  "group": "recent",
+  "src": "https://courtneyr.dev/2026/11/25/open-source-code-of-conduct/",
+  "date": "2026-11-25",
+  "target": "blog post",
+  "text": "If anyone is in danger, contact local emergency services first. At a Linux Foundation event, its code asks you to \"notify a conference organizer at once.\" A host foundation, the nonprofit some projects sit under, may have a conduct team apart from the project's top. The Cloud Native Computing Foundation (CNCF) lets you send a report \"directly to any individual member\" of its committee."
+ },
+ {
+  "id": "C20",
+  "group": "recent",
+  "src": "https://courtneyr.dev/2026/11/24/web-standards-governance/",
+  "date": "2026-11-24",
+  "target": "blog post",
+  "text": "W3C's rule has one gap. A council can hand a case to a delegate, and that clause sets no duty to give reasons. In the one delegated case, the CEO gave written reasons anyway. HTML's 2019 agreement also still gives the W3C Director the last W3C word on its endorsement disputes. W3C moved objections to councils in 2023."
+ }
+]
