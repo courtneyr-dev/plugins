@@ -37,6 +37,7 @@ PATTERNS = [
     ("placeholder_token", r"\b(?:INSERT|ADD|YOUR)_[A-Z0-9_]{3,}\b|\[(?:Your|Insert|Describe|Add|Enter|Brief|Interesting)\b[^\]\n]{0,70}\]", None, 0),
     ("example_subpage", r"https?://(?:www\.)?example\.(?:com|org|net)/[^\s)\]]+", None, 0),
     ("citation_marker", r"\u3010[^\u3011\n]*\u2020[^\u3011\n]*\u3011|\[oai_citation:[^\]\n]*\][^\s]*|\(source: turn\d+\w*\)|\bturn\d+(?:view|search|news|image)\d+", None, 0),
+    ("source_identifies", r"\b(?:listing|profile|registry entry|entry|filing|dashboard|bio|biography|website|site|page|roadmap|database|records?|directory)(?:\s+(?:on|in|of|for)\s+[\w' -]{1,40}?)?\s+(?:also\s+)?(?:identif(?:y|ies)|describes|lists|records|confirms|names|characteri[sz]es)\s+[^.\n]{1,70}?\s+as\s+(?:a|an|the)\b", None, re.I),
     ("curly_quotes", "[‘’“”]", None, 0),
     ("dash", "—|–|(?<=\\S) - (?=\\S)", None, 0),
 ]

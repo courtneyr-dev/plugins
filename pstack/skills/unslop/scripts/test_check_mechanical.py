@@ -76,6 +76,41 @@ class ReplaceInstructionAndMarkers(unittest.TestCase):
         self.assertNotIn("citation_marker", checks("See the source: the 2018 report [1] and (source: our survey).", "markdown"))
 
 
+class SourceIdentifies(unittest.TestCase):
+    """Rule 45: the subject's own source only says what the thing is."""
+    BAD = [
+        "The vendor's pricing page lists Cloudflare Images as a managed storage and delivery service.",
+        "Their company registry entry identifies Northwind Labs as a limited liability company based in Austin.",
+        "The repository's GitHub profile describes Tidepool as an open source static site toolkit.",
+        "Her conference bio describes Dana Okafor as a database reliability engineer.",
+        "The event's listing on the community calendar identifies the October session as a hands-on workshop.",
+        "Their SEC filing records Brightline Systems as a publicly traded company with 900 employees.",
+    ]
+    GOOD = [
+        "The PyPI listing for acme-media 4.0.0 says the helper was removed on 2025-03-11.",
+        "She publishes slides and recordings of every talk on her own site, okafor.dev/talks.",
+        "The vendor's status page lists the incident as opened at 14:07 UTC and resolved at 16:42 UTC.",
+        "The usage dashboard shows October 2026 at 18,420 compute hours.",
+        "The docs page describes the helper in the setup guide.",
+    ]
+
+    def test_bad_sentences_fire(self):
+        for t in self.BAD:
+            self.assertIn("source_identifies", checks(t), t)
+
+    def test_fact_citations_pass(self):
+        for t in self.GOOD:
+            self.assertNotIn("source_identifies", checks(t), t)
+
+    def test_dev2_legit_negatives_and_controls_stay_clean(self):
+        dev2 = json.loads((EVALS / "dev2.json").read_text())
+        for n in dev2["negatives"]:
+            self.assertNotIn("source_identifies", checks(n["text"]), n["id"])
+        for p in dev2["positives"]:
+            if "primary or tertiary" in p["sign"] and p["id"] in ("E-01", "E-03", "E-04", "E-06", "E-07", "E-10"):
+                self.assertIn("source_identifies", checks(p["text"]), p["id"])
+
+
 class EvalSets(unittest.TestCase):
     def test_every_mechanical_seed_is_caught_and_no_control_flags(self):
         seeded = json.loads((EVALS / "seeded.json").read_text())
