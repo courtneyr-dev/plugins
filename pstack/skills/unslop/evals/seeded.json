@@ -430,5 +430,32 @@
   "covered_by_33": true,
   "text": "The update improves speed, stability, and security.",
   "span": "speed, stability, and security"
+ },
+ {
+  "id": "S49",
+  "sign": "drafting note left in shipped text",
+  "section": "Editing instructions/annotations in HTML comments",
+  "target": "docs page",
+  "covered_by_33": false,
+  "text": "Pantheon supports PHP 8.4 on all plans. Verify the PHP 8.4 date with the platform team before publishing. Set the version in pantheon.yml.",
+  "span": "Verify the PHP 8.4 date with the platform team before publishing"
+ },
+ {
+  "id": "S50",
+  "sign": "stacked edit-summary assurances",
+  "section": "Edit summaries",
+  "target": "commit message",
+  "covered_by_33": false,
+  "text": "Update install guide with independent reliable sources and added verified details; left the troubleshooting section unchanged.",
+  "span": "with independent reliable sources and added verified details"
+ },
+ {
+  "id": "S51",
+  "sign": "overgeneralized coverage",
+  "section": "Vague attributions and overgeneralization",
+  "target": "blog post",
+  "covered_by_33": false,
+  "text": "The plugin has been frequently mentioned in WordPress newsletters. Version 2.1 adds a block for event schedules.",
+  "span": "has been frequently mentioned in WordPress newsletters"
  }
 ]
